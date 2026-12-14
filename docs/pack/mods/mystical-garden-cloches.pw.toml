@@ -1,0 +1,13 @@
+name = "Mystical Garden Cloches"
+filename = "Mystical-Garden-Cloches-1.1.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "05e251afd7dd9449575035706dcf49e384ef1351"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7280558
+project-id = 1207027

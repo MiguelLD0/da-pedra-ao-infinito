@@ -1,0 +1,31 @@
+{
+  "parent": "survival_steps:04_planks",
+  "display": {
+    "icon": {
+      "item": "minecraft:crafting_table"
+    },
+    "title": {
+      "text": "5 — Um lugar para trabalhar"
+    },
+    "description": {
+      "text": "Monte sua primeira mesa de trabalho"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "workbench": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["minecraft:crafting_table"]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [["workbench"]]
+}

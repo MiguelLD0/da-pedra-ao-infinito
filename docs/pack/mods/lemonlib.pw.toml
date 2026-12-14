@@ -1,0 +1,13 @@
+name = "LemonLib"
+filename = "lemonlib-4.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Vwfg6bMJ/versions/MR7RGxIy/lemonlib-4.0.1.jar"
+hash-format = "sha512"
+hash = "a8947711a34d6e63fe5305647d5660f3a5c5a8d6be27e3b43af623a93abee7d7e572042d54581ed2b5dcf0e81154d351866f372f191a6f0dd3dd2b5efdcb1d3d"
+
+[update]
+[update.modrinth]
+mod-id = "Vwfg6bMJ"
+version = "MR7RGxIy"

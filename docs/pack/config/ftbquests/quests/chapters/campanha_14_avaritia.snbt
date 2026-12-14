@@ -1,0 +1,475 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_14_avaritia"
+	group: ""
+	icon: "avaritia:extreme_crafting_table"
+	id: "3A00000E00000000"
+	order_index: 14
+	quest_links: [
+		{
+			id: "3B00000E00010000"
+			linked_quest: "3C00000C00050000"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			id: "3B00000E00020000"
+			linked_quest: "3C00000C000B0000"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "3B00000E00030000"
+			linked_quest: "3C00000B00090000"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "3B00000E00040000"
+			linked_quest: "3C00000800100000"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "3B00000E00050000"
+			linked_quest: "3C000006000B0000"
+			x: 6.0d
+			y: -2.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["3C00000C00050000"]
+			description: ["Distribua cinco diamantes em X na bancada comum. Faça quatro treliças por lingote de matriz. Reserve estrelas do Nether para o próximo passo."]
+			id: "3C00000E00010000"
+			rewards: [{
+				id: "3E00000E00010000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000E00010001"
+				item: "avaritia:diamond_lattice"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Diamantes em X"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C00000E00010000"]
+			description: ["Duas estrelas do Nether e quatro treliças formam um lingote. Para a bancada modificada, guarde quatro lingotes de matriz."]
+			id: "3C00000E00020000"
+			rewards: [{
+				id: "3E00000E00020000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000E00020001"
+				item: "avaritia:crystal_matrix_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Matriz de cristal"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			description: ["Encha a grade de 3×3 com bancadas comuns. Repita nove vezes para ter material suficiente para a compressão seguinte."]
+			id: "3C00000E00030000"
+			rewards: [{
+				id: "3E00000E00030000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000E00030001"
+				item: "avaritia:compressed_crafting_table"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Nove bancadas"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000E00030000"]
+			description: ["Combine nove bancadas compactadas. A bancada duplamente compactada será o centro da receita extrema."]
+			id: "3C00000E00040000"
+			rewards: [{
+				id: "3E00000E00040000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000E00040001"
+				item: "avaritia:double_compressed_crafting_table"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Oitenta e uma bancadas"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3C00000E00020000"
+				"3C00000E00040000"
+				"3C00000C000B0000"
+				"3C00000800100000"
+				"3C000006000B0000"
+				"3C00000B00090000"
+			]
+			description: ["Use quatro matrizes nos cantos. Acima do centro vai o núcleo desperto, à esquerda a essência de Insanium, à direita o capacitor octádico e abaixo o pellet de polônio. Agora você tem uma grade de 9×9."]
+			id: "3C00000E00050000"
+			rewards: [{
+				id: "3E00000E00050000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000E00050001"
+				item: "avaritia:extreme_crafting_table"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Quatro indústrias nos pontos cardeais"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000E00050000"]
+			description: ["Na bancada de 9×9, combine matrizes e blocos de ferro, quartzo e redstone. Coloque os coletores em uma área que fique carregada enquanto você joga. Vale montar vários."]
+			id: "3C00000E00060000"
+			rewards: [{
+				id: "3E00000E00060000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000E00060001"
+				item: "avaritia:neutron_collector"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O tempo também é recurso"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000E00060000"]
+			description: ["Espere o coletor produzir a primeira pilha de nêutrons. Esvazie a saída continuamente e compacte o material na rede ME."]
+			id: "3C00000E00070000"
+			rewards: [{
+				id: "3E00000E00070000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000E00070001"
+				item: "avaritia:neutron_pile"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O primeiro punhado"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000E00070000"]
+			description: ["Preencha uma grade 3×3 com as pilhas do coletor. Cada lingote custa nove dessas pepitas."]
+			id: "3C00000E00080000"
+			rewards: [{
+				id: "3E00000E00080000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000E00080001"
+				item: "avaritia:neutron_nugget"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Nove pilhas, uma pepita"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000E00080000"]
+			description: ["Compacte nove pepitas. São 81 pilhas por lingote. Antes de consumir tudo no compressor, avalie multiplicar a produção com a lavoura de neutrônio."]
+			id: "3C00000E00090000"
+			rewards: [{
+				id: "3E00000E00090000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000E00090001"
+				item: "avaritia:neutronium_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O primeiro neutrônio"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000E00090000"]
+			description: ["Faça a semente de nível alto no altar. O Crux exige quatro barras de neutrônio, quatro Insanium e um bloco de diamante. Na Garden Cloche, use o Crux no espaço do solo."]
+			id: "3C00000E000A0000"
+			rewards: [{
+				id: "3E00000E000A0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000E000A0001"
+					item: "mysticalagriculture:neutronium_seeds"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000E000A0002"
+					item: "mysticalagradditions:neutronium_crux"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Cultivo de neutrônio"
+			x: 12.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C00000E000A0000"]
+			description: ["Colha nove essências e preencha a bancada para obter três pepitas. Envie as pepitas ao autocrafting de lingotes e os lingotes à reserva da fábrica."]
+			id: "3C00000E000B0000"
+			rewards: [{
+				id: "3E00000E000B0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				count: 9L
+				id: "3D00000E000B0001"
+				item: "mysticalagriculture:neutronium_essence"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Colheita de estrelas"
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C00000E00090000"]
+			description: ["Faça um bloco de neutrônio para o centro, separe lingotes para o padrão e use a bancada extrema. Reserve alimentação por gavetas para cada material."]
+			id: "3C00000E000C0000"
+			rewards: [{
+				id: "3E00000E000C0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000E000C0001"
+				item: "avaritia:neutronium_compressor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Compressor de neutrônio"
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000E000C0000"]
+			description: ["Escolha no JEI uma singularidade disponível. Comece com um material abundante e alimente o compressor com o bloco indicado. Esta missão aceita qualquer material."]
+			id: "3C00000E000D0000"
+			rewards: [{
+				id: "3E00000E000D0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000E000D0001"
+				item: "avaritia:singularity"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "A primeira singularidade"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000E00050000"]
+			description: ["Monte as duas receitas de comida na bancada extrema. Use as listas do JEI deste mundo para separar os ingredientes e evite comer o lote reservado ao catalisador."]
+			id: "3C00000E000E0000"
+			rewards: [{
+				id: "3E00000E000E0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000E000E0001"
+					item: "avaritia:cosmic_meatballs"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000E000E0002"
+					item: "avaritia:ultimate_stew"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Cozinha cósmica"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000E00090000"]
+			description: ["Reúna pedra do End, pérolas do End, neutrônio e uma estrela do Nether. Faça a Endest Pearl na bancada extrema."]
+			id: "3C00000E000F0000"
+			rewards: [{
+				id: "3E00000E000F0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000E000F0001"
+				item: "avaritia:endest_pearl"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma pérola improvável"
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3C00000E000E0000"
+				"3C00000E000D0000"
+				"3C00000E000F0000"
+			]
+			description: ["Abra a receita do catalisador no JEI. A lista depende dos metais e mods ativos. Organize as singularidades por tipo e deixe um conjunto de materiais especiais para cada fabricação."]
+			id: "3C00000E00100000"
+			rewards: [{
+				id: "3E00000E00100000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000E00100001"
+				item: "avaritia:infinity_catalyst"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Todas as singularidades"
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C00000E00100000"]
+			description: ["Na grade extrema combine 24 lingotes de neutrônio, 10 matrizes de cristal e 11 catalisadores por lingote. Esta é a barra do Avaritia. Guarde as primeiras para a última etapa da rede ME."]
+			id: "3C00000E00110000"
+			rewards: [{
+				id: "3E00000E00110000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000E00110001"
+				item: "avaritia:infinity_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Lingote do Infinito"
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C00000E00110000"]
+			description: ["Monte as botas e o capacete na bancada extrema. A fabricação do conjunto é opcional. As peças do Mystical Agriculture Plus pertencem a outra linha."]
+			id: "3C00000E00120000"
+			rewards: [{
+				id: "3E00000E00120000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000E00120001"
+					item: "avaritia:infinity_boots"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000E00120002"
+					item: "avaritia:infinity_helmet"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Traje do Infinito"
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C00000E00120000"]
+			description: ["Faça as calças e o peitoral. Reserve blocos de matriz de cristal antes de iniciar as últimas duas peças."]
+			id: "3C00000E00130000"
+			rewards: [{
+				id: "3E00000E00130000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000E00130001"
+					item: "avaritia:infinity_leggings"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000E00130002"
+					item: "avaritia:infinity_chestplate"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Uma coleção completa"
+			x: 4.0d
+			y: 4.0d
+		}
+	]
+	title: "15 • Avaritia • A bancada extrema"
+}

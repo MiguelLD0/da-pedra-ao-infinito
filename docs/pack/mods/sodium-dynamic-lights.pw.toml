@@ -1,0 +1,13 @@
+name = "Sodium Dynamic Lights"
+filename = "sodium_dynamic_lights-2.0.0+1.20.1-forge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/PxQSWIcD/versions/K6fHFICn/sodium_dynamic_lights-2.0.0%2B1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "2b69922f065bfcc2b579fe8f8ba8529d9b06463bf8054083f65aed5392f196f0e1b9988490fa35a7317599ef2b086161d3fdcdf6cdde6cf52ba9923ab3989fe5"
+
+[update]
+[update.modrinth]
+mod-id = "PxQSWIcD"
+version = "K6fHFICn"

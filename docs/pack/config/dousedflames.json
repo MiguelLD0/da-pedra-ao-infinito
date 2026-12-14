@@ -1,0 +1,8 @@
+{
+  "extinguishCampfires": false,
+  "campfireMinSeconds": 10,
+  "campfireMaxSeconds": 15,
+  "extinguishTorches": true,
+  "torchMinSeconds": 4,
+  "torchMaxSeconds": 8
+}

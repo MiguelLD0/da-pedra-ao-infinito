@@ -1,0 +1,13 @@
+name = "Chisel Reborn"
+filename = "chisel+forge+1.20.1-1.7.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4KWv7wbN/versions/ghAuz7wX/chisel%2Bforge%2B1.20.1-1.7.1.jar"
+hash-format = "sha512"
+hash = "ad82810f6e7d3a89ff716216cded0088e56c9473e9cfe66c3f700cf9f201effb228e9c7e6314f071a97d062819f46393ae65a40ed851b4e6b83efcfd0aee7c0b"
+
+[update]
+[update.modrinth]
+mod-id = "4KWv7wbN"
+version = "ghAuz7wX"

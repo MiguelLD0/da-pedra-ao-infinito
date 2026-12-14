@@ -1,0 +1,33 @@
+{
+  "parent": "survival_steps:09_glass_bottle",
+  "display": {
+    "icon": {
+      "item": "minecraft:potion",
+      "nbt": "{Potion:\"minecraft:water\"}"
+    },
+    "title": {
+      "text": "10 — Água armazenada"
+    },
+    "description": {
+      "text": "Encha a garrafa em uma fonte de água"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "water_bottle": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["minecraft:potion"],
+            "nbt": "{Potion:\"minecraft:water\"}"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [["water_bottle"]]
+}

@@ -1,0 +1,386 @@
+
+[seeds]
+	#Where the seeds made for Mystical Extended Tier's tiers sit (the Chaos Shard, the Allthemodium alloys,
+	#the Thermonuclear, Shining and Spectrum alloys and the ATM Star).
+	#OFF: all of them are 6/Infinity, grow on Insanium and Infinity Farmland and need no Mystical Extended Tier.
+	#ON (with Mystical Extended Tier installed): they move to its tiers, shown as 7/Infinity up to 10/Infinity
+	#(the ATM Star to 10). Their own tier's farmland grows them at normal speed; the Infinity Farmland still
+	#grows them, but slower: 1.5x for tier 7, 3x for 8, 8x for 9 and 15x for 10.
+	#Their seed recipes change with it; run /reload after changing this in game.
+	extended_tiers = false
+
+	[seeds.groups]
+
+		[seeds.groups.mystical_agriculture]
+			#Master switch for the whole base line (prosperity, Inferium upgrades, fertilized).
+			#When OFF, all of them are disabled no matter what the entries below say.
+			mystical_agriculture_seeds = true
+			#Enable or disable the Prosperity Seed
+			prosperity_seed = true
+			#Master switch for all Inferium upgrade seeds. When OFF, all upgrade seeds are disabled
+			inferium_upgrade_seeds = true
+			#Enable or disable the Prudentium Seed
+			prudentium_seed = true
+			#Enable or disable the Tertium Seed
+			tertium_seed = true
+			#Enable or disable the Imperium Seed
+			imperium_seed = true
+			#Enable or disable the Supremium Seed
+			supremium_seed = true
+			#Enable or disable the Awakened Supremium Seed
+			awakened_supremium_seed = true
+			#Enable or disable the Fertilized Seed
+			fertilized_seed = true
+			#Enable or disable the Infinity Seed (tier 6, made in the grand ritual, requires Mystical Agradditions)
+			infinity_seed = true
+
+		[seeds.groups.mekanism]
+			#Master switch for all Mekanism seeds (only when Mekanism is installed)
+			mekanism_seeds = true
+			#Enable or disable the Infused Alloy Seed
+			mekanism_alloy_infused = true
+			#Enable or disable the Reinforced Alloy Seed
+			mekanism_alloy_reinforced = true
+			#Enable or disable the Atomic Alloy Seed
+			mekanism_alloy_atomic = true
+			#Enable or disable the Radiance Alloy Seed (tier 6, requires Mekanism Extras and Mystical Agradditions)
+			mekanism_alloy_radiance = true
+			#Enable or disable the Thermonuclear Alloy Seed (6/Infinity, or 7 with extended_tiers; requires Mekanism Extras)
+			mekanism_alloy_thermonuclear = true
+			#Enable or disable the Shining Alloy Seed (6/Infinity, or 8 with extended_tiers; requires Mekanism Extras)
+			mekanism_alloy_shining = true
+			#Enable or disable the Spectrum Alloy Seed (6/Infinity, or 9 with extended_tiers; requires Mekanism Extras)
+			mekanism_alloy_spectrum = true
+			#Enable or disable the Bio Fuel Seed (tier 3)
+			bio_fuel_seed = true
+			#Enable or disable the Lithium Seed (tier 4)
+			lithium_seed = true
+			#Enable or disable the HDPE Pellet Seed (tier 5)
+			hdpe_seed = true
+
+		[seeds.groups.mekanism_nuclear]
+			#Master switch for all nuclear seeds (only when Mekanism is installed)
+			nuclear_seeds = true
+			#Enable or disable the Yellow Cake Uranium Seed (tier 5)
+			yellow_cake_uranium_seed = true
+			#Enable or disable the Polonium Seed (tier 6, requires Mystical Agradditions)
+			polonium_seed = true
+			#Enable or disable the Plutonium Seed (tier 6, requires Mystical Agradditions)
+			plutonium_seed = true
+			#Enable or disable the Antimatter Seed (tier 6, requires Mystical Agradditions)
+			antimatter_seed = true
+			#Enable or disable the Fissile Fuel Seed (tier 5)
+			fissile_fuel_seed = true
+
+		[seeds.groups.mekanism_generators]
+			#Master switch for all Mekanism Generators seeds (only when Mekanism Generators is installed)
+			generators_seeds = true
+			#Enable or disable the Deuterium Seed (tier 5, requires Mekanism Generators)
+			deuterium_seed = true
+			#Enable or disable the Tritium Seed (tier 5, requires Mekanism Generators)
+			tritium_seed = true
+			#Enable or disable the Fusion Fuel Seed (tier 6, requires Mekanism Generators and Mystical Agradditions)
+			fusion_fuel_seed = true
+
+		[seeds.groups.productive_bees]
+			#Master switch for all Productive Bees seeds (only when Productive Bees is installed)
+			productive_bees_seeds = true
+			#Enable or disable the Bee Seed (tier 6, requires Productive Bees and Mystical Agradditions)
+			bee_seed = true
+
+		[seeds.groups.vanilla]
+			#Master switch for all vanilla (mod-free) seeds
+			vanilla_seeds = true
+			#Enable or disable the Seed of Seeds (tier 3)
+			seed_of_seeds_seed = true
+			#Enable or disable the Echo Shard Seed (tier 5)
+			echo_shard_seed = true
+			#Enable or disable the Heavy Core Seed (tier 5)
+			heavy_core_seed = true
+
+		[seeds.groups.energy]
+			#Enable or disable the FE Seed (tier 2 to 6, set by the energy it holds)
+			fe_seed = true
+
+		[seeds.groups.allthemodium]
+			#Master switch for the Allthemodium, Vibranium and Unobtainium seeds and their alloys (only with the
+			#Allthemodium mod; the three metals also need Mystical Agradditions and turn themselves off in packs that
+			#already grow them, like All the Mods; the alloys are 6/Infinity, or Mystical Extended Tier's with extended_tiers)
+			allthemodium_seeds = true
+			#Enable or disable the Allthemodium Seed (tier 7, Magical)
+			allthemodium_seed = true
+			#Enable or disable the Vibranium Seed (tier 7, Magical)
+			vibranium_seed = true
+			#Enable or disable the Unobtainium Seed (tier 7, Magical)
+			unobtainium_seed = true
+			#Enable or disable the Vibranium - Allthemodium Alloy Seed (6/Infinity, or 7 with extended_tiers)
+			vibranium_allthemodium_alloy_seed = true
+			#Enable or disable the Unobtainium - Allthemodium Alloy Seed (6/Infinity, or 8 with extended_tiers)
+			unobtainium_allthemodium_alloy_seed = true
+			#Enable or disable the Unobtainium - Vibranium Alloy Seed (6/Infinity, or 8 with extended_tiers)
+			unobtainium_vibranium_alloy_seed = true
+
+		[seeds.groups.other_mods]
+			#Master switch for the seeds of other mods' materials (each only when its mod is installed)
+			other_mods_seeds = true
+			#Enable or disable the Flux Dust Seed (tier 3, requires Flux Networks)
+			flux_dust_seed = true
+			#Enable or disable the Andesite Alloy Seed (tier 3, requires Create)
+			andesite_alloy_seed = true
+			#Enable or disable the Kinetic Seed (tier 4, requires Create); its essence runs the Kinetic Generator.
+			#It is made on an Infusion Altar turned at 256 RPM from below.
+			kinetic_seed = true
+			#Enable or disable the Dark Gem Seed (tier 4, requires EvilCraft)
+			dark_gem_seed = true
+			#Enable or disable the Blood Seed (tier 4, requires EvilCraft); its essence feeds the Liquid Generator
+			blood_seed = true
+			#Enable or disable the Arcane Crystal Seed (tier 4, requires Forbidden & Arcanus)
+			arcane_crystal_seed = true
+			#Enable or disable the Iesnium Seed (tier 5, requires Occultism)
+			iesnium_seed = true
+			#Enable or disable the Dimensional Shard Seed (tier 5, requires RFTools Base)
+			dimensional_shard_seed = true
+			#Enable or disable the Pink Slime Seed (tier 5, requires Industrial Foregoing)
+			pink_slime_seed = true
+			#Enable or disable the Plastic Seed (tier 3, requires Industrial Foregoing)
+			plastic_seed = true
+			#Enable or disable the Ether Gas Seed (tier 5, requires Industrial Foregoing)
+			ether_gas_seed = true
+			#Enable or disable the Chaos Shard Seed (6/Infinity, or 9 with extended_tiers; requires Draconic Evolution)
+			chaos_shard_seed = true
+			#Enable or disable the ATM Star Seed (6/Infinity, or 10 with extended_tiers; requires All The Tweaks
+			#and Mystical Agradditions; made in the grand ritual)
+			atm_star_seed = true
+
+		[seeds.groups.powah_addon]
+			#Master switch for the Powah Addon crystal seeds (only when Powah Addon by wiliantv is installed)
+			powah_addon_seeds = true
+			#Enable or disable the Radiant Crystal Seed (6/Infinity, or 7 with extended_tiers; requires Powah Addon)
+			radiant_crystal_seed = true
+			#Enable or disable the Astral Crystal Seed (6/Infinity, or 8 with extended_tiers; requires Powah Addon)
+			astral_crystal_seed = true
+			#Enable or disable the Galaxy Crystal Seed (6/Infinity, or 9 with extended_tiers; requires Powah Addon)
+			galaxy_crystal_seed = true
+
+		[seeds.groups.scc]
+			#Master switch for the SCC - Super Cool Calculator seeds (only when SCC is installed)
+			#Credits: the SCC seed essences are based on SCC's item art by XxRonaldxX (MIT License, see META-INF/licenses in the jar).
+			scc_seeds = true
+			#Enable or disable the Star Shard Seed (tier 3; requires SCC)
+			star_shard_seed = true
+			#Enable or disable the Red Dwarf Ember Seed (tier 4; requires SCC)
+			red_dwarf_ember_seed = true
+			#Enable or disable the Stellar Steel Seed (tier 5; requires SCC)
+			stellar_steel_seed = true
+			#Enable or disable the Sun Core Seed (tier 5; requires SCC)
+			sun_core_seed = true
+			#Enable or disable the Blue Plasma Seed (tier 5; requires SCC)
+			blue_plasma_seed = true
+			#Enable or disable the Neutronium Seed (tier 5; requires SCC)
+			neutronium_seed = true
+			#Enable or disable the Dark Matter Seed (tier 6, requires Mystical Agradditions; requires SCC)
+			dark_matter_seed = true
+			#Enable or disable the Chronon Seed (6/Infinity, requires Mystical Agradditions and the Infinity tier; requires SCC)
+			chronon_seed = true
+
+		[seeds.groups.just_dire_things]
+			#Master switch for all Just Dire Things seeds (only when Just Dire Things is installed)
+			just_dire_things_seeds = true
+			#Enable or disable the Ferricore Seed (tier 3)
+			ferricore_seed = true
+			#Enable or disable the Blazegold Seed (tier 4)
+			blazegold_seed = true
+			#Enable or disable the Celestigem Seed (tier 5)
+			celestigem_seed = true
+			#Enable or disable the Eclipse Alloy Seed (tier 5)
+			eclipse_alloy_seed = true
+			#Enable or disable the Time Crystal Seed (tier 6, requires Mystical Agradditions)
+			time_crystal_seed = true
+
+		[seeds.groups.ars_nouveau]
+			#Master switch for all Ars Nouveau seeds (only when Ars Nouveau is installed)
+			ars_seeds = true
+			#Enable or disable the Source Gem Seed (tier 4)
+			source_gem_seed = true
+			#Enable or disable the Elemental Air Seed (tier 4)
+			air_seed = true
+			#Enable or disable the Elemental Earth Seed (tier 4)
+			earth_seed = true
+			#Enable or disable the Elemental Fire Seed (tier 4)
+			fire_seed = true
+			#Enable or disable the Elemental Water Seed (tier 4)
+			water_seed = true
+			#Enable or disable the Abjuration Seed (tier 4)
+			abjuration_seed = true
+			#Enable or disable the Conjuration Seed (tier 4)
+			conjuration_seed = true
+			#Enable or disable the Manipulation Seed (tier 4)
+			manipulation_seed = true
+			#Enable or disable the Source Seed (tier 4); its essence feeds the Magic Generator
+			source_seed = true
+
+[generators]
+	#How many items the generators hold at once, waiting to be used: the FE Generator's FE essences and
+	#the Liquid, Chemical and Magic Dose Generators' essences and crystals (pipes and hoppers fill them up
+	#to this). 1 to 4096 (64 stacks, all of them drop when one is broken); a normal stack is 64.
+	#Range: 1 ~ 4096
+	item_capacity = 256
+
+	[generators.kinetic]
+		#Kinetic Generator (Create): the top of its speed setting, in RPM (Create's own top is 256).
+		#Range: 1 ~ 256
+		max_speed = 256
+		#Kinetic Generator: the top of its force setting (the stress capacity it gives), in SU. Set in
+		#thousands on the block, so this is rounded down to a thousand.
+		#Range: 1000 ~ 10000000
+		max_stress = 100000
+		#Kinetic Generator: how many SU-seconds of force one Kinetic Essence gives. Force and speed are
+		#added up: an essence lasts 1 / (SU / this + RPM / rpm_seconds_per_essence) seconds, rounded to
+		#whole seconds. With the defaults, 100 000 SU at 256 RPM burns one every 5 seconds.
+		#Range: > 1
+		su_seconds_per_essence = 666667
+		#Kinetic Generator: how many RPM-seconds of speed one Kinetic Essence gives (see above).
+		#Range: > 1
+		rpm_seconds_per_essence = 5120
+		#Kinetic Generator: how many essences a Kinetic Crystal is worth (it is made of eight).
+		#Range: 1 ~ 64
+		crystal_value = 9
+
+[plant_controller]
+	#Plant Controller, Teleport upgrade: every how many ticks the planting machines of a group
+	#(Botany Pots, AgriTech planters, a Hydroponic Bed under a plant) are emptied into its chest.
+	#1 = every tick (20 times a second). Raise it if a server with many of them lags.
+	#Range: 1 ~ 1200
+	machine_empty_interval = 1
+
+[plant_animation]
+	#How many of the plants each player places keep their growth animation (any plant that grows
+	#by stages, and the Botany Pots and AgriTech planters). Past this number, that player's newer plants
+	#show the stage below and are not redrawn as they grow: less lag, for servers. They still grow,
+	#and are harvested, as usual. A Plant Controller group's own settings come first.
+	#Only plants placed while this is on are counted. -1: off (every plant animates).
+	#Range: -1 ~ 1000000
+	max_animated_per_player = -1
+	#The stage the plants past the limit show: 0 (just planted) to 7; 7 is each plant's last stage.
+	#Range: 0 ~ 7
+	fixed_stage = 7
+
+[animations]
+	#[Recommended: true] One Hit Kill's animation: the wielder and the target held still, the
+	#totems and shields breaking one by one, then the strike. Turning it off is NOT recommended:
+	#the target dies at once, with nothing to see (its totems and shields are still used up).
+	one_hit_kill = true
+	#[Recommended: true] The Infinity Sword specials' animations. Turning it off is NOT recommended:
+	#the spin hits its area at once, with nothing to see and nothing held in place; the spike field
+	#still holds its targets and hurts them for its ten seconds, but no spikes are drawn.
+	sword_specials = true
+
+[hit_kill_swords]
+	#Enable or disable the One Hit Kill Infinity Sword (the 8-sword altar ritual and its instant-kill power).
+	one_hit_kill_sword = true
+	#Enable or disable the Avaritia Execution Infinity Sword (LilCastiel's 9x9 ritual, non-repairable charges, mutual instant-kill, Looting 20).
+	avaritia_execution_sword = true
+	#Number of uses (special durability) for the Avaritia Execution Infinity Sword. 0 = infinite uses (never consumed). Default: 0 (infinite).
+	#Range: > 0
+	avaritia_execution_uses = 0
+
+[bees]
+	#Bees the Random Bee Egg will never produce.
+	#Each entry is matched against the bee id as a case insensitive substring.
+	#Productive Bees ids look like productivebees:starry (its file is atm/starry.json), so an
+	#entry can be as precise as "atm/starry" or as broad as "vibranium".
+	#Leave the list empty to allow every bee.
+	random_bee_egg_blocklist = ["atm/allthemodium", "atm/unobtainium", "atm/vibranium", "atm/starry", "atm/patrick", "atm/gregstar"]
+
+[machines]
+	#The tiered furnaces (Inferium to Infinity). Off: no recipe, hidden (placed ones keep working). Restart after changing.
+	tiered_furnaces = true
+	#The tiered chests and barrels, their Tier Upgrades and the Packing Tape. Off: no recipe, hidden (placed ones keep working). Restart after changing.
+	tiered_storage = true
+	#The Storage Controller and its Storage Cable. Off: no recipe, hidden (placed ones keep working). Restart after changing.
+	storage_controller = true
+	#The Temporal Machine. Off: no recipe, hidden (placed ones keep working). Restart after changing.
+	temporal_machine = true
+	#The FE Generator. Off: no recipe, hidden (placed ones keep working). Restart after changing.
+	fe_generator = true
+	#The Liquid Dose Generator. Off: no recipe, hidden (placed ones keep working). Restart after changing.
+	liquid_generator = true
+	#The Chemical Dose Generator. Off: no recipe, hidden (placed ones keep working). Restart after changing.
+	chemical_generator = true
+	#The Kinetic Generator (requires Create). Off: no recipe, hidden (placed ones keep working). Restart after changing.
+	kinetic_generator = true
+	#The Magic Dose Generator. Off: no recipe, hidden (placed ones keep working). Restart after changing.
+	magic_generator = true
+	#The Prismatic Growth Accelerator. Off: no recipe, hidden (placed ones keep working). Restart after changing.
+	prismatic_growth_accelerator = true
+	#The Infinity Growth Accelerator. Off: no recipe, hidden (placed ones keep working). Restart after changing.
+	infinity_growth_accelerator = true
+	#The Infinity Harvester. Off: no recipe, hidden (placed ones keep working). Restart after changing.
+	infinity_harvester = true
+	#The Supremium and Infinity Tinkering Tables. Off: no recipe, hidden (placed ones keep working). Restart after changing.
+	tinkering_tables = true
+	#The Plant Controller and its upgrades. Off: no recipe, hidden (placed ones keep working). Restart after changing.
+	plant_controller = true
+
+[upgrades]
+
+	[upgrades.scc]
+		#The Infinity Accelerator for SCC: Calculated Farming's Growth Calculator. Off: no recipe, hidden, not taken by the calculator. Restart after changing.
+		infinity_accelerator = true
+		#The Infinity Lens for SCC: Calculated Farming's Growth Calculator. Off: no recipe, hidden, not taken by the calculator. Restart after changing.
+		infinity_lens = true
+		#The Infinity Splitter for SCC: Calculated Farming's Growth Calculator. Off: no recipe, hidden, not taken by the calculator. Restart after changing.
+		infinity_splitter = true
+		#Growth time (in %) four Infinity Accelerators take off in the Growth Calculator; also the most
+		#all speed upgrades together take off. Each accelerator gives its share.
+		#Range: 1 ~ 99
+		infinity_accelerator_max_reduction = 90
+		#Fortune four Infinity Lenses reach in the Growth Calculator (past the tier's cap); also the top.
+		#Each lens gives a quarter. Fortune does not apply to Mystical Agriculture seeds (SCC's rule).
+		#Range: 1 ~ 64
+		infinity_lens_max_fortune = 12
+		#Parallel harvests four Infinity Splitters reach in the Growth Calculator (past the tier's cap,
+		#the calculator's own 1 included); also the top. Each splitter gives a quarter of the rest.
+		#Range: 2 ~ 64
+		infinity_splitter_max_parallel = 13
+
+	[upgrades.pipez]
+		#The recipe for Pipez's Infinity Upgrade (Ultimate Upgrade, Infinity Essence and Infinity Gemstones on the Infusion Altar). Off: no recipe. Restart after changing.
+		infinity_upgrade = true
+
+	[upgrades.logistics]
+		#The Infinity Node Upgrade for Logistics Networks (a tier above Netherite). Off: no recipe, hidden, and it no longer works. Restart after changing.
+		infinity_node_upgrade = true
+
+[difficulty]
+	#How hard the way to Infinity is, for the whole server (every player on it). Restart the game after changing it.
+	#NORMAL (recommended, the usual way): the mod as it is made.
+	#HARD: the Infinity Seed drops Infinity Fragments instead of essence. An Infinity Base is made in a 7x7
+	#grand ritual (the Infusion Altar and 48 pedestals around it), and each Infinity Essence on the Infusion
+	#Altar from an Infinity Base with 8 fragments around it. Making FE seeds costs twice the energy.
+	#AVARITIA: the Infinity Seed's grand ritual changes: the Seed of Seeds on the altar, Awakened Supremium or
+	#Insanium blocks on the four pedestals beside it (a cross), and one seed of each of this mod's crops (but
+	#those in avaritia_excluded_seeds) on any of the other pedestals of the 9x9 square.
+	#HARD_AVARITIA: HARD and AVARITIA together.
+	#MASTER: for modpacks; HARD's rules and values, and a harder way through for this mod's content.
+	#MASTER_PLUS: MASTER, and Mystical Agriculture's and its addons' content made harder too.
+	#Each world keeps its own mode (chosen by its creator in single player); this is the one for new
+	#worlds on a dedicated server and for worlds from before.
+	#Allowed Values: NORMAL, HARD, AVARITIA, HARD_AVARITIA, MASTER, MASTER_PLUS
+	mode = "HARD_AVARITIA"
+	#AVARITIA modes: this mod's seeds the Infinity Seed's ritual does not ask for (crop names, as in
+	#mysticalagricultureplus:<name>_seeds): the hardest to get, and those leading to gear past Infinity.
+	#Seeds of mods not installed are never asked for.
+	avaritia_excluded_seeds = ["plus_infinity", "atm_star", "chaos_shard", "antimatter", "fusion_fuel", "tritium", "deuterium", "atm_allthemodium", "atm_vibranium", "atm_unobtainium", "mekanism_alloy_radiance", "mekanism_alloy_thermonuclear", "mekanism_alloy_shining", "mekanism_alloy_spectrum", "atm_vibranium_allthemodium_alloy", "atm_unobtainium_allthemodium_alloy", "atm_unobtainium_vibranium_alloy", "dark_matter", "chronon", "astral_crystal", "galaxy_crystal"]
+
+[compat]
+
+	[compat.scc]
+		#SCC: Calculated Farming's Growth Calculator: more items it takes as upgrades, each as "item=kind:amount[:energy]"
+		#(kind: speed, yield or parallel; amount: how many of SCC's own upgrades one item counts as, decimals allowed).
+		#Speed adds to SCC's own (capped at 4) down to -90% growth time; yield and parallel add past the calculator tier's cap.
+		#energy (yield only): the energy factor per Fortune level the item gives (SCC's own: 1.25).
+		#This mod's Infinity Accelerator, Lens and Splitter are set in upgrades.scc instead.
+		#Example: "mysticalagricultureplus:infinity_upgrade=yield:2:1.5"
+		growth_calculator_upgrades = ["mysticalagricultureplus:infinity_accelerator=speed:2.58", "mysticalagricultureplus:infinity_lens=yield:3:1.5", "mysticalagricultureplus:infinity_splitter=parallel:3"]
+

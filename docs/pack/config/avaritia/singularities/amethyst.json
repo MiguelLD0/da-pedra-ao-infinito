@@ -1,0 +1,14 @@
+{
+  "name": "singularity.avaritia.amethyst",
+  "colors": [
+    "54398a",
+    "b38ef3"
+  ],
+  "ingredient": {
+    "tag": "forge:storage_blocks/amethyst"
+  },
+  "count": 80,
+  "calculator": true,
+  "catalyst": true,
+  "enabled": false
+}

@@ -1,0 +1,111 @@
+
+#Settings
+["Neutron Collector Ticks"]
+	#How many ticks the Neutron Collector product should be collected per time. Base is 1 speed = 355.55 sec, 2 = 177,775 sec
+	#Range: > 1
+	speed = 1
+
+["Gaping Void Scale"]
+	#Size of gaping void. Default 1
+	#Range: > 0
+	modifier = 1
+
+["Destruction of the black hole"]
+	#Disable if you don't want the black hole to break blocks.
+	enabled = true
+
+["Unlimited Balance"]
+	#Add clay singularity if there is Botania or Mekanism mod, but first reload the singularity config
+	enabled = true
+
+["Explosion of the black hole at the end of its life"]
+	#Disable this if you don't want the black hole to explode at the end of its life.
+	enabled = true
+
+["Matter Cluster Count"]
+	#Maximum amount of items in a matter cluster
+	#Range: > 0
+	size = 4096
+
+["Cost Modifier"]
+	#Added to the existing modifier to make prices more expensive or cheaper. Can be negative.
+	#Range: > 0
+	modifier = 0
+
+["Destroyer Radius"]
+	#Range of breaking radius
+	#Range: > 0
+	range = 8
+
+["Infinity Bow Damage"]
+	#Damage from the Infinite Bow
+	#Range: 0.0 ~ 1.7976931348623157E308
+	amount = 60.0
+
+["Hummer Radius"]
+	#Range of breaking radius
+	#Range: > 0
+	range = 8
+
+["Neutron pile EMC"]
+	#Amount of EMC for neutron pile (ProjectE)
+	#Range: > 0
+	amount = 7200
+
+["Axe Radius"]
+	#Range of breaking radius
+	#Range: > 0
+	range = 13
+
+["Axe Steps"]
+	#Range of breaking radius steps
+	#Range: > 0
+	range = 32
+
+["Bedrock-eating mode"]
+	#Mode of eating bedrock. 0 - does not break bedrock at all. 1 - breaks bedrock only in hammer mode, without dropping the item. 2 - breaks bedrock in any mode, dropping the bedrock.
+	#Range: > -1
+	mode = 1
+
+["Hoe Radius"]
+	#Range of attempting hoe radius
+	#Range: > 0
+	range = 4
+
+["Sword Damage for infinity"]
+	#Amount of damage for infinity armor
+	#Range: > 0
+	amount = 2
+
+["Heaven amount arrows"]
+	#The number of arrows falling created by Infinity Bow
+	#Range: > 0
+	amount = 30
+
+["The speed of the Infinity Boots"]
+	#Disable if the Infinity Boots' speed boost is too ridiculous
+	enabled = true
+
+["Cost Multiplier"]
+	#Added to the existing multiplier to make prices more expensive or cheaper. Can be negative.
+	#Range: > 0
+	multiplier = 0
+
+["Gaping Void Suck Range"]
+	#Max range of Gaping Void to suck entities. Default is 20
+	#Range: > 1
+	range = 20
+
+["Gaping Void Suck Speed"]
+	#Sucking speed factor of Gaping Void. Default is 0.075
+	#Range: 0.0 ~ 1.7976931348623157E308
+	speed = 0.075
+
+["Aoe Trash Defaults"]
+	#Use tooltip, example: minecraft:grass_block, minecraft:stone
+	"Trash of matter clusters" = "[dirt, sand, gravel, cobblestone, netherrack, granite, diorite, andesite]"
+
+["Night vision of the Infinity Helmet"]
+	#Disable if the Infinity Helmet' night vision
+	enabled = true
+

@@ -1,0 +1,482 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_09_rede"
+	group: ""
+	icon: "ae2:controller"
+	id: "3A00000900000000"
+	order_index: 9
+	quest_links: [
+		{
+			id: "3B00000900010000"
+			linked_quest: "3C00000500050000"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			id: "3B00000900020000"
+			linked_quest: "3C00000600030000"
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			id: "3B00000900030000"
+			linked_quest: "3C00000700050000"
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			id: "3B00000900040000"
+			linked_quest: "3C00000700080000"
+			x: 8.0d
+			y: 4.0d
+		}
+	]
+	quests: [
+		{
+			description: ["Comece com ferro e cobre. Alimente o carregador com energia ou use a manivela do AE2. Carregue uma bússola comum para localizar meteoritos."]
+			id: "3C00000900010000"
+			rewards: [{
+				id: "3E00000900010000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000900010001"
+				item: "ae2:charger"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "A busca pelos meteoritos"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000900010000"]
+			description: ["Siga a bússola até a pedra celeste. Procure o bloco misterioso no interior do meteorito. Guarde pedra celeste para o controlador ME."]
+			id: "3C00000900020000"
+			rewards: [{
+				id: "3E00000900020000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000900020001"
+				item: "ae2:meteorite_compass"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O que caiu do céu"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000900020000"]
+			description: ["Encontre os cristais no meteorito. Preserve os blocos de crescimento e espere os aglomerados amadurecerem para colher."]
+			id: "3C00000900030000"
+			rewards: [{
+				id: "3E00000900030000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000900030001"
+				item: "ae2:certus_quartz_crystal"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma fonte de Certus"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000900030000"]
+			description: ["Jogue na mesma fonte de água Certus carregado, pó de redstone e quartzo do Nether. Recolha Fluix para cabos e componentes."]
+			id: "3C00000900040000"
+			rewards: [{
+				id: "3E00000900040000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000900040001"
+				item: "ae2:fluix_crystal"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma reação na água"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000900020000"]
+			description: ["Recolha as matrizes de lógica, engenharia, cálculo e silício do meteorito. Guarde o conjunto para copiar as matrizes e preparar impressoras dedicadas."]
+			id: "3C00000900050000"
+			rewards: [{
+				id: "3E00000900050000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000900050001"
+					item: "ae2:logic_processor_press"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000900050002"
+					item: "ae2:engineering_processor_press"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000900050003"
+					item: "ae2:calculation_processor_press"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000900050004"
+					item: "ae2:silicon_press"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Quatro matrizes"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3C00000500050000"
+				"3C00000600030000"
+			]
+			description: ["A Inscriber usa um capacitor básico do Ender IO e um circuito avançado do Mekanism. Ligue a máquina à energia e use uma matriz de cada vez."]
+			id: "3C00000900060000"
+			rewards: [{
+				id: "3E00000900060000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000900060001"
+				item: "ae2:inscriber"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Impressora industrial"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"3C00000900050000"
+				"3C00000900060000"
+			]
+			description: ["Consulte a receita do silício no JEI. Use a matriz de silício na Inscriber e separe uma peça impressa para cada processador."]
+			id: "3C00000900070000"
+			rewards: [{
+				id: "3E00000900070000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000900070001"
+				item: "ae2:printed_silicon"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Silício impresso"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000900070000"]
+			description: ["Imprima ouro para lógica, Certus para cálculo e diamante para engenharia. Na segunda passagem, junte o circuito impresso com redstone e silício impresso."]
+			id: "3C00000900080000"
+			rewards: [{
+				id: "3E00000900080000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000900080001"
+					item: "ae2:logic_processor"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000900080002"
+					item: "ae2:calculation_processor"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000900080003"
+					item: "ae2:engineering_processor"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Os três processadores"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000900040000"]
+			description: ["Alimente o aceitador de energia e instale cabos de vidro Fluix. Uma rede pequena funciona sem controlador. Guarde canais para o drive e o terminal."]
+			id: "3C00000900090000"
+			rewards: [{
+				id: "3E00000900090000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000900090001"
+					item: "ae2:energy_acceptor"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000900090002"
+					item: "ae2:fluix_glass_cable"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Da rede FE para a ME"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3C00000900090000"
+				"3C00000900080000"
+				"3C00000700050000"
+			]
+			description: ["A nova receita do Drive ME usa plástico no centro. Faça uma célula de itens de 1k e coloque-a no drive. O limite de tipos é separado do espaço ocupado."]
+			id: "3C000009000A0000"
+			rewards: [{
+				id: "3E000009000A0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D000009000A0001"
+					item: "ae2:drive"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D000009000A0002"
+					item: "ae2:item_storage_cell_1k"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "A primeira célula de itens"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C000009000A0000"]
+			description: ["Transforme o terminal comum em um de fabricação com bancada e processador de cálculo. Ligue ao cabo e teste o depósito e a retirada de itens."]
+			id: "3C000009000B0000"
+			rewards: [{
+				id: "3E000009000B0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000009000B0001"
+				item: "ae2:crafting_terminal"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Tudo ao alcance"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C000009000B0000"]
+			description: ["Ligue um barramento de armazenamento ao controlador de gavetas. Configure prioridade para enviar recursos abundantes para as gavetas antes das células."]
+			id: "3C000009000C0000"
+			rewards: [{
+				id: "3E000009000C0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000009000C0001"
+				item: "ae2:storage_bus"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Gavetas na rede"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3C000009000B0000"
+				"3C00000700080000"
+			]
+			description: ["Use uma estrutura simples do Industrial Foregoing e um capacitor de duas camadas na nova receita. Conecte o controlador e verifique os canais por face. Faça outro para o núcleo de fusão."]
+			id: "3C000009000D0000"
+			rewards: [{
+				id: "3E000009000D0000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D000009000D0001"
+				item: "ae2:controller"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Crescimento da rede"
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C000009000D0000"]
+			description: ["A unidade de fabricação agora leva duas placas de plástico. Não a instale ainda. Combine com um componente de armazenamento para dar memória ao processador."]
+			id: "3C000009000E0000"
+			rewards: [{
+				id: "3E000009000E0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000009000E0001"
+				item: "ae2:crafting_unit"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Um cérebro para a rede"
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C000009000E0000"]
+			description: ["Combine uma unidade de fabricação e um componente de 1k. Coloque o bloco na rede para aceitar o primeiro pedido de fabricação automática."]
+			id: "3C000009000F0000"
+			rewards: [{
+				id: "3E000009000F0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000009000F0001"
+				item: "ae2:1k_crafting_storage"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Memória de fabricação"
+			x: 14.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C000009000B0000"]
+			description: ["Codifique uma receita simples como tábuas no terminal de padrões. Insira o padrão no provedor e conecte-o à rede."]
+			id: "3C00000900100000"
+			rewards: [{
+				id: "3E00000900100000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000900100001"
+					item: "ae2:pattern_encoding_terminal"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000900100002"
+					item: "ae2:pattern_provider"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Padrões de fabricação"
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3C00000900100000"
+				"3C000009000F0000"
+			]
+			description: ["O montador molecular pede um mecanismo de precisão do Create. Encoste-o no provedor. Solicite as tábuas pelo terminal e acompanhe o pedido."]
+			id: "3C00000900110000"
+			rewards: [{
+				id: "3E00000900110000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000900110001"
+				item: "ae2:molecular_assembler"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Seu primeiro pedido ME"
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000900110000"]
+			description: ["Automatize os componentes de 1k, 4k, 16k, 64k e 256k em sequência. Guarde o último sem carcaça para a célula criativa do final."]
+			id: "3C00000900120000"
+			rewards: [{
+				id: "3E00000900120000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000900120001"
+				item: "ae2:cell_component_256k"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O maior componente desta linha"
+			x: 14.0d
+			y: 0.0d
+		}
+	]
+	title: "10 • Applied Energistics 2 • A rede ME"
+}

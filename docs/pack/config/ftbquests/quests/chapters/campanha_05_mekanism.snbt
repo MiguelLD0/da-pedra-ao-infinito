@@ -1,0 +1,389 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_05_mekanism"
+	group: ""
+	icon: "mekanism:metallurgic_infuser"
+	id: "3A00000500000000"
+	order_index: 5
+	quest_links: [
+		{
+			id: "3B00000500010000"
+			linked_quest: "3C00000200090000"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "3B00000500020000"
+			linked_quest: "3C000003000D0000"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3B00000500030000"
+			linked_quest: "3C00000400050000"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "3B00000500040000"
+			linked_quest: "3C000004000F0000"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			id: "3B00000500050000"
+			linked_quest: "3C000004000B0000"
+			x: 2.0d
+			y: 2.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["3C00000200090000"]
+			description: ["Asse o ósmio bruto numa fornalha comum. Faça estoque. Você também vai usar esse metal na infusão e nas carcaças."]
+			id: "3C00000500010000"
+			rewards: [{
+				id: "3E00000500010000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000500010001"
+				item: "mekanism:ingot_osmium"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Ósmio para os circuitos"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3C00000500010000"
+				"3C000003000D0000"
+				"3C00000400050000"
+			]
+			description: ["Linha superior — estrutura Thermal, fornalha e molde de lingote do Tinkers. Centro — redstone, ósmio e redstone. Base — mecanismo de precisão, fornalha e bronze de ametista. O molde será consumido."]
+			id: "3C00000500020000"
+			rewards: [{
+				id: "3E00000500020000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000500020001"
+				item: "mekanism:metallurgic_infuser"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Três oficinas, um infusor"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000500020000"]
+			description: ["Conecte o dínamo e abasteça a entrada de infusão com redstone. Processe ósmio para fazer circuitos. Separe alguns para o altar de infusão e o chassi do Ender IO."]
+			id: "3C00000500030000"
+			rewards: [{
+				id: "3E00000500030000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000500030001"
+				item: "mekanism:basic_control_circuit"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Primeiro circuito"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000500020000"]
+			description: ["Agora processe ferro no lugar do ósmio. Use infusores separados para cada material de infusão se puder. Esvaziar o tanque perde o saldo."]
+			id: "3C00000500040000"
+			rewards: [{
+				id: "3E00000500040000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000500040001"
+				item: "mekanism:alloy_infused"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Ferro com redstone"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3C00000500030000"
+				"3C00000500040000"
+			]
+			description: ["Ponha um circuito básico entre duas ligas infundidas. O avançado entra na Inscriber do AE2 e na melhoria reforçada do Thermal."]
+			id: "3C00000500050000"
+			rewards: [{
+				id: "3E00000500050000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000500050001"
+				item: "mekanism:advanced_control_circuit"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Circuitos verdes e vermelhos"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C00000500050000"]
+			description: ["Leve o gerador eólico para uma área alta e desobstruída. Ligue a saída à rede e acompanhe a produção antes de acrescentar mais máquinas."]
+			id: "3C00000500060000"
+			rewards: [{
+				id: "3E00000500060000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000500060001"
+				item: "mekanismgenerators:wind_generator"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Energia acima da oficina"
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C00000500060000"]
+			description: ["Faça um cubo de energia básico. Ajuste as faces para carregar equipamentos e absorver picos de consumo."]
+			id: "3C00000500070000"
+			rewards: [{
+				id: "3E00000500070000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000500070001"
+				item: "mekanism:basic_energy_cube"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Reserva do turno"
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3C00000500030000"
+				"3C000004000F0000"
+				"3C000004000B0000"
+			]
+			description: ["Use quatro barras de aço, vidro, ósmio, um componente de aço do Immersive e uma barra de Invar do Thermal. Guarde carcaças para a linha de processamento."]
+			id: "3C00000500080000"
+			rewards: [{
+				id: "3E00000500080000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000500080001"
+				item: "mekanism:steel_casing"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma carcaça entre três mods"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000500080000"]
+			description: ["Use a câmara para aumentar o rendimento dos materiais de infusão. Experimente redstone e diamante. Confira no JEI a quantidade de entrada de cada minério."]
+			id: "3C00000500090000"
+			rewards: [{
+				id: "3E00000500090000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000500090001"
+				item: "mekanism:enrichment_chamber"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Enriqueça os insumos"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000500080000"]
+			description: ["Triture carvão para o aço escuro do Ender IO. Triture material vegetal aceito no JEI para conseguir biocombustível para a linha de etileno."]
+			id: "3C000005000A0000"
+			rewards: [{
+				id: "3E000005000A0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000005000A0001"
+				item: "mekanism:crusher"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Pó para as ligas"
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"3C00000500090000"
+				"3C00000500050000"
+			]
+			description: ["Com o tanque de infusão livre, insira diamante enriquecido e processe liga infundida. Separe duas ligas reforçadas por circuito elite."]
+			id: "3C000005000B0000"
+			rewards: [{
+				id: "3E000005000B0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000005000B0001"
+				item: "mekanism:alloy_reinforced"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Infusão de diamante"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C000005000B0000"]
+			description: ["Combine um circuito avançado com duas ligas reforçadas. Reserve alguns para a linha de fissão."]
+			id: "3C000005000C0000"
+			rewards: [{
+				id: "3E000005000C0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000005000C0001"
+				item: "mekanism:elite_control_circuit"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Circuito de elite"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C000005000B0000"]
+			description: ["Enriqueça obsidiana, depois use infusão de diamante no pó para obter obsidiana refinada. Use o pó refinado como material de infusão sobre liga reforçada."]
+			id: "3C000005000D0000"
+			rewards: [{
+				id: "3E000005000D0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000005000D0001"
+				item: "mekanism:alloy_atomic"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "A última liga"
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"3C000005000C0000"
+				"3C000005000D0000"
+			]
+			description: ["Use duas ligas atômicas e o circuito elite. Não gaste todas as ligas em circuitos. Os núcleos de dracônio também precisam delas."]
+			id: "3C000005000E0000"
+			rewards: [{
+				id: "3E000005000E0000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D000005000E0001"
+				item: "mekanism:ultimate_control_circuit"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Circuito supremo"
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C00000500030000"]
+			description: ["Reúna as ferramentas de aço pedidas pelo Mekanism Tools no JEI. O paxel economiza espaço na mochila durante as expedições."]
+			id: "3C000005000F0000"
+			rewards: [{
+				id: "3E000005000F0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000005000F0001"
+				item: {
+					Count: 1
+					id: "mekanismtools:steel_paxel"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Três ferramentas em uma"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C000005000B0000"]
+			description: ["Coloque uma liga reforçada de cada lado da cabeça de perfuração. Recarregue a broca antes de levar para a mina."]
+			id: "3C00000500100000"
+			rewards: [{
+				id: "3E00000500100000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000500100001"
+				item: "thermal:flux_drill"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Broca elétrica do Thermal"
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+	title: "06 • Mekanism • A primeira fábrica"
+}

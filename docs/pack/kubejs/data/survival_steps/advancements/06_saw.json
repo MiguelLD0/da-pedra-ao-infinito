@@ -1,0 +1,31 @@
+{
+  "parent": "survival_steps:05_workbench",
+  "display": {
+    "icon": {
+      "item": "natprog:flint_saw"
+    },
+    "title": {
+      "text": "6 — Cortar melhor"
+    },
+    "description": {
+      "text": "Faça uma serra de sílex para aproveitar melhor a madeira"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "saw": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["natprog:flint_saw"]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [["saw"]]
+}

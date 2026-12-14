@@ -1,0 +1,31 @@
+{
+  "parent": "survival_steps:03_hatchet",
+  "display": {
+    "icon": {
+      "item": "minecraft:oak_planks"
+    },
+    "title": {
+      "text": "4 — Madeira trabalhada"
+    },
+    "description": {
+      "text": "Use a machadinha para descascar um tronco e transforme-o em tábuas"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "planks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "minecraft:planks"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [["planks"]]
+}

@@ -1,0 +1,242 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_18_final"
+	group: ""
+	icon: "ae2:creative_energy_cell"
+	id: "3A00001200000000"
+	order_index: 18
+	quest_links: [
+		{
+			id: "3B00001200010000"
+			linked_quest: "3C00000500050000"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			id: "3B00001200020000"
+			linked_quest: "3C000006000B0000"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3B00001200030000"
+			linked_quest: "3C00000E00110000"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "3B00001200040000"
+			linked_quest: "3C00000C000F0000"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "3B00001200050000"
+			linked_quest: "3C00000D00070000"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			id: "3B00001200060000"
+			linked_quest: "3C00000D00020000"
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "3B00001200070000"
+			linked_quest: "3C000007000E0000"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			id: "3B00001200080000"
+			linked_quest: "3C00000900120000"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			id: "3B00001200090000"
+			linked_quest: "3C00000800110000"
+			x: 8.0d
+			y: 2.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["3C00000500050000"]
+			description: ["Use o circuito avançado do Mekanism com a melhoria endurecida, electrum, quartzo e engrenagens de Signalum. Esta peça será consumida na última melhoria."]
+			id: "3C00001200010000"
+			rewards: [{
+				id: "3E00001200010000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001200010001"
+				item: "thermal:upgrade_augment_2"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Reforço eletrônico"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3C00001200010000"
+				"3C000006000B0000"
+			]
+			description: ["A melhoria ressonante agora exige o capacitor octádico do Ender IO. Reserve outro capacitor para a grade de 9×9."]
+			id: "3C00001200020000"
+			rewards: [{
+				id: "3E00001200020000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001200020001"
+				item: "thermal:upgrade_augment_3"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Última melhoria Thermal"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C00000E00110000"]
+			description: ["Faça células densas do AE2 para a grade de 9×9. Prepare também processadores de engenharia e lingotes do Infinito do Avaritia. A receita completa está no JEI."]
+			id: "3C00001200030000"
+			rewards: [{
+				id: "3E00001200030000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001200030001"
+				item: "ae2:dense_energy_cell"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "A reserva de energia ME"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3C00001200020000"
+				"3C00001200030000"
+				"3C00000C000F0000"
+				"3C00000D00070000"
+				"3C00000D00020000"
+				"3C000007000E0000"
+				"3C00000900120000"
+				"3C00000800110000"
+			]
+			description: ["Monte a célula criativa do AE2 na bancada extrema. Além das peças ME e do Infinito, separe núcleo caótico, antimatéria, controlador de fusão, estrutura suprema, componente de 256k, montador molecular, melhoria ressonante, lingote de Insanium e capacitor octádico. Conecte a célula à rede ME. Campanha concluída!"]
+			id: "3C00001200040000"
+			rewards: [{
+				id: "3E00001200040000"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00001200040001"
+				item: "ae2:creative_energy_cell"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Da pedra ao infinito"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000E00110000"]
+			description: ["Prepare o compartimento criativo do Mekanism na bancada extrema. Use a receita com compartimentos supremos e componentes do reator de fusão."]
+			id: "3C00001200050000"
+			rewards: [{
+				id: "3E00001200050000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001200050001"
+				item: "mekanism:creative_bin"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Extra • Estoque sem fim"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000E00110000"]
+			description: ["Use tanques de fluido supremos, válvulas, vidro estrutural e materiais do Infinito. A receita está na bancada extrema."]
+			id: "3C00001200060000"
+			rewards: [{
+				id: "3E00001200060000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001200060001"
+				item: "mekanism:creative_fluid_tank"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Extra • Reserva de líquidos"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C00000E00110000"]
+			description: ["Faça o tanque químico criativo. Confira se está usando tanques químicos supremos na grade, pois a versão de fluidos tem uma receita parecida."]
+			id: "3C00001200070000"
+			rewards: [{
+				id: "3E00001200070000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001200070001"
+				item: "mekanism:creative_chemical_tank"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Extra • Reserva química"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C00000E00110000"]
+			description: ["Combine cubos supremos, componentes de indução e ingredientes do Avaritia. Este cubo alimenta máquinas externas à rede ME."]
+			id: "3C00001200080000"
+			rewards: [{
+				id: "3E00001200080000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00001200080001"
+				item: "mekanism:creative_energy_cube"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Extra • Energia para as máquinas"
+			x: 6.0d
+			y: 4.0d
+		}
+	]
+	title: "19 • Final • Da pedra ao infinito"
+}

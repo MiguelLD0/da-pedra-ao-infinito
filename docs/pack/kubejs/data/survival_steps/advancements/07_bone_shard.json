@@ -1,0 +1,31 @@
+{
+  "parent": "survival_steps:06_saw",
+  "display": {
+    "icon": {
+      "item": "natprog:bone_shard"
+    },
+    "title": {
+      "text": "7 — Uma ponta afiada"
+    },
+    "description": {
+      "text": "Lasque um osso usando sílex para conseguir uma lasca de osso"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "bone_shard": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["natprog:bone_shard"]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [["bone_shard"]]
+}

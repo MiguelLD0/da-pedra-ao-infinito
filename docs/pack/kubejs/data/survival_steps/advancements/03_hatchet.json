@@ -1,0 +1,31 @@
+{
+  "parent": "survival_steps:02_flint",
+  "display": {
+    "icon": {
+      "item": "natprog:flint_hatchet"
+    },
+    "title": {
+      "text": "3 — A primeira lâmina"
+    },
+    "description": {
+      "text": "Faça uma machadinha de sílex com três sílex e um graveto"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "hatchet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["natprog:flint_hatchet"]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [["hatchet"]]
+}

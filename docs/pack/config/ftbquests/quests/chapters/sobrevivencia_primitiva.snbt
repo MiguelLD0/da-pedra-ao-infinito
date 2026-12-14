@@ -1,0 +1,216 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "sobrevivencia_primitiva"
+	group: ""
+	icon: "natprog:stone_pebble"
+	id: "1000000000000000"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Recolha uma pedrinha do chão."]
+			icon: "natprog:stone_pebble"
+			id: "1000000000000001"
+			tasks: [{
+				advancement: "survival_steps:01_pebble"
+				criterion: "pebble"
+				id: "2000000000000001"
+				type: "advancement"
+			}]
+			title: "1 — Uma pedra na mão"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000000001"]
+			description: ["Use as pedrinhas para obter o primeiro sílex."]
+			icon: "minecraft:flint"
+			id: "1000000000000002"
+			tasks: [{
+				advancement: "survival_steps:02_flint"
+				criterion: "flint"
+				id: "2000000000000002"
+				type: "advancement"
+			}]
+			title: "2 — Lascar o sílex"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000000002"]
+			description: ["Fabrique a machadinha de sílex para começar a trabalhar a madeira."]
+			icon: {
+				Count: 1
+				id: "natprog:flint_hatchet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000003"
+			tasks: [{
+				advancement: "survival_steps:03_hatchet"
+				criterion: "hatchet"
+				id: "2000000000000003"
+				type: "advancement"
+			}]
+			title: "3 — A primeira lâmina"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000000003"]
+			description: ["Use a machadinha para descascar um tronco e transformar madeira em tábuas."]
+			icon: "minecraft:oak_planks"
+			id: "1000000000000004"
+			tasks: [{
+				advancement: "survival_steps:04_planks"
+				criterion: "planks"
+				id: "2000000000000004"
+				type: "advancement"
+			}]
+			title: "4 — Madeira trabalhada"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000000004"]
+			description: ["Monte uma bancada de trabalho para criar ferramentas melhores."]
+			icon: "minecraft:crafting_table"
+			id: "1000000000000005"
+			tasks: [{
+				advancement: "survival_steps:05_workbench"
+				criterion: "workbench"
+				id: "2000000000000005"
+				type: "advancement"
+			}]
+			title: "5 — Um lugar para trabalhar"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000000005"]
+			description: ["Faça uma serra de sílex para aproveitar melhor os troncos."]
+			icon: {
+				Count: 1
+				id: "natprog:flint_saw"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000006"
+			tasks: [{
+				advancement: "survival_steps:06_saw"
+				criterion: "saw"
+				id: "2000000000000006"
+				type: "advancement"
+			}]
+			title: "6 — Cortar melhor"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000000006"]
+			description: ["Obtenha e lasque um osso para produzir uma lasca de osso."]
+			icon: {
+				Count: 1
+				id: "natprog:bone_shard"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000007"
+			tasks: [{
+				advancement: "survival_steps:07_bone_shard"
+				criterion: "bone_shard"
+				id: "2000000000000007"
+				type: "advancement"
+			}]
+			title: "7 — Uma ponta afiada"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000000007"]
+			description: ["Fabrique a picareta de osso para avançar na mineração."]
+			icon: {
+				Count: 1
+				id: "natprog:bone_pickaxe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1000000000000008"
+			tasks: [{
+				advancement: "survival_steps:08_bone_pickaxe"
+				criterion: "bone_pickaxe"
+				id: "2000000000000008"
+				type: "advancement"
+			}]
+			title: "8 — A ferramenta de mineração"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000000008"]
+			description: ["Faça uma garrafa de vidro para poder armazenar água."]
+			icon: "minecraft:glass_bottle"
+			id: "1000000000000009"
+			tasks: [{
+				advancement: "survival_steps:09_glass_bottle"
+				criterion: "glass_bottle"
+				id: "2000000000000009"
+				type: "advancement"
+			}]
+			title: "9 — Um recipiente"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000000009"]
+			description: ["Encha a garrafa com água limpa."]
+			icon: "minecraft:potion"
+			id: "100000000000000A"
+			tasks: [{
+				advancement: "survival_steps:10_water_bottle"
+				criterion: "water_bottle"
+				id: "200000000000000A"
+				type: "advancement"
+			}]
+			title: "10 — Água armazenada"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["100000000000000A"]
+			description: ["Prepare um cantil reutilizável para as explorações longas."]
+			icon: "droplets_of_thirst:canteen"
+			id: "100000000000000B"
+			tasks: [{
+				advancement: "survival_steps:09_canteen"
+				criterion: "canteen"
+				id: "200000000000000B"
+				type: "advancement"
+			}]
+			title: "11 — Uma reserva de água"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["100000000000000B"]
+			description: ["Beba água de um cantil, waterskin ou garrafa para controlar a sede."]
+			icon: "droplets_of_thirst:canteen"
+			id: "100000000000000C"
+			tasks: [{
+				advancement: "survival_steps:10_first_drink"
+				criterion: ""
+				id: "200000000000000C"
+				type: "advancement"
+			}]
+			title: "12 — O primeiro gole"
+			x: 22.0d
+			y: 0.0d
+		}
+	]
+	title: "Sobrevivência Primitiva"
+}

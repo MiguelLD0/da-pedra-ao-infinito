@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "natprog:stone_pebble"
+    },
+    "title": {
+      "text": "Sobrevivência Primitiva"
+    },
+    "description": {
+      "text": "Construa sua sobrevivência desde o primeiro recurso"
+    },
+    "background": "minecraft:textures/block/grass_block_top.png",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "start": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "requirements": [
+    [
+      "start"
+    ]
+  ]
+}

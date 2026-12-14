@@ -1,0 +1,335 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_07_polimeros"
+	group: ""
+	icon: "industrialforegoing:dissolution_chamber"
+	id: "3A00000700000000"
+	order_index: 7
+	quest_links: [
+		{
+			id: "3B00000700010000"
+			linked_quest: "3C00000500030000"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3B00000700020000"
+			linked_quest: "3C00000600090000"
+			x: 6.0d
+			y: 2.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["3C00000500030000"]
+			description: ["Combine troncos, ferro e bloco de redstone com bobina RF e circuito básico. Faça várias estruturas rudimentares para o início da linha."]
+			id: "3C00000700010000"
+			rewards: [{
+				id: "3E00000700010000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000700010001"
+				item: "industrialforegoing:machine_frame_pity"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Madeira, ferro e controle"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000700010000"]
+			description: ["Encoste a frente do extrator em um tronco. Veja o tanque encher e substitua a madeira quando ela se esgotar. Use um duto de fluido para tirar o látex."]
+			id: "3C00000700020000"
+			rewards: [{
+				id: "3E00000700020000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000700020001"
+				item: "industrialforegoing:fluid_extractor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Látex dos troncos"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000700020000"]
+			description: ["Conecte água, látex e energia na unidade de processamento. Confira a configuração de cada face e reserve látex para a câmara de dissolução."]
+			id: "3C00000700030000"
+			rewards: [{
+				id: "3E00000700030000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000700030001"
+				item: "industrialforegoing:latex_processing_unit"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Separe água e látex"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000700030000"]
+			description: ["Espere a unidade produzir nove porções pequenas. Combine-as na bancada e pegue a borracha seca antes de assar."]
+			id: "3C00000700040000"
+			rewards: [{
+				id: "3E00000700040000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000700040001"
+				item: "industrialforegoing:dryrubber"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Nove pedaços de borracha"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000700040000"]
+			description: ["Asse a borracha seca. Automatize a retirada da fornalha quando tiver plástico suficiente para o Drive ME e para a câmara de dissolução."]
+			id: "3C00000700050000"
+			rewards: [{
+				id: "3E00000700050000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000700050001"
+				item: "industrialforegoing:plastic"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Plástico industrial"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000700050000"]
+			description: ["Coloque a semeadora sob a terra e o coletor de plantas na borda. Compare as duas áreas de trabalho e devolva sementes à semeadora."]
+			id: "3C00000700060000"
+			rewards: [{
+				id: "3E00000700060000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000700060001"
+					item: "industrialforegoing:plant_sower"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000700060002"
+					item: "industrialforegoing:plant_gatherer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Colheita automática"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3C00000600090000"
+				"3C00000700050000"
+			]
+			description: ["Use um capacitor de duas camadas do Ender IO no lugar de uma das barras de ouro. Separe tanques para os líquidos das próximas três estruturas."]
+			id: "3C00000700070000"
+			rewards: [{
+				id: "3E00000700070000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000700070001"
+				item: "industrialforegoing:dissolution_chamber"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Dissolução controlada"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000700070000"]
+			description: ["Use 250 mB de látex, plástico, estrutura rudimentar, tijolos do Nether, ferro e engrenagem de ouro. Guarde uma estrutura simples para o controlador ME."]
+			id: "3C00000700080000"
+			rewards: [{
+				id: "3E00000700080000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000700080001"
+				item: "industrialforegoing:machine_frame_simple"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Primeira estrutura por dissolução"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000700050000"]
+			description: ["Instale a fábrica de abate em uma área de criação. Drene separadamente a carne líquida e o slime rosa. Reserve 500 mB de slime rosa por estrutura avançada."]
+			id: "3C00000700090000"
+			rewards: [{
+				id: "3E00000700090000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000700090001"
+				item: "industrialforegoing:mob_slaughter_factory"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Dois reservatórios"
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"3C00000700080000"
+				"3C00000700090000"
+			]
+			description: ["Use a estrutura simples na câmara com slime rosa, fragmentos de netherita, plástico, ouro e engrenagem de diamante. As linhas de mineração e fusão usam este nível."]
+			id: "3C000007000A0000"
+			rewards: [{
+				id: "3E000007000A0000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D000007000A0001"
+				item: "industrialforegoing:machine_frame_advanced"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Plástico e detritos"
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C000007000A0000"]
+			description: ["Prepare a câmara de estase longe da base. Confira a área e mantenha energia estável antes de trazer o Wither para a instalação."]
+			id: "3C000007000B0000"
+			rewards: [{
+				id: "3E000007000B0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000007000B0001"
+				item: "industrialforegoing:stasis_chamber"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Contenção do Wither"
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C00000700070000"]
+			description: ["Use quatro painéis de vidro, corante roxo e 250 mB de látex. A lente roxa seleciona o gás éter na base de fluidos."]
+			id: "3C000007000C0000"
+			rewards: [{
+				id: "3E000007000C0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000007000C0001"
+				item: "industrialforegoing:laser_lens10"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "A lente roxa"
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"3C000007000C0000"
+				"3C000007000B0000"
+			]
+			description: ["Acople a broca à base de laser para fluidos. Alinhe a base sobre o Wither em estase e instale a lente roxa. Confira o fluido selecionado antes de conectar o tanque."]
+			id: "3C000007000D0000"
+			rewards: [{
+				id: "3E000007000D0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D000007000D0001"
+					item: "industrialforegoing:fluid_laser_base"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D000007000D0002"
+					item: "industrialforegoing:laser_drill"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Extraia o gás éter"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C000007000D0000"]
+			description: ["Na câmara use 135 mB de gás éter por estrutura, duas barras de netherita, duas engrenagens de diamante, plástico e uma estrutura avançada. Guarde uma para a célula criativa."]
+			id: "3C000007000E0000"
+			rewards: [{
+				id: "3E000007000E0000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D000007000E0001"
+				item: "industrialforegoing:machine_frame_supreme"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Estrutura suprema"
+			x: 2.0d
+			y: 4.0d
+		}
+	]
+	title: "08 • Industrial Foregoing • Do látex ao éter"
+}

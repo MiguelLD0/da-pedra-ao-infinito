@@ -1,0 +1,425 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_16_lar"
+	group: ""
+	icon: "refurbished_furniture:workbench"
+	id: "3A00001000000000"
+	order_index: 16
+	quest_links: [
+		{
+			id: "3B00001000010000"
+			linked_quest: "1000000000000005"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3B00001000020000"
+			linked_quest: "3C00000C00050000"
+			x: -2.0d
+			y: 6.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["1000000000000005"]
+			description: ["Comece com a gaveta de carvalho de um compartimento. Separe fileiras para pedra, minérios e essências antes de instalar o controlador."]
+			id: "3C00001000010000"
+			rewards: [{
+				id: "3E00001000010000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001000010001"
+				item: "storagedrawers:oak_full_drawers_1"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Um lugar para cada minério"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00001000010000"]
+			description: ["Combine uma gaveta com comparadores, pedra e diamante. Conecte as gavetas ao controlador e, mais tarde, use um barramento do AE2."]
+			id: "3C00001000020000"
+			rewards: [{
+				id: "3E00001000020000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001000020001"
+				item: "storagedrawers:controller"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Depósito central"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1000000000000005"]
+			description: ["Faça o cinzel do Chisel e teste variações de um bloco compatível no menu da ferramenta."]
+			id: "3C00001000030000"
+			rewards: [{
+				id: "3E00001000030000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001000030001"
+				item: "chisel:chisel"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Texturas da oficina"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00001000030000"]
+			description: ["Alterne ferro e pedra ao redor de um espaço vazio para o lote de 32 blocos industriais. Experimente as variantes do Factory Blocks."]
+			id: "3C00001000040000"
+			rewards: [{
+				id: "3E00001000040000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001000040001"
+				item: "factory_blocks:factory"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O piso da fábrica"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00001000040000"]
+			description: ["Combine cortador de pedras, madeira, lajes, ferro e redstone. A mesa do Refurbished Furniture tem seu próprio catálogo."]
+			id: "3C00001000050000"
+			rewards: [{
+				id: "3E00001000050000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001000050001"
+				item: "refurbished_furniture:workbench"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma marcenaria"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00001000050000"]
+			description: ["Produza uma mesa e uma cadeira de carvalho na marcenaria. Reserve um espaço para a cozinha."]
+			id: "3C00001000060000"
+			rewards: [{
+				id: "3E00001000060000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00001000060001"
+					item: "refurbished_furniture:oak_chair"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00001000060002"
+					item: "refurbished_furniture:oak_table"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Depois do expediente"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00001000060000"]
+			description: ["Faça a geladeira clara e o gerador claro do Refurbished. Verifique as conexões elétricas do próprio mod antes de ligar os aparelhos."]
+			id: "3C00001000070000"
+			rewards: [{
+				id: "3E00001000070000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00001000070001"
+					item: "refurbished_furniture:light_fridge"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00001000070002"
+					item: "refurbished_furniture:light_electricity_generator"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Cozinha equipada"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00001000060000"]
+			description: ["Use tronco, folhas e mudas de pinheiro com ouro e pó de pedra luminosa. Monte a árvore do DecorationX e prepare a casa para o inverno."]
+			id: "3C00001000080000"
+			rewards: [{
+				id: "3E00001000080000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001000080001"
+				item: "decorationx_christmas:grand_tree"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O inverno na sala"
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C00001000020000"]
+			description: ["Fabrique o controle do WaterFrames para configurar os aparelhos da sala. Os objetivos deste ramo só pedem os itens."]
+			id: "3C00001000090000"
+			rewards: [{
+				id: "3E00001000090000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001000090001"
+				item: "waterframes:remote"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Controle da sala"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00001000090000"]
+			description: ["Na bancada, combine ferro, vidro escurecido e o controle. Reserve uma parede para a televisão do WaterFrames."]
+			id: "3C000010000A0000"
+			rewards: [{
+				id: "3E000010000A0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000010000A0001"
+				item: "waterframes:tv"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Cinema em casa"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C000010000A0000"]
+			description: ["Faça outro controle e combine-o com blocos de ferro, ametista e pedra luminosa para montar o projetor."]
+			id: "3C000010000B0000"
+			rewards: [{
+				id: "3E000010000B0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000010000B0001"
+				item: "waterframes:projector"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma tela maior"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Busque uma élitra em um navio do End. A bancada vai consumi-la. Se você usa a sua para voltar à base, guarde uma segunda."
+				"Ponha a élitra no centro, lágrimas de ghast nos quatro cantos, blocos de diamante acima e abaixo e barras de Manyullyn nas laterais. Na fundição do Tinkers, use três partes de cobalto para uma de detritos ancestrais."
+				"Este aro ainda não permite voar. Passe cada anel pelo inventário e confira a missão antes de usá-lo na próxima receita."
+			]
+			id: "3C000010000D0000"
+			rewards: [{
+				id: "3E000010000D0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000010000D0001"
+				item: "angelring:diamond_ring"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Diamond Ring • Asas na fundição"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C00000C00050000", "3C000010000D0000"]
+			description: [
+				"Derrote o Wither e separe duas estrelas do Nether. Na bancada, coloque o Diamond Ring entre blocos de ouro. Em cima, ponha um mecanismo de precisão entre penas. Embaixo, uma liga reforçada do Mekanism entre as estrelas."
+				"Equipe o anel no espaço Angel Ring do Curios e toque duas vezes em pular. O voo gasta XP. Teste perto do chão e pouse antes de ficar sem experiência. Evite as Slime Boots do Tinkers enquanto usar o anel."
+			]
+			id: "3C000010000C0000"
+			rewards: [{
+				id: "3E000010000C0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000010000C0001"
+				item: "angelring:angel_ring"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Angel Ring • Primeiro voo"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3C000010000C0000"]
+			description: [
+				"Tire o Angel Ring do Curios. Coloque-o entre dois Energy Tablets do Mekanism. Use chumbo nos cantos, a bobina de RF acima e a melhoria endurecida do Thermal abaixo."
+				"Agora o voo usa energia (FE). Carregue o novo anel antes de equipá-lo. Uma opção é o Wired Charger do Ender IO ligado à rede elétrica. A bancada não transfere a carga entre anéis."
+			]
+			id: "3C000010000E0000"
+			rewards: [{
+				id: "3E000010000E0000"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000010000E0001"
+				item: "angelring:leadstone_angel_ring"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Leadstone • Da experiência à energia"
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3C000010000E0000"]
+			description: [
+				"Faça quatro barras de liga energética na fundição do Ender IO e coloque-as nos cantos. Ponha um capacitor de duas camadas de cada lado do Leadstone, um circuito avançado acima e um processador de engenharia do AE2 abaixo."
+				"Com carga cheia, o Energetic voa pelo dobro do tempo do Leadstone. Recarregue-o antes de sair da base."
+			]
+			id: "3C000010000F0000"
+			rewards: [{
+				id: "3E000010000F0000"
+				type: "xp"
+				xp: 60
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000010000F0001"
+				item: "angelring:energetic_angel_ring"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Energetic • O dobro de autonomia"
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3C000010000F0000"]
+			description: [
+				"Processe seis pellets de HDPE na câmara de enriquecimento do Mekanism. Coloque uma placa de cada lado do Energetic, Invar nos cantos, um circuito de elite acima e a melhoria reforçada do Thermal abaixo."
+				"O Hardened gasta mais FE por segundo que o Energetic, mas a bateria maior aumenta o tempo de voo com carga cheia."
+			]
+			id: "3C00001000100000"
+			rewards: [{
+				id: "3E00001000100000"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001000100001"
+				item: "angelring:hardened_angel_ring"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Hardened • Carcaça de Invar"
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3C00001000100000"]
+			description: [
+				"Produza liga vibrante com liga energética e pérolas do End. Use quatro barras nos cantos e duas engrenagens de Signalum nas laterais do Hardened."
+				"Complete a bancada com um capacitor octádico acima e um núcleo de teletransporte do Mekanism abaixo. O Reinforced reduz o consumo pela metade em relação ao Hardened."
+			]
+			id: "3C00001000110000"
+			rewards: [{
+				id: "3E00001000110000"
+				type: "xp"
+				xp: 85
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001000110001"
+				item: "angelring:reinforced_angel_ring"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Reinforced • Expedições longas"
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3C00001000110000"]
+			description: [
+				"Reserve um núcleo Wyvern do Draconic Evolution e duas essências de Supremium da sua plantação. Ponha o núcleo acima do Reinforced e as essências nas laterais. Complete os cantos com Enderium e a base com a melhoria ressonante do Thermal."
+				"Carregue o Resonant antes de partir. Para explorar as ilhas distantes do End, leve uma forma de recarga e reserve energia para a viagem de volta."
+			]
+			id: "3C00001000120000"
+			rewards: [{
+				id: "3E00001000120000"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001000120001"
+				item: "angelring:resonant_angel_ring"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Resonant • Além das ilhas do End"
+			x: 10.0d
+			y: 6.0d
+		}
+	]
+	title: "17 • Extra • Uma base para viver"
+}

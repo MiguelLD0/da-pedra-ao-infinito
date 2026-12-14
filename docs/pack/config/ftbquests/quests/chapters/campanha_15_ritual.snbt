@@ -1,0 +1,352 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_15_ritual"
+	group: ""
+	icon: "mysticalagricultureplus:infinity_seeds"
+	id: "3A00000F00000000"
+	order_index: 15
+	quest_links: [
+		{
+			id: "3B00000F00010000"
+			linked_quest: "3C000008000B0000"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3B00000F00020000"
+			linked_quest: "3C00000800100000"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			id: "3B00000F00030000"
+			linked_quest: "3C00000700080000"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "3B00000F00040000"
+			linked_quest: "3C00000900080000"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			id: "3B00000F00050000"
+			linked_quest: "3C00000B00090000"
+			x: 0.0d
+			y: 4.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["3C000008000B0000"]
+			description: ["Trilha opcional para Hard + Avaritia. No altar de infusão, coloque uma base de Prosperity e alterne quatro sementes comuns com quatro Tertium. Reserve o resultado para o ritual maior."]
+			id: "3C00000F00010000"
+			rewards: [{
+				id: "3E00000F00010000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000F00010001"
+				item: "mysticalagricultureplus:seed_of_seeds_seeds"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "A semente das sementes"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3C00000900080000"
+				"3C00000700080000"
+				"3C00000F00010000"
+			]
+			description: ["Faça o altar laranja com um processador de engenharia e uma estrutura simples. Os grandes rituais do Plus usam o altar vermelho de infusão. O laranja serve para despertar Supremium."]
+			id: "3C00000F00020000"
+			rewards: [{
+				id: "3E00000F00020000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000F00020001"
+				item: "mysticalagriculture:awakening_altar"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O altar do despertar"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000F00020000"]
+			description: ["Prepare quatro vasos de essência e quatro pedestais do despertar. Separe dez essências de cada elemento — terra, fogo, ar e água."]
+			id: "3C00000F00030000"
+			rewards: [{
+				id: "3E00000F00030000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "3D00000F00030001"
+					item: "mysticalagriculture:essence_vessel"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "3D00000F00030002"
+					item: "mysticalagriculture:awakening_pedestal"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Os quatro elementos"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000F00030000"]
+			description: ["Coloque um bloco de Supremium no altar do despertar e quatro Cognizant Dust nos pedestais. Abasteça os vasos com os quatro elementos."]
+			id: "3C00000F00040000"
+			rewards: [{
+				id: "3E00000F00040000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000F00040001"
+				item: "mysticalagriculture:awakened_supremium_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Supremium desperto"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3C00000800100000"
+				"3C00000B00090000"
+			]
+			description: ["Alterne quatro pellets de polônio com quatro essências de Insanium ao redor de uma base de Prosperity. Guarde as sementes até conferir as exigências do ritual."]
+			id: "3C00000F00050000"
+			rewards: [{
+				id: "3E00000F00050000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000F00050001"
+				item: "mysticalagricultureplus:polonium_seeds"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Polônio no campo"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C00000F00010000"]
+			description: ["Consulte a categoria de sementes de FE no JEI do Plus. Em Hard + Avaritia o custo de energia é dobrado. Reserve uma semente para o ritual de 9×9."]
+			id: "3C00000F00060000"
+			rewards: [{
+				id: "3E00000F00060000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000F00060001"
+				item: "mysticalagricultureplus:fe_seeds"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Energia em sementes"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000F00060000"]
+			description: ["Faça o gerador FE do Plus com a estrutura do Mystical Agriculture, barras de Prosperity e blocos de redstone. Alimente com essências de FE."]
+			id: "3C00000F00070000"
+			rewards: [{
+				id: "3E00000F00070000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000F00070001"
+				item: "mysticalagricultureplus:fe_generator"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Energia da colheita"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"3C00000F00050000"
+				"3C00000F00060000"
+				"3C00000F00040000"
+			]
+			description: ["Use o altar de infusão com a semente das sementes no centro. Coloque blocos de Supremium desperto ou Insanium nos quatro pontos vizinhos em cruz. Nos demais pedestais, coloque uma semente de cada cultivo do Plus exigido pelo mundo. Confira as exclusões e a energia na receita do servidor."]
+			id: "3C00000F00080000"
+			rewards: [{
+				id: "3E00000F00080000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000F00080001"
+				item: "mysticalagricultureplus:infinity_seeds"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Grande ritual de 9×9"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000F00080000"]
+			description: ["Plante em terra de Insanium e colha os fragmentos. Separe ao menos nove por essência. O primeiro vai no centro do ritual da base e os outros oito na infusão final."]
+			id: "3C00000F00090000"
+			rewards: [{
+				id: "3E00000F00090000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000F00090001"
+				item: "mysticalagricultureplus:infinity_fragment"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "A colheita no modo difícil"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000F00040000"]
+			description: ["Combine estrelas do Nether com fertilizante místico. Compacte a farinha temporal em blocos. Prepare vinte blocos para as bordas do ritual da base."]
+			id: "3C00000F000A0000"
+			rewards: [{
+				id: "3E00000F000A0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000F000A0001"
+				item: "mysticalagricultureplus:temporal_bone_meal_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Farinha do tempo"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3C00000F00090000"
+				"3C00000F000A0000"
+			]
+			description: ["Volte ao altar de infusão. Use um fragmento no centro e 48 pedestais ao redor. Consulte o desenho no JEI para distribuir estrelas, blocos temporais, Supremium e as essências e blocos de nível alto."]
+			id: "3C00000F000B0000"
+			rewards: [{
+				id: "3E00000F000B0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000F000B0001"
+				item: "mysticalagricultureplus:infinity_base"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma base de 7×7"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000F000B0000"]
+			description: ["No altar comum, coloque a base no centro e oito fragmentos nos pedestais. Guarde parte das essências para expandir a lavoura."]
+			id: "3C00000F000C0000"
+			rewards: [{
+				id: "3E00000F000C0000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000F000C0001"
+				item: "mysticalagricultureplus:infinity_essence"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "A primeira essência infinita"
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000F000C0000"]
+			description: ["Combine a essência do Plus com terra de Insanium. Replante a semente especial e destine uma parte da produção ao estoque da equipe."]
+			id: "3C00000F000D0000"
+			rewards: [{
+				id: "3E00000F000D0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000F000D0001"
+				item: "mysticalagricultureplus:infinity_farmland"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Terra do Infinito"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000F000C0000"]
+			description: ["Infunda uma barra de Supremium desperto com oito essências infinitas. O lingote do Plus abre a linha agrícola final. A célula criativa pede os lingotes da bancada extrema."]
+			id: "3C00000F000E0000"
+			rewards: [{
+				id: "3E00000F000E0000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000F000E0001"
+				item: "mysticalagricultureplus:infinity_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O segundo Infinito"
+			x: 14.0d
+			y: 2.0d
+		}
+	]
+	title: "16 • Desafio • A semente do Infinito"
+}

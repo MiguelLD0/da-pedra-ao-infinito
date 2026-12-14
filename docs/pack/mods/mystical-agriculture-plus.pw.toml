@@ -1,0 +1,13 @@
+name = "Mystical Agriculture Plus"
+filename = "MysticalAgriculturePlus-4.-1.2-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ta6w7RkG/versions/4vI2Vvhk/MysticalAgriculturePlus-4.-1.2-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "61ed274266caa5bc97051b7bef81e4f93a9210d913919458f21ab00615893640782dda43140e6f9502fc88e01dfb54dd53f898e032d8d8b76253b0e36f9d15b9"
+
+[update]
+[update.modrinth]
+mod-id = "Ta6w7RkG"
+version = "4vI2Vvhk"

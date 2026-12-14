@@ -1,0 +1,46 @@
+{
+  "parent": "survival_steps:09_canteen",
+  "display": {
+    "icon": {
+      "item": "droplets_of_thirst:canteen"
+    },
+    "title": {
+      "text": "12 — O primeiro gole"
+    },
+    "description": {
+      "text": "Beba água de um cantil, waterskin ou garrafa para controlar a sede"
+    },
+    "frame": "challenge",
+    "show_toast": false,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "drink_canteen": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": ["droplets_of_thirst:canteen"]
+        }
+      }
+    },
+    "drink_waterskin": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": ["cold_sweat:waterskin"]
+        }
+      }
+    },
+    "drink_water_bottle": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": ["minecraft:potion"],
+          "nbt": "{Potion:\"minecraft:water\"}"
+        }
+      }
+    }
+  },
+  "requirements": [["drink_canteen", "drink_waterskin", "drink_water_bottle"]]
+}

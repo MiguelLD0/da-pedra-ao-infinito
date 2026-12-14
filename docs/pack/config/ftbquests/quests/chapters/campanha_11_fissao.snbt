@@ -1,0 +1,419 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_11_fissao"
+	group: ""
+	icon: "mekanismgenerators:fission_reactor_casing"
+	id: "3A00000B00000000"
+	order_index: 11
+	quest_links: [
+		{
+			id: "3B00000B00010000"
+			linked_quest: "3C000005000E0000"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3B00000B00020000"
+			linked_quest: "3C00000900080000"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			id: "3B00000B00030000"
+			linked_quest: "3C00000A000A0000"
+			x: 6.0d
+			y: -2.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["3C000005000E0000"]
+			description: ["Monte o oxidador e o infusor químico do Mekanism. Consulte as abas de gases no JEI para planejar os insumos da instalação de fissão do jogo."]
+			id: "3C00000B00010000"
+			rewards: [{
+				id: "3E00000B00010000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000B00010001"
+					item: "mekanism:chemical_oxidizer"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000B00010002"
+					item: "mekanism:chemical_infuser"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Uma nova ala de máquinas"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000B00010000"]
+			description: ["Reserve máquinas separadas para receitas de combustível e para a linha de resíduos do Mekanism. Identifique as redes de tubos antes de conectá-las."]
+			id: "3C00000B00020000"
+			rewards: [{
+				id: "3E00000B00020000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000B00020001"
+				item: "mekanism:isotopic_centrifuge"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Centrífuga isotópica"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000B00020000"]
+			description: ["Prepare barris de resíduos e o contador Geiger. Construa a instalação longe da casa e confira a capacidade de saída. No jogo, quebrar um recipiente com resíduos pode contaminar a base."]
+			id: "3C00000B00030000"
+			rewards: [{
+				id: "3E00000B00030000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000B00030001"
+					item: "mekanism:radioactive_waste_barrel"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000B00030002"
+					item: "mekanism:geiger_counter"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Antes de ligar"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000900080000"]
+			description: ["Faça as carcaças e os pares de portas. Cada par pede dois processadores de cálculo do AE2. Planeje as conexões externas antes de fechar o multibloco."]
+			id: "3C00000B00040000"
+			rewards: [{
+				id: "3E00000B00040000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000B00040001"
+					item: "mekanismgenerators:fission_reactor_casing"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000B00040002"
+					item: "mekanismgenerators:fission_reactor_port"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Carcaças e portas"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000B00040000"]
+			description: ["Prepare os conjuntos de combustível e controle do Mekanism Generators. Confira a formação do multibloco no painel e reserve espaço para a turbina."]
+			id: "3C00000B00050000"
+			rewards: [{
+				id: "3E00000B00050000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000B00050001"
+					item: "mekanismgenerators:fission_fuel_assembly"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000B00050002"
+					item: "mekanismgenerators:control_rod_assembly"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Peças internas do reator"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000B00050000"]
+			description: ["Monte a turbina industrial com rotores, lâminas e carcaças. Preveja saída de energia e retorno de água. Monitore os tanques durante o primeiro teste."]
+			id: "3C00000B00060000"
+			rewards: [{
+				id: "3E00000B00060000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000B00060001"
+					item: "mekanismgenerators:turbine_casing"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000B00060002"
+					item: "mekanismgenerators:turbine_rotor"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000B00060003"
+					item: "mekanismgenerators:turbine_blade"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Aproveite o vapor"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3C00000B00060000"
+				"3C00000B00030000"
+			]
+			description: ["Instale condensadores e bobinas na turbina. Verifique se a água retorna ao reator e se o vapor tem saída. Pare a máquina se a temperatura subir sem controle."]
+			id: "3C00000B00070000"
+			rewards: [{
+				id: "3E00000B00070000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000B00070001"
+					item: "mekanismgenerators:saturating_condenser"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000B00070002"
+					item: "mekanismgenerators:electromagnetic_coil"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Feche o circuito de água"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3C00000A000A0000"
+				"3C00000B00030000"
+			]
+			description: ["O ativador solar pede HDPE. Instale a céu aberto e reserve uma parte dos resíduos do reator para o polônio. A outra parte segue para a centrífuga."]
+			id: "3C00000B00080000"
+			rewards: [{
+				id: "3E00000B00080000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000B00080001"
+				item: "mekanism:solar_neutron_activator"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Química à luz do dia"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3C00000B00080000"
+				"3C00000B00070000"
+			]
+			description: ["No JEI, confira a receita da PRC com polônio, pó de fluorita e água. Ligue a saída de resíduo gasto aos barris. Guarde um pellet para a bancada extrema."]
+			id: "3C00000B00090000"
+			rewards: [{
+				id: "3E00000B00090000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000B00090001"
+				item: "mekanism:pellet_polonium"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O primeiro pellet de polônio"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000B00070000"]
+			description: ["A linha que usa a centrífuga fornece o plutônio. Na PRC use o gás, água e pó de fluorita. A carcaça do SPS precisa das duas famílias de pellets."]
+			id: "3C00000B000A0000"
+			rewards: [{
+				id: "3E00000B000A0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000B000A0001"
+				item: "mekanism:pellet_plutonium"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Outra rota de resíduos"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3C00000B000A0000"
+				"3C00000B00090000"
+			]
+			description: ["Separe placas de HDPE, polônio e plutônio para os blocos do superdeslocador. As bobinas exigem o núcleo desperto do Draconic Evolution."]
+			id: "3C00000B000B0000"
+			rewards: [{
+				id: "3E00000B000B0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000B000B0001"
+					item: "mekanism:sps_casing"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000B000B0002"
+					item: "mekanism:sps_port"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "A carcaça do SPS"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000B00090000"]
+			description: ["Combine peças de netherita, HDPE, circuitos, célula de indução e polônio. Mantenha o equipamento carregado e confira a temperatura no Cold Sweat."]
+			id: "3C00000B000C0000"
+			rewards: [{
+				id: "3E00000B000C0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000B000C0001"
+				item: "mekanism:mekasuit_bodyarmor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Peitoral modular"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000B000C0000"]
+			description: ["Prepare a estação para inserir módulos. Veja no JEI quais peças aceitam cada módulo. Leve o odre gelado ao Nether mesmo ao trocar de armadura."]
+			id: "3C00000B000D0000"
+			rewards: [{
+				id: "3E00000B000D0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000B000D0001"
+				item: "mekanism:modification_station"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Personalize a armadura"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000B000D0000"]
+			description: ["Reúna as quatro peças no inventário e configure uma fonte de recarga para expedições. Esta trilha de armadura é opcional."]
+			id: "3C00000B000E0000"
+			rewards: [{
+				id: "3E00000B000E0000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000B000E0001"
+					item: "mekanism:mekasuit_helmet"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000B000E0002"
+					item: "mekanism:mekasuit_bodyarmor"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000B000E0003"
+					item: "mekanism:mekasuit_pants"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000B000E0004"
+					item: "mekanism:mekasuit_boots"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Conjunto MekaSuit"
+			x: 12.0d
+			y: 2.0d
+		}
+	]
+	title: "12 • Mekanism Generators • Fissão"
+}

@@ -1,0 +1,189 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_13_antimateria"
+	group: ""
+	icon: "mekanism:pellet_antimatter"
+	id: "3A00000D00000000"
+	order_index: 13
+	quest_links: [
+		{
+			id: "3B00000D00010000"
+			linked_quest: "3C00000C000B0000"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3B00000D00020000"
+			linked_quest: "3C00000B00090000"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			id: "3B00000D00030000"
+			linked_quest: "3C00000B000B0000"
+			x: -2.0d
+			y: 2.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["3C00000B00090000"]
+			description: ["Combine carcaças de aço, ligas atômicas e polônio. A estrutura de fusão usa blocos próprios, diferentes dos da fissão."]
+			id: "3C00000D00010000"
+			rewards: [{
+				id: "3E00000D00010000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000D00010001"
+				item: "mekanismgenerators:fusion_reactor_frame"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "A segunda geração"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3C00000D00010000"
+				"3C00000C000B0000"
+			]
+			description: ["Coloque um núcleo desperto do Draconic Evolution entre os dois circuitos supremos. Separe um controlador extra para a célula criativa do AE2."]
+			id: "3C00000D00020000"
+			rewards: [{
+				id: "3E00000D00020000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000D00020001"
+				item: "mekanismgenerators:fusion_reactor_controller"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Controle de fusão"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C00000D00020000"]
+			description: ["Prepare a matriz e as portas do reator. Verifique na interface a formação da estrutura de fusão, o suprimento de combustível e a saída de energia."]
+			id: "3C00000D00030000"
+			rewards: [{
+				id: "3E00000D00030000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000D00030001"
+					item: "mekanismgenerators:laser_focus_matrix"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000D00030002"
+					item: "mekanismgenerators:fusion_reactor_port"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Conexões do multibloco"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C00000D00030000"]
+			description: ["Fabrique o Hohlraum do Mekanism Generators. Confira no JEI a cadeia do combustível de fusão e os tanques da máquina antes da partida."]
+			id: "3C00000D00040000"
+			rewards: [{
+				id: "3E00000D00040000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000D00040001"
+				item: "mekanismgenerators:hohlraum"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Reserva para a partida"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3C00000B000B0000"
+				"3C00000C000B0000"
+			]
+			description: ["A bobina do SPS passou a usar um núcleo desperto. Combine com cobre, circuitos supremos, laser do Mekanism e polônio. Monte as bobinas nas portas de energia."]
+			id: "3C00000D00050000"
+			rewards: [{
+				id: "3E00000D00050000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000D00050001"
+				item: "mekanism:supercharged_coil"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Bobina supercarregada"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000D00050000"]
+			description: ["Faça o cristalizador químico e configure a entrada para o produto do SPS. Reserve fornecimento contínuo de energia e polônio e acompanhe o custo no painel da estrutura."]
+			id: "3C00000D00060000"
+			rewards: [{
+				id: "3E00000D00060000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000D00060001"
+				item: "mekanism:chemical_crystallizer"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Prepare a saída"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000D00060000"]
+			description: ["O SPS produz antimatéria a partir de polônio e energia. O cristalizador usa 1.000 mB para um pellet. Reserve o primeiro para o último desafio da rede ME."]
+			id: "3C00000D00070000"
+			rewards: [{
+				id: "3E00000D00070000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000D00070001"
+				item: "mekanism:pellet_antimatter"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Antimatéria sólida"
+			x: 4.0d
+			y: 2.0d
+		}
+	]
+	title: "14 • Fusão e antimatéria"
+}

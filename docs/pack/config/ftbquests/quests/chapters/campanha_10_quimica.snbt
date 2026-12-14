@@ -1,0 +1,346 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_10_quimica"
+	group: ""
+	icon: "mekanism:digital_miner"
+	id: "3A00000A00000000"
+	order_index: 10
+	quest_links: [
+		{
+			id: "3B00000A00010000"
+			linked_quest: "3C00000900080000"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "3B00000A00020000"
+			linked_quest: "3C000005000D0000"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "3B00000A00030000"
+			linked_quest: "3C000007000A0000"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			id: "3B00000A00040000"
+			linked_quest: "3C00000500080000"
+			x: 4.0d
+			y: -2.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"3C00000900080000"
+				"3C000005000D0000"
+			]
+			description: ["No núcleo de teletransporte, um processador de engenharia substitui uma das barras de ouro. Prepare dois núcleos para o minerador digital."]
+			id: "3C00000A00010000"
+			rewards: [{
+				id: "3E00000A00010000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000A00010001"
+				item: "mekanism:teleportation_core"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O elo com o AE2"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3C00000A00010000"
+				"3C000007000A0000"
+			]
+			description: ["Use a estrutura avançada do Industrial Foregoing no topo da receita. Instale filtros antes de iniciar e teste com raio pequeno. Confira a energia e a saída de itens."]
+			id: "3C00000A00020000"
+			rewards: [{
+				id: "3E00000A00020000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000A00020001"
+				item: "mekanism:digital_miner"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Escolha o minério"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000500080000"]
+			description: ["Forneça água e energia ao separador eletrolítico. Reserve hidrogênio para a câmara de reação e oxigênio para a purificação. Evite bloquear uma das saídas."]
+			id: "3C00000A00030000"
+			rewards: [{
+				id: "3E00000A00030000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000A00030001"
+				item: "mekanism:electrolytic_separator"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Dois gases, dois destinos"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000A00030000"]
+			description: ["Use a câmara de purificação com oxigênio. Siga no JEI o caminho dos fragmentos pelo triturador, enriquecimento e fundição. A proporção depende da entrada."]
+			id: "3C00000A00040000"
+			rewards: [{
+				id: "3E00000A00040000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000A00040001"
+				item: "mekanism:purification_chamber"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Processamento triplo"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C00000A00030000"]
+			description: ["Monte uma PRC com câmara de enriquecimento, tanques e circuitos. Configure separadamente os lados de entrada de gás, fluido e itens."]
+			id: "3C00000A00050000"
+			rewards: [{
+				id: "3E00000A00050000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000A00050001"
+				item: "mekanism:pressurized_reaction_chamber"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Câmara de reação"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000A00050000"]
+			description: ["Processe dois biocombustíveis, água e hidrogênio. Retire o substrato e direcione o etileno gasoso para outra máquina. Guarde ambos."]
+			id: "3C00000A00060000"
+			rewards: [{
+				id: "3E00000A00060000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000A00060001"
+				item: "mekanism:substrate"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O primeiro substrato"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000A00060000"]
+			description: ["Use parte do etileno para alimentar o gerador a gás do Mekanism Generators. Reserve a outra parte para a produção de plástico."]
+			id: "3C00000A00070000"
+			rewards: [{
+				id: "3E00000A00070000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000A00070001"
+				item: "mekanismgenerators:gas_burning_generator"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Energia da plantação"
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C00000A00060000"]
+			description: ["Coloque o condensador rotativo no modo gás para líquido. Leve o etileno líquido à entrada de fluido da segunda PRC."]
+			id: "3C00000A00080000"
+			rewards: [{
+				id: "3E00000A00080000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000A00080001"
+				item: "mekanism:rotary_condensentrator"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Mude o estado do etileno"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000A00080000"]
+			description: ["Combine substrato, etileno líquido e oxigênio na PRC. Retire a água que sobrou da receita anterior ou use uma segunda máquina."]
+			id: "3C00000A00090000"
+			rewards: [{
+				id: "3E00000A00090000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000A00090001"
+				item: "mekanism:hdpe_pellet"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Polímero de alta densidade"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000A00090000"]
+			description: ["Processe três pellets de HDPE por placa na câmara de enriquecimento. Reserve um lote para o ativador solar e outro para a MekaSuit."]
+			id: "3C00000A000A0000"
+			rewards: [{
+				id: "3E00000A000A0000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000A000A0001"
+				item: "mekanism:hdpe_sheet"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Placas para a próxima era"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000A00050000"]
+			description: ["Crie a fábrica básica de enriquecimento ou melhore uma câmara. Se instalou a melhoria diretamente, recolha a máquina antes de conectar a linha."]
+			id: "3C00000A000B0000"
+			rewards: [{
+				id: "3E00000A000B0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000A000B0001"
+				item: "mekanism:basic_enriching_factory"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Mais de uma operação"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000A000B0000"]
+			description: ["Passe pelos níveis avançado e elite até chegar ao supremo. Ative a distribuição automática dos itens e acompanhe a demanda de energia."]
+			id: "3C00000A000C0000"
+			rewards: [{
+				id: "3E00000A000C0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000A000C0001"
+				item: "mekanism:ultimate_enriching_factory"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma linha de nove operações"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000A00080000"]
+			description: ["Monte a coluna com controlador e válvulas. Use água para obter salmoura. Uma segunda coluna processa a salmoura para a cadeia de lítio."]
+			id: "3C00000A000D0000"
+			rewards: [{
+				id: "3E00000A000D0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000A000D0001"
+				item: "mekanism:thermal_evaporation_controller"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Colunas de evaporação"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000A000D0000"]
+			description: ["Consulte os usos do lítio para chegar ao pó usado na célula de indução. Em uma matriz, combine células para capacidade e provedores para taxa de transferência."]
+			id: "3C00000A000E0000"
+			rewards: [{
+				id: "3E00000A000E0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000A000E0001"
+				item: "mekanism:basic_induction_cell"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Energia em grande escala"
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000A000E0000"]
+			description: ["Evolua o cubo pelos quatro níveis. Separe cubos supremos para as receitas criativas do Avaritia."]
+			id: "3C00000A000F0000"
+			rewards: [{
+				id: "3E00000A000F0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000A000F0001"
+				item: "mekanism:ultimate_energy_cube"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma reserva portátil"
+			x: 14.0d
+			y: 2.0d
+		}
+	]
+	title: "11 • Mekanism • Mineração e polímeros"
+}

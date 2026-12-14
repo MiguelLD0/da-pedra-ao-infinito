@@ -1,0 +1,13 @@
+name = "Doused Flames"
+filename = "dousedflames-forge-1.20.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "60ebedf84908a7ad598e1d956c24176c20088dc5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9302386
+project-id = 1762087

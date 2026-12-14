@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071523">
+<meta name="description" content="Sobreviva ao frio e à sede, domine a metalurgia e ligue o primeiro reator. Instale Da Pedra ao Infinito no MultiMC para Minecraft Java 1.20.1.">
+<title>Da Pedra ao Infinito · Instalação para MultiMC</title>
+<link rel="icon" href="pack/config/fancymenu/assets/dpai/nucleo32.png">
+<link rel="stylesheet" href="estilo.css">
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<header>
+  <img class="cena" src="pack/config/fancymenu/assets/dpai/vale.png" alt="">
+  <img class="cena luz" src="pack/config/fancymenu/assets/dpai/vida.apng" alt="">
+  <div class="abertura">
+    <h1><img src="pack/config/fancymenu/assets/dpai/titulo.png" alt="Da Pedra ao Infinito" width="440" height="132"></h1>
+    <p>Da primeira fogueira ao reator de fusão.</p>
+    <a class="botao" href="#baixar">Instalar no MultiMC <span aria-hidden="true">↓</span></a>
+    <p class="versoes">Minecraft Java 1.20.1 <b>·</b> Forge 47.4.28 <b>·</b> <strong id="versao">v1.0.0</strong></p>
+  </div>
+</header>
+<main id="baixar">
+  <p class="topo">PRIMEIRA INSTALAÇÃO</p>
+  <h2>Um ZIP para importar</h2>
+  <p>Use o <a href="https://multimc.org/">MultiMC</a> com Java 17. A instância vem configurada para usar até 6 GB de memória.</p>
+  <ol>
+    <li><h3>Baixe estes dois mods no CurseForge</h3>
+      <p>Os autores exigem o download manual. Em cada página, clique em <strong>Download</strong> e guarde o arquivo .jar sem abrir.</p>
+      <div class="arquivos">
+        <a href="https://www.curseforge.com/minecraft/mc-mods/mystical-garden-cloches/files/7280558" target="_blank" rel="noopener noreferrer">Mystical Garden Cloches <small>1.1.3 ↗</small></a>
+        <a href="https://www.curseforge.com/minecraft/mc-mods/truly-dark/files/8044588" target="_blank" rel="noopener noreferrer">Truly Dark <small>2.1.0.46 ↗</small></a>
+      </div>
+    </li>
+    <li><h3>Monte o ZIP do modpack</h3>
+      <div id="gerador" hidden>
+        <p>Selecione os dois arquivos juntos. Seu navegador confere as versões e baixa o ZIP pronto. Os arquivos ficam no seu dispositivo.</p>
+        <label class="botao" for="escolher">Selecionar os 2 JARs e baixar ZIP <input type="file" id="escolher" accept=".jar" multiple></label>
+        <p id="status" role="status" aria-live="polite"></p>
+      </div>
+      <p class="alternativa">Também dá para usar o <a id="simples" download="Da-Pedra-ao-Infinito-MultiMC.zip" href="Da-Pedra-ao-Infinito-MultiMC.zip">ZIP simples do MultiMC</a>. Nesse caso, depois de importar, abra <strong>Editar instância → Mods</strong> e adicione os dois JARs antes de jogar.</p>
+    </li>
+    <li><h3>Importe e abra o jogo</h3>
+      <p>No MultiMC, use <strong>Nova instância → Importar (zip)</strong>, escolha o ZIP sem extrair e confirme. Ao abrir a instância, o Packwiz baixa os demais mods e aplica as configurações da campanha. Deixe o download terminar.</p>
+    </li>
+  </ol>
+  <aside><h3>Já instalou?</h3><p>Abra a mesma instância para receber as atualizações. O Packwiz verifica a versão antes de iniciar o jogo. A atualização preserva seus mundos e controles.</p></aside>
+  <footer><span>Da Pedra ao Infinito</span><a href="https://github.com/MiguelLD0/da-pedra-ao-infinito">Repositório no GitHub ↗</a></footer>
+</main>
+</body>
+</html>

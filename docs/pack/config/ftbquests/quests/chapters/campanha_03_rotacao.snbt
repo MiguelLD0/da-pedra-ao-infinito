@@ -1,0 +1,414 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_03_rotacao"
+	group: ""
+	icon: "create:precision_mechanism"
+	id: "3A00000300000000"
+	order_index: 3
+	quest_links: [
+		{
+			id: "3B00000300010000"
+			linked_quest: "3C00000200020000"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3B00000300020000"
+			linked_quest: "3C00000100080000"
+			x: 0.0d
+			y: -2.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["3C00000200020000"]
+			description: ["Combine andesito com pepitas de ferro ou zinco. A liga serve de base para eixos, carcaças e a estrutura do Thermal."]
+			id: "3C00000300010000"
+			rewards: [{
+				id: "3E00000300010000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000300010001"
+				item: "create:andesite_alloy"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "A liga cinzenta"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000300010000"]
+			description: ["Cerque um eixo com tábuas. Posicione a roda junto à corrente e acople o próximo eixo na face central. Segure W sobre peças do Create para ver as demonstrações."]
+			id: "3C00000300020000"
+			rewards: [{
+				id: "3E00000300020000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000300020001"
+					item: "create:water_wheel"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000300020002"
+					item: "create:shaft"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Força do rio"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000300020000"]
+			description: ["Descasque um tronco colocado no chão. Com a liga de andesito na mão, clique no tronco e recolha a carcaça."]
+			id: "3C00000300030000"
+			rewards: [{
+				id: "3E00000300030000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000300030001"
+				item: "create:andesite_casing"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Carcaça de andesito"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000300030000"]
+			description: ["Monte a coluna de eixo, carcaça e bloco de ferro. Agora a carcaça recebe um tijolo do Tinkers de cada lado. Ligue a prensa ao eixo da roda."]
+			id: "3C00000300040000"
+			rewards: [{
+				id: "3E00000300040000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000300040001"
+				item: "create:mechanical_press"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Prensa refratária"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000300040000"]
+			description: ["Prense ferro e cobre sobre um depósito ou esteira. A chapa de cobre segue para o alto-forno e as de ferro servem para componentes mecânicos."]
+			id: "3C00000300050000"
+			rewards: [{
+				id: "3E00000300050000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000300050001"
+					item: "create:iron_sheet"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000300050002"
+					item: "create:copper_sheet"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Chapas para duas indústrias"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000300050000"]
+			description: ["Disponha quatro chapas de ferro nos cantos e cobre no centro. Faça pelo menos três componentes. Dois vão no misturador e outro na estrutura Thermal."]
+			id: "3C00000300060000"
+			rewards: [{
+				id: "3E00000300060000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000300060001"
+				item: "immersiveengineering:component_iron"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma peça de engenharia"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000300050000"]
+			description: ["Monte a bacia do Create e reserve espaço acima para o braço do misturador descer."]
+			id: "3C00000300070000"
+			rewards: [{
+				id: "3E00000300070000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000300070001"
+				item: "create:basin"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma cuba sob o batedor"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3C00000300060000"
+				"3C00000300070000"
+			]
+			description: ["Coloque componentes de ferro dos dois lados da carcaça. Se a rotação for baixa, transmita de uma engrenagem grande para uma pequena."]
+			id: "3C00000300080000"
+			rewards: [{
+				id: "3E00000300080000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000300080001"
+				item: "create:mechanical_mixer"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Mistura em alta rotação"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000300080000"]
+			description: ["Faça um queimador vazio com chapas de ferro e netherrack. Capture um Blaze com ele no Nether e leve o queimador cheio para baixo da bacia."]
+			id: "3C00000300090000"
+			rewards: [{
+				id: "3E00000300090000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000300090001"
+				item: "create:blaze_burner"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Fogo para o latão"
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C00000300090000"]
+			description: ["Alimente o queimador e misture cobre com zinco na bacia aquecida. Reserve latão para a mão mecânica dos Deployer."]
+			id: "3C000003000A0000"
+			rewards: [{
+				id: "3E000003000A0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000003000A0001"
+				item: "create:brass_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Cobre e zinco"
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C00000300040000"]
+			description: ["Cerque quartzo do Nether com oito redstones. Passe lixa no quartzo rosa e combine o cristal polido com uma chapa de ferro."]
+			id: "3C000003000B0000"
+			rewards: [{
+				id: "3E000003000B0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000003000B0001"
+				item: "create:electron_tube"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Tubo eletrônico"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3C000003000A0000"
+				"3C000003000B0000"
+			]
+			description: ["Prense latão e fabrique a mão de latão. Una mão, carcaça e tubo eletrônico. Prepare três Deployer alinhados com uma esteira ou reutilize um por etapas."]
+			id: "3C000003000C0000"
+			rewards: [{
+				id: "3E000003000C0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000003000C0001"
+				item: "create:deployer"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Mãos mecânicas"
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C000003000C0000"]
+			description: ["Comece com uma chapa de ouro. Aplique engrenagem pequena, engrenagem grande e pepita de ferro, nessa ordem. Repita a sequência cinco vezes. Há chance de falha, então faça um lote."]
+			id: "3C000003000D0000"
+			rewards: [{
+				id: "3E000003000D0000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D000003000D0001"
+				item: "create:precision_mechanism"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Cinco voltas na linha"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C000003000D0000"]
+			description: ["Use tubo eletrônico, carcaça de latão e bancada. Oriente as setas dos montadores para uma saída comum e experimente uma receita mecânica."]
+			id: "3C000003000E0000"
+			rewards: [{
+				id: "3E000003000E0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000003000E0001"
+				item: "create:mechanical_crafter"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Fábrica de peças"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C000003000E0000"]
+			description: ["Leve um bloco de liga de andesito ao cortador de pedras. Escolha o molde de picareta do Tinkers Assembly e confira os usos com U no JEI."]
+			id: "3C000003000F0000"
+			rewards: [{
+				id: "3E000003000F0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000003000F0001"
+				item: "tassembly:pickaxe_template"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Tinkers em série"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C00000300030000"]
+			description: ["Empilhe areia, bocal e tanque de fluido do Create. Conduza a água pelo filtro e confira a pureza na saída antes de levar a linha até o cantil."]
+			id: "3C00000300100000"
+			rewards: [{
+				id: "3E00000300100000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000300100001"
+				item: "droplets_of_thirst:sand_filter"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Água encanada"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3C00000100080000"
+				"3C00000300100000"
+			]
+			description: ["O acumulador de água do Thermal agora usa um filtro de carvão no lugar da barra de ferro. Instale-o junto à água. Confira a qualidade da água antes de beber."]
+			id: "3C00000300110000"
+			rewards: [{
+				id: "3E00000300110000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000300110001"
+				item: "thermal:device_water_gen"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Captação para as máquinas"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C00000300110000"]
+			description: ["Use bronze e chumbo para fazer os dutos de fluido do Thermal. Abasteça as máquinas por uma linha própria, sem misturar água e látex."]
+			id: "3C00000300120000"
+			rewards: [{
+				id: "3E00000300120000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000300120001"
+				item: "thermal:fluid_duct"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Água pela fábrica"
+			x: 2.0d
+			y: -4.0d
+		}
+	]
+	title: "04 • Create • Oficina em movimento"
+}

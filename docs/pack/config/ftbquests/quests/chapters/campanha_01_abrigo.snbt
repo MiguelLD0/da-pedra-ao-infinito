@@ -1,0 +1,360 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_01_abrigo"
+	group: ""
+	icon: "minecraft:lantern"
+	id: "3A00000100000000"
+	order_index: 1
+	quest_links: [{
+		id: "3B00000100010000"
+		linked_quest: "1000000000000005"
+		x: -2.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			dependencies: ["1000000000000005"]
+			description: ["Monte a fornalha debaixo de um teto. Proteja as tochas da chuva e guarde uma acesa para reacender as apagadas. Use R sobre um item no JEI para ver a receita e U para ver os usos. As missões de coleta reconhecem o inventário sem gastar as peças. Clique nos ícones ligados a outros capítulos para localizar as etapas anteriores."]
+			id: "3C00000100010000"
+			rewards: [{
+				id: "3E00000100010000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000100010001"
+				item: "minecraft:furnace"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma base seca"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000100010000"]
+			description: ["Use a picareta de osso do capítulo anterior. Funda o minério bruto e reserve três barras para o cantil, três para um balde e mais algumas para ferramentas."]
+			id: "3C00000100020000"
+			rewards: [{
+				id: "3E00000100020000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000100020001"
+				item: "minecraft:iron_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O primeiro ferro"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000100020000"]
+			description: ["Faça um balde e leve água até a base. Mais adiante você vai precisar de outro para levar lava à fundição."]
+			id: "3C00000100030000"
+			rewards: [{
+				id: "3E00000100030000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000100030001"
+				item: "minecraft:bucket"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Da nascente à oficina"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000100030000"]
+			description: ["Combine a bússola com troncos e mudas. Procure rios, desertos e regiões geladas antes de sair com pouca água."]
+			id: "3C00000100040000"
+			rewards: [{
+				id: "3E00000100040000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000100040001"
+				item: "naturescompass:naturescompass"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Onde fica o próximo bioma?"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000100040000"]
+			description: ["Separe comida, bebida, carvão e blocos. Para concluir tarefas de coleta, passe os itens para o inventário do personagem."]
+			id: "3C00000100050000"
+			rewards: [{
+				id: "3E00000100050000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000100050001"
+				item: "sophisticatedbackpacks:backpack"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma mochila de viagem"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000100050000"]
+			description: ["Faça lanterna e bateria. Uma lâmpada de redstone serve de refletor. Leve uma reserva de luz nas viagens até conseguir recarregar na oficina."]
+			id: "3C00000100060000"
+			rewards: [{
+				id: "3E00000100060000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000100060001"
+					item: "flashlightmod:flashlight"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000100060002"
+					item: "flashlightmod:battery"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "A noite tem dono"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000100010000"]
+			description: ["Disponha três bolas de argila em V e asse uma das tigelas na fornalha. Você terá um recipiente simples antes de fazer o cantil."]
+			id: "3C00000100070000"
+			rewards: [{
+				id: "3E00000100070000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000100070001"
+				item: "droplets_of_thirst:terracotta_bowl"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Água antes do ferro"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000100070000"]
+			description: ["Combine cobre, folhas, areia, carvão vegetal e cascalho. Confira a qualidade da água depois de filtrar e evite água salgada."]
+			id: "3C00000100080000"
+			rewards: [{
+				id: "3E00000100080000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000100080001"
+				item: "droplets_of_thirst:charcoal_filter"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Filtre antes de sair"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3C00000100080000"
+				"3C00000100030000"
+			]
+			description: ["Use couro acima de três barras de ferro dispostas em V. Encha o cantil com água tratada. O primeiro gole também conta no capítulo primitivo."]
+			id: "3C00000100090000"
+			rewards: [{
+				id: "3E00000100090000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000100090001"
+				item: "droplets_of_thirst:canteen"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Reserva de emergência"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000100090000"]
+			description: ["Deixe uma ânfora no abrigo e reponha a reserva ao voltar. Mantenha a água de beber separada das tubulações das máquinas."]
+			id: "3C000001000A0000"
+			rewards: [{
+				id: "3E000001000A0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000001000A0001"
+				item: "droplets_of_thirst:amphora"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Ponto de abastecimento"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1000000000000005"]
+			description: ["Monte o calendário de Serene Seasons. Confira a estação antes de semear e guarde parte da colheita para o inverno."]
+			id: "3C000001000B0000"
+			rewards: [{
+				id: "3E000001000B0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000001000B0001"
+				item: "sereneseasons:calendar"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O ano na parede"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C000001000B0000"]
+			description: ["Leve um termômetro para comparar a temperatura de dia e à noite. Observe a variação antes de trocar o conjunto de isolamento."]
+			id: "3C000001000C0000"
+			rewards: [{
+				id: "3E000001000C0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000001000C0001"
+				item: "cold_sweat:thermometer"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Calor ou frio?"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C000001000C0000"]
+			description: ["Duas lãs e quatro tábuas formam a mesa de costura. Teste a peça na mesa e confira os espaços de isolamento. Armadura tecnológica não garante proteção térmica."]
+			id: "3C000001000D0000"
+			rewards: [{
+				id: "3E000001000D0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000001000D0001"
+				item: "cold_sweat:sewing_table"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O que vestir"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C000001000D0000"]
+			description: ["Faça o odre do Cold Sweat e pegue-o vazio antes de encher. Ele ajuda a controlar a temperatura. Continue levando o cantil do mod de sede."]
+			id: "3C000001000E0000"
+			rewards: [{
+				id: "3E000001000E0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000001000E0001"
+				item: "cold_sweat:waterskin"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Bolsa térmica"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C000001000E0000"]
+			description: ["Monte a caixa de gelo e a caldeira. Prepare o odre frio para o deserto ou o quente para as montanhas e confira a temperatura no item."]
+			id: "3C000001000F0000"
+			rewards: [{
+				id: "3E000001000F0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D000001000F0001"
+					item: "cold_sweat:icebox"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D000001000F0002"
+					item: "cold_sweat:boiler"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Duas temperaturas"
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C000001000F0000"]
+			description: ["Depois de buscar tijolos e solo das almas no Nether, prepare a lareira. Ligue a chaminé e teste a climatização em uma sala fechada."]
+			id: "3C00000100100000"
+			rewards: [{
+				id: "3E00000100100000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000100100001"
+				item: "cold_sweat:hearth"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Casa climatizada"
+			x: 10.0d
+			y: -2.0d
+		}
+	]
+	title: "02 • Abrigo e expedições"
+}

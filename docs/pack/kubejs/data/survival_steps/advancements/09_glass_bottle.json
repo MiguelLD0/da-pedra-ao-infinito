@@ -1,0 +1,31 @@
+{
+  "parent": "survival_steps:08_bone_pickaxe",
+  "display": {
+    "icon": {
+      "item": "minecraft:glass_bottle"
+    },
+    "title": {
+      "text": "9 — Um recipiente"
+    },
+    "description": {
+      "text": "Faça uma garrafa para começar a armazenar água"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "glass_bottle": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["minecraft:glass_bottle"]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [["glass_bottle"]]
+}

@@ -1,0 +1,301 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_06_ligas"
+	group: ""
+	icon: "enderio:alloy_smelter"
+	id: "3A00000600000000"
+	order_index: 6
+	quest_links: [
+		{
+			id: "3B00000600010000"
+			linked_quest: "3C00000400060000"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3B00000600020000"
+			linked_quest: "3C00000500030000"
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			id: "3B00000600030000"
+			linked_quest: "3C000005000A0000"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "3B00000600040000"
+			linked_quest: "3C00000400110000"
+			x: 6.0d
+			y: 2.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["3C00000400060000"]
+			description: ["No fundo do mundo normal, acenda fogo sobre uma superfície de bedrock exposta. Espere o fogo se apagar sozinho e recolha os grãos. Repita se necessário."]
+			id: "3C00000600010000"
+			rewards: [{
+				id: "3E00000600010000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000600010001"
+				item: "enderio:grains_of_infinity"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Fogo sobre a rocha matriz"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000600010000"]
+			description: ["Leve ardósia profunda comum, três fornalhas, grãos do infinito e uma bobina RF. A máquina primitiva permite produzir ligas antes de fabricar o chassi."]
+			id: "3C00000600020000"
+			rewards: [{
+				id: "3E00000600020000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000600020001"
+				item: "enderio:primitive_alloy_smelter"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Fundição primitiva"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000600010000"]
+			description: ["Use grãos, pepitas de ouro e cobre. Faça mais de um capacitor. Instale um nas máquinas do Ender IO que exigem capacitor e guarde outro para a Inscriber."]
+			id: "3C00000600030000"
+			rewards: [{
+				id: "3E00000600030000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000600030001"
+				item: "enderio:basic_capacitor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Banco de componentes"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3C00000600030000"
+				"3C00000500030000"
+			]
+			description: ["Junte barras e grades de ferro, grãos e o circuito básico do Mekanism. O chassi é a base das máquinas elétricas."]
+			id: "3C00000600040000"
+			rewards: [{
+				id: "3E00000600040000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000600040001"
+				item: "enderio:void_chassis"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Um chassi com circuito"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3C00000600020000"
+				"3C000005000A0000"
+			]
+			description: ["Use a fundição primitiva com ferro, obsidiana e pó de carvão. O triturador do Mekanism fornece o pó antes de você ter um SAG Mill."]
+			id: "3C00000600050000"
+			rewards: [{
+				id: "3E00000600050000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000600050001"
+				item: "enderio:dark_steel_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Aço escuro"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3C00000600050000"
+				"3C00000600040000"
+				"3C00000400110000"
+			]
+			description: ["Combine o chassi e o aço escuro com a melhoria endurecida do Thermal. Alimente a máquina, coloque um capacitor e escolha o modo de ligas."]
+			id: "3C00000600060000"
+			rewards: [{
+				id: "3E00000600060000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000600060001"
+				item: "enderio:alloy_smelter"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Metalurgia elétrica"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000600040000"]
+			description: ["Monte o SAG Mill. Use a tela de receitas para comparar o rendimento com o pulverizador e conferir quais esferas de moagem cabem no processo."]
+			id: "3C00000600070000"
+			rewards: [{
+				id: "3E00000600070000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000600070001"
+				item: "enderio:sag_mill"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Moagem de precisão"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C00000600060000"]
+			description: ["Funda ouro, redstone e pó de pedra luminosa. Guarde parte da liga para os capacitores e parte para a próxima fusão."]
+			id: "3C00000600080000"
+			rewards: [{
+				id: "3E00000600080000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000600080001"
+				item: "enderio:energetic_alloy_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Ouro energético"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000600080000"]
+			description: ["Combine dois capacitores básicos, pó de carvão e liga energética. Você precisa de pelo menos dois para avançar na câmara de dissolução e no controlador ME."]
+			id: "3C00000600090000"
+			rewards: [{
+				id: "3E00000600090000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000600090001"
+				item: "enderio:double_layer_capacitor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Duas camadas"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000600080000"]
+			description: ["Volte à fundição com uma pérola do End e liga energética. Reserve lingotes para capacitores octádicos."]
+			id: "3C000006000A0000"
+			rewards: [{
+				id: "3E000006000A0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000006000A0001"
+				item: "enderio:vibrant_alloy_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Liga vibrante"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3C00000600090000"
+				"3C000006000A0000"
+			]
+			description: ["Una dois capacitores de duas camadas com pedra luminosa e liga vibrante. Separe um para a bancada extrema e outros para o Thermal e a célula final."]
+			id: "3C000006000B0000"
+			rewards: [{
+				id: "3E000006000B0000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D000006000B0001"
+				item: "enderio:octadic_capacitor"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Oito camadas"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000600070000"]
+			description: ["Passe energia e itens pelo mesmo espaço. Ajuste a extração no lado de origem e a inserção na máquina de destino. Confira a condição de redstone."]
+			id: "3C000006000C0000"
+			rewards: [{
+				id: "3E000006000C0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D000006000C0001"
+					item: "enderio:item_conduit"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D000006000C0002"
+					item: "enderio:energy_conduit"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Dois caminhos no mesmo bloco"
+			x: 8.0d
+			y: -2.0d
+		}
+	]
+	title: "07 • Ender IO • Ligas e capacitores"
+}

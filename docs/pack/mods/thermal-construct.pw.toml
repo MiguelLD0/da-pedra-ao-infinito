@@ -1,0 +1,13 @@
+name = "Thermal Construct"
+filename = "thermalconstruct-1.20.1-0.0.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YcdU3nJH/versions/1270WzQS/thermalconstruct-1.20.1-0.0.5.jar"
+hash-format = "sha512"
+hash = "8d1223bf5b62cc52184eda4881ee13c91ea34069f9c7a9964018adf755ee8af35b1abebbdc08ff55472298904713b553cfc50f3171ac73089bcb5069a4db1537"
+
+[update]
+[update.modrinth]
+mod-id = "YcdU3nJH"
+version = "1270WzQS"

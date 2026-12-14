@@ -1,0 +1,401 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_12_draconico"
+	group: ""
+	icon: "draconicevolution:awakened_core"
+	id: "3A00000C00000000"
+	order_index: 12
+	quest_links: [
+		{
+			id: "3B00000C00010000"
+			linked_quest: "3C000005000D0000"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3B00000C00020000"
+			linked_quest: "3C00000900080000"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			id: "3B00000C00030000"
+			linked_quest: "3C000009000D0000"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			id: "3B00000C00040000"
+			linked_quest: "3C000007000A0000"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			id: "3B00000C00050000"
+			linked_quest: "3C00000800070000"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			id: "3B00000C00060000"
+			linked_quest: "3C000008000E0000"
+			x: 2.0d
+			y: -4.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"3C000005000D0000"
+				"3C00000900080000"
+			]
+			description: ["Planeje uma viagem ao End e recolha dracônio. Verifique as formas de processamento no JEI. Separe barras para núcleos e blocos para o despertar."]
+			id: "3C00000C00010000"
+			rewards: [{
+				id: "3E00000C00010000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000C00010001"
+				item: "draconicevolution:draconium_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Dracônio"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000C00010000"]
+			description: ["Quatro barras de dracônio, ouro e diamante recebem uma liga atômica e um processador lógico. Cadastre o padrão na rede ME, pois os injetores consomem muitos núcleos."]
+			id: "3C00000C00020000"
+			rewards: [{
+				id: "3E00000C00020000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000C00020001"
+				item: "draconicevolution:draconium_core"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Um núcleo híbrido"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3C00000C00020000"
+				"3C000009000D0000"
+				"3C000007000A0000"
+				"3C00000800070000"
+				"3C000008000E0000"
+			]
+			description: ["A receita usa um controlador ME, duas essências de ferro, duas de Supremium, estrutura avançada, núcleo de dracônio e blocos de lápis. Construa outro controlador para manter a rede ativa."]
+			id: "3C00000C00030000"
+			rewards: [{
+				id: "3E00000C00030000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000C00030001"
+				item: "draconicevolution:crafting_core"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "A oficina de fusão"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000C00030000"]
+			description: ["Monte pelo menos nove injetores básicos voltados ao núcleo, com espaço livre entre eles. Conecte energia em cada um. Confira na interface se todos são reconhecidos."]
+			id: "3C00000C00040000"
+			rewards: [{
+				id: "3E00000C00040000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000C00040001"
+				item: "draconicevolution:basic_crafting_injector"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Um ingrediente por injetor"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: ["Derrote o Wither para obter a primeira estrela. Reserve uma para cada núcleo Wyvern e outras para as matrizes de cristal do Avaritia."]
+			id: "3C00000C00050000"
+			rewards: [{
+				id: "3E00000C00050000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000C00050001"
+				item: "minecraft:nether_star"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Estrelas do Nether"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3C00000C00050000"
+				"3C00000C00020000"
+			]
+			description: ["Cerque uma estrela com quatro núcleos e quatro barras de dracônio. Prepare uma série desses núcleos antes de melhorar os injetores."]
+			id: "3C00000C00060000"
+			rewards: [{
+				id: "3E00000C00060000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000C00060001"
+				item: "draconicevolution:wyvern_core"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Patamar Wyvern"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000C00060000"]
+			description: ["Prepare o núcleo de energia e os estabilizadores. Use a visualização da estrutura no bloco para planejar o nível da bateria e a alimentação dos injetores."]
+			id: "3C00000C00070000"
+			rewards: [{
+				id: "3E00000C00070000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000C00070001"
+					item: "draconicevolution:energy_core"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000C00070002"
+					item: "draconicevolution:energy_core_stabilizer"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Uma bateria para a fusão"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3C00000C00040000"
+				"3C00000C00060000"
+			]
+			description: ["Use um injetor básico no centro e distribua os ingredientes nos outros oito. Melhore o conjunto inteiro. O nível mínimo é determinado pelos injetores usados na receita."]
+			id: "3C00000C00080000"
+			rewards: [{
+				id: "3E00000C00080000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000C00080001"
+				item: "draconicevolution:wyvern_crafting_injector"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Melhore a coroa de injetores"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			description: ["Derrote o dragão e recolha o coração. Em um mundo já explorado, invoque o dragão novamente com cristais do End. Guarde o coração para a fusão."]
+			id: "3C00000C00090000"
+			rewards: [{
+				id: "3E00000C00090000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000C00090001"
+				item: "draconicevolution:dragon_heart"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O coração do End"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3C00000C00080000"
+				"3C00000C00090000"
+			]
+			description: ["No centro coloque quatro blocos de dracônio. Distribua seis núcleos de dracônio e o coração nos injetores Wyvern. Reserve 50 milhões de unidades de energia para o lote."]
+			id: "3C00000C000A0000"
+			rewards: [{
+				id: "3E00000C000A0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000C000A0001"
+				item: "draconicevolution:awakened_draconium_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O despertar"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000C000A0000"]
+			description: ["Use uma estrela no centro, quatro núcleos Wyvern e quatro lingotes despertos. Faça vários núcleos despertos para a bancada extrema, o SPS, a fusão do Mekanism e o caos."]
+			id: "3C00000C000B0000"
+			rewards: [{
+				id: "3E00000C000B0000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000C000B0001"
+				item: "draconicevolution:awakened_core"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Um núcleo para cada projeto"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000C000A0000"]
+			description: ["Evolua os injetores Wyvern com um bloco desperto, núcleos Wyvern e diamantes. Planeje doze posições para os ingredientes externos do núcleo caótico."]
+			id: "3C00000C000C0000"
+			rewards: [{
+				id: "3E00000C000C0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000C000C0001"
+				item: "draconicevolution:awakened_crafting_injector"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Injetores dracônicos"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000C000C0000"]
+			description: ["Prepare voo, proteção, recarga e uma rota de volta. Explore as ilhas do caos distantes no End. Depois de vencer o guardião, recolha o fragmento e saia da ilha."]
+			id: "3C00000C000D0000"
+			rewards: [{
+				id: "3E00000C000D0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000C000D0001"
+				item: "draconicevolution:chaos_shard"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O guardião do caos"
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C00000C000D0000"]
+			description: ["Desmonte o fragmento do caos em nove partes grandes. Separe cinco partes antes de fabricar outros componentes."]
+			id: "3C00000C000E0000"
+			rewards: [{
+				id: "3E00000C000E0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000C000E0001"
+				item: "draconicevolution:large_chaos_frag"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Fragmentos grandes"
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"3C00000C000E0000"
+				"3C00000C000B0000"
+			]
+			description: ["Coloque um fragmento grande no centro. Distribua outros quatro, quatro núcleos despertos e quatro lingotes despertos nos doze injetores dracônicos. A fusão custa 100 milhões de energia."]
+			id: "3C00000C000F0000"
+			rewards: [{
+				id: "3E00000C000F0000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000C000F0001"
+				item: "draconicevolution:chaotic_core"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Núcleo caótico"
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000C000F0000"]
+			description: ["Esta melhoria é opcional e usa um ovo de dragão. Em servidor, combine com a equipe como obter mais ovos antes de gastar o primeiro."]
+			id: "3C00000C00100000"
+			rewards: [{
+				id: "3E00000C00100000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000C00100001"
+				item: "draconicevolution:chaotic_crafting_injector"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Além da campanha"
+			x: 14.0d
+			y: 2.0d
+		}
+	]
+	title: "13 • Draconic Evolution • Fusão e caos"
+}

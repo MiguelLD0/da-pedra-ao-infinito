@@ -1,0 +1,14 @@
+{
+  "name": "singularity.avaritia.fluxed",
+  "colors": [
+    "fffc95",
+    "d62306"
+  ],
+  "ingredient": {
+    "tag": "forge:storage_blocks/electrum_flux"
+  },
+  "count": 100,
+  "calculator": true,
+  "catalyst": true,
+  "enabled": true
+}

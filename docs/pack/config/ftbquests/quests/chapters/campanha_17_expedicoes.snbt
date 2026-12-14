@@ -1,0 +1,198 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_17_expedicoes"
+	group: ""
+	icon: "aquamirae:shell_horn"
+	id: "3A00001100000000"
+	order_index: 17
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Encontre e derrote um zumbi mutante. Espere a confirmação da vitória antes de recolher o saque. Os desafios deste capítulo são independentes da fábrica."]
+			id: "3C00001100010000"
+			rewards: [{
+				id: "3E00001100010000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				entity: "mutantmonsters:mutant_zombie"
+				id: "3D00001100010001"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Mutante incansável"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Derrote um esqueleto mutante. Guarde os fragmentos que encontrar depois da luta e confira os usos no JEI."]
+			id: "3C00001100020000"
+			rewards: [{
+				id: "3E00001100020000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				entity: "mutantmonsters:mutant_skeleton"
+				id: "3D00001100020001"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Esqueleto mutante"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: ["Encontre e derrote um creeper mutante longe da base. Marque o local no mapa para a equipe."]
+			id: "3C00001100030000"
+			rewards: [{
+				id: "3E00001100030000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				entity: "mutantmonsters:mutant_creeper"
+				id: "3D00001100030001"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Um clarão na estrada"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: ["Derrote um enderman mutante. Leve luz e suprimentos para a volta. A missão pede a criatura do Mutant Monsters."]
+			id: "3C00001100040000"
+			rewards: [{
+				id: "3E00001100040000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				entity: "mutantmonsters:mutant_enderman"
+				id: "3D00001100040001"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Um visitante do End"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			description: ["Procure a câmara subterrânea do Ferrous Wroughtnaut. Derrote o guardião e leve uma lembrança para a sala de troféus."]
+			id: "3C00001100050000"
+			rewards: [{
+				id: "3E00001100050000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				entity: "mowziesmobs:ferrous_wroughtnaut"
+				id: "3D00001100050001"
+				type: "kill"
+				value: 1L
+			}]
+			title: "O guardião de ferro"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			description: ["Use a bússola de biomas para explorar regiões nevadas. Prepare isolamento, bebida e abrigo antes de procurar o Frostmaw."]
+			id: "3C00001100060000"
+			rewards: [{
+				id: "3E00001100060000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				entity: "mowziesmobs:frostmaw"
+				id: "3D00001100060001"
+				type: "kill"
+				value: 1L
+			}]
+			title: "O gigante do gelo"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			description: ["Procure Umvuthi nas savanas. Leve água tratada e um odre frio para enfrentar o calor da viagem até a aldeia."]
+			id: "3C00001100070000"
+			rewards: [{
+				id: "3E00001100070000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				entity: "mowziesmobs:umvuthi"
+				id: "3D00001100070001"
+				type: "kill"
+				value: 1L
+			}]
+			title: "O sol da savana"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			description: ["Procure o labirinto de gelo do Aquamirae nos oceanos frios e congelados profundos. Encontre o capitão do labirinto e recolha a trompa."]
+			id: "3C00001100080000"
+			rewards: [{
+				id: "3E00001100080000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001100080001"
+				item: "aquamirae:shell_horn"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma trompa no gelo"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C00001100080000"]
+			description: ["Depois de registrar a trompa, use-a no labirinto de gelo. Derrote a capitã e procure a chave congelada no saque."]
+			id: "3C00001100090000"
+			rewards: [{
+				id: "3E00001100090000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				entity: "aquamirae:captain_cornelia"
+				id: "3D00001100090001"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Capitã Cornelia"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C00001100090000"]
+			description: ["Recolha a chave após a batalha. Se ela já estiver guardada, traga-a de volta ao inventário do personagem."]
+			id: "3C000011000A0000"
+			rewards: [{
+				id: "3E000011000A0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000011000A0001"
+				item: "aquamirae:frozen_key"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "A chave congelada"
+			x: 4.0d
+			y: 4.0d
+		}
+	]
+	title: "18 • Extra • Expedições e chefes"
+}

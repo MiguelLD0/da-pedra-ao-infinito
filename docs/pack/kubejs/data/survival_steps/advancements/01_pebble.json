@@ -1,0 +1,31 @@
+{
+  "parent": "survival_steps:root",
+  "display": {
+    "icon": {
+      "item": "natprog:stone_pebble"
+    },
+    "title": {
+      "text": "1 — Uma pedra na mão"
+    },
+    "description": {
+      "text": "Recolha uma pedrinha do chão"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "pebble": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "forge:pebbles"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [["pebble"]]
+}

@@ -1,0 +1,452 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_08_sementes"
+	group: ""
+	icon: "mysticalagriculture:infusion_altar"
+	id: "3A00000800000000"
+	order_index: 8
+	quest_links: [
+		{
+			id: "3B00000800010000"
+			linked_quest: "3C00000100020000"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3B00000800020000"
+			linked_quest: "3C00000500030000"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			id: "3B00000800030000"
+			linked_quest: "3C00000400050000"
+			x: 6.0d
+			y: -2.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["3C00000100020000"]
+			description: ["Extraia Inferium e Prosperity. Se começar a plantar cedo, terá estoque quando os circuitos liberarem o altar. A primeira semente usa oito essências."]
+			id: "3C00000800010000"
+			rewards: [{
+				id: "3E00000800010000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000800010001"
+					item: "mysticalagriculture:inferium_essence"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000800010002"
+					item: "mysticalagriculture:prosperity_shard"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Duas descobertas"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000800010000"]
+			description: ["Cerque sementes de trigo com oito essências de Inferium. Plante várias fileiras e guarde uma parte para cultivar mais sementes."]
+			id: "3C00000800020000"
+			rewards: [{
+				id: "3E00000800020000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000800020001"
+				item: "mysticalagriculture:inferium_seeds"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma lavoura verde"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000800020000"]
+			description: ["Combine diamante com quatro fragmentos de Prosperity e quatro essências de Inferium. O cristal participa de sucessivas conversões e tem durabilidade."]
+			id: "3C00000800030000"
+			rewards: [{
+				id: "3E00000800030000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000800030001"
+				item: {
+					Count: 1
+					id: "mysticalagriculture:infusion_crystal"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Cristal de infusão"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000800030000"]
+			description: ["Use o cristal com quatro Inferium para fazer Prudentium. Nas próximas etapas, o custo cresce rapidamente. Amplie a plantação antes de converter tudo."]
+			id: "3C00000800040000"
+			rewards: [{
+				id: "3E00000800040000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000800040001"
+				item: "mysticalagriculture:prudentium_essence"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Quatro para um"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000800040000"]
+			description: ["Suba mais um nível com quatro Prudentium. Reserve Tertium para as sementes de ferro e o solo da estufa."]
+			id: "3C00000800050000"
+			rewards: [{
+				id: "3E00000800050000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000800050001"
+				item: "mysticalagriculture:tertium_essence"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma reserva de Tertium"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000800050000"]
+			description: ["Converta quatro Tertium. Separe quatro Imperium se quiser cultivar a liga infundida do Mekanism."]
+			id: "3C00000800060000"
+			rewards: [{
+				id: "3E00000800060000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000800060001"
+				item: "mysticalagriculture:imperium_essence"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Imperium"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000800060000"]
+			description: ["Converta quatro Imperium. Duas essências de Supremium vão na fusão do Draconic Evolution. Guarde outras quatro para produzir Insanium."]
+			id: "3C00000800070000"
+			rewards: [{
+				id: "3E00000800070000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000800070001"
+				item: "mysticalagriculture:supremium_essence"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Um estoque vermelho"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000800070000"]
+			description: ["Combine a gema de Supremium, fragmentos de Prosperity e essências de Supremium. Use o cristal mestre na automação de grandes lotes."]
+			id: "3C00000800080000"
+			rewards: [{
+				id: "3E00000800080000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000800080001"
+				item: "mysticalagriculture:master_infusion_crystal"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Sem trocar o cristal"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3C00000500030000"
+				"3C00000800010000"
+			]
+			description: ["O altar precisa de um circuito básico do Mekanism e um servo de redstone do Thermal além de pedra, ouro e lã vermelha. Deixe espaço para os pedestais ao redor."]
+			id: "3C00000800090000"
+			rewards: [{
+				id: "3E00000800090000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000800090001"
+				item: "mysticalagriculture:infusion_altar"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "A semente encontra a fábrica"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000800090000"]
+			description: ["Reúna oito pedestais de infusão no inventário. Coloque-os nas posições indicadas pelo altar, distribua os ingredientes e ative com redstone."]
+			id: "3C000008000A0000"
+			rewards: [{
+				id: "3E000008000A0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "3D000008000A0001"
+				item: "mysticalagriculture:infusion_pedestal"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Oito pedestais"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C000008000A0000"]
+			description: ["Cerque sementes de trigo com quatro fragmentos de Prosperity em cruz. A base vai no altar, os ingredientes ao redor. Veja a aba de infusão no JEI."]
+			id: "3C000008000B0000"
+			rewards: [{
+				id: "3E000008000B0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000008000B0001"
+				item: "mysticalagriculture:prosperity_seed_base"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma base para os cultivos"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3C000008000B0000"
+				"3C00000800050000"
+			]
+			description: ["Coloque a base de Prosperity no altar e alterne quatro barras de ferro com quatro essências de Tertium nos pedestais. Ative o conjunto."]
+			id: "3C000008000C0000"
+			rewards: [{
+				id: "3E000008000C0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000008000C0001"
+				item: "mysticalagriculture:iron_seeds"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O ferro que brota"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C000008000C0000"]
+			description: ["A Garden Cloche agora tem um circuito básico no centro. Coloque terra de Tertium e semente de ferro na estufa e conecte água e energia."]
+			id: "3C000008000D0000"
+			rewards: [{
+				id: "3E000008000D0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D000008000D0001"
+					item: "immersiveengineering:cloche"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D000008000D0002"
+					item: "mysticalagriculture:tertium_farmland"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Estufa com circuito"
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C000008000D0000"]
+			description: ["Recolha quatro essências de ferro na estufa. Confira a conversão em barras no JEI e direcione o excedente para uma gaveta."]
+			id: "3C000008000E0000"
+			rewards: [{
+				id: "3E000008000E0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "3D000008000E0001"
+				item: "mysticalagriculture:iron_essence"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Colheita mineral"
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"3C00000800060000"
+				"3C000008000C0000"
+			]
+			description: ["No altar alterne quatro ligas infundidas do Mekanism com quatro Imperium em torno de uma base de Prosperity. Confira no JEI o solo aceito antes de automatizar."]
+			id: "3C000008000F0000"
+			rewards: [{
+				id: "3E000008000F0000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000008000F0001"
+				item: "mysticalagricultureplus:mekanism_alloy_infused_seeds"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Plante componentes"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000800070000"]
+			description: ["Use o cristal para converter quatro Supremium em Insanium. Reserve uma essência para a bancada extrema e duas para a barra da célula criativa."]
+			id: "3C00000800100000"
+			rewards: [{
+				id: "3E00000800100000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000800100001"
+				item: "mysticalagradditions:insanium_essence"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Além do Supremium"
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000800100000"]
+			description: ["Combine duas essências de Insanium com um lingote de Prosperity. Guarde a peça para a receita final."]
+			id: "3C00000800110000"
+			rewards: [{
+				id: "3E00000800110000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000800110001"
+				item: "mysticalagradditions:insanium_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Um lingote de Insanium"
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000800020000"]
+			description: ["Faça o regador do Thermal Cultivation com cobre e um balde. Teste primeiro nas plantações de alimentos e consulte os usos no JEI."]
+			id: "3C00000800120000"
+			rewards: [{
+				id: "3E00000800120000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000800120001"
+				item: "thermal:watering_can"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "A horta de cobre"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3C00000800120000"
+				"3C00000400050000"
+			]
+			description: ["Use duas essências de Inferium na parte superior da máquina. Abasteça o insolador fitogênico com água e energia. Escolha um cultivo listado na aba da máquina no JEI."]
+			id: "3C00000800130000"
+			rewards: [{
+				id: "3E00000800130000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000800130001"
+				item: "thermal:machine_insolator"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma estufa alternativa"
+			x: 4.0d
+			y: -2.0d
+		}
+	]
+	title: "09 • Mystical Agriculture • A lavoura industrial"
+}

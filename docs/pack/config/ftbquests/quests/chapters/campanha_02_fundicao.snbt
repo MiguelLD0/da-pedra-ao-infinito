@@ -1,0 +1,343 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_02_fundicao"
+	group: ""
+	icon: "tconstruct:smeltery_controller"
+	id: "3A00000200000000"
+	order_index: 2
+	quest_links: [{
+		id: "3B00000200010000"
+		linked_quest: "3C00000100020000"
+		x: -2.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			dependencies: ["3C00000100020000"]
+			description: ["Procure argila junto aos rios. Misture uma bola com areia e cascalho para duas porções. Prepare vários lotes para a fundição e para a coqueria."]
+			id: "3C00000200010000"
+			rewards: [{
+				id: "3E00000200010000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000200010001"
+				item: "tconstruct:grout"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Argamassa do Tinkers"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000200010000"]
+			description: ["Asse a argamassa. Separe tijolos soltos para o Create e o Immersive Engineering. Quatro juntos viram um bloco para a fundição."]
+			id: "3C00000200020000"
+			rewards: [{
+				id: "3E00000200020000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000200020001"
+				item: "tconstruct:seared_brick"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Tijolo por tijolo"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000200020000"]
+			description: ["Use oito tijolos em volta de um espaço vazio. Coloque o aquecedor no chão e abasteça com carvão."]
+			id: "3C00000200030000"
+			rewards: [{
+				id: "3E00000200030000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000200030001"
+				item: "tconstruct:seared_heater"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Combustível sólido"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000200030000"]
+			description: ["Faça um medidor com vidro e tijolos, depois monte o Melter em cima do aquecedor. Ele derrete os primeiros metais que você precisa para o controlador."]
+			id: "3C00000200040000"
+			rewards: [{
+				id: "3E00000200040000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000200040001"
+				item: "tconstruct:seared_melter"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O primeiro metal líquido"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000200040000"]
+			description: ["Ponha uma torneira na lateral do Melter. Um bloco abaixo, use a mesa para moldes e a bacia para blocos. Clique na torneira para verter."]
+			id: "3C00000200050000"
+			rewards: [{
+				id: "3E00000200050000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000200050001"
+					item: "tconstruct:seared_faucet"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000200050002"
+					item: "tconstruct:seared_table"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000200050003"
+					item: "tconstruct:seared_basin"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Mesa, bacia e torneira"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000200050000"]
+			description: ["Deixe um lingote barato sobre a mesa e verta 90 mB de ouro. O lingote é consumido. Guarde um molde para a fundição e outro para montar o infusor do Mekanism."]
+			id: "3C00000200060000"
+			rewards: [{
+				id: "3E00000200060000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000200060001"
+				item: "tconstruct:ingot_cast"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Faça dois moldes de lingote"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000200050000"]
+			description: ["Coloque um bloco de Seared Bricks na bacia. Derrame 360 mB de cobre, o equivalente a quatro lingotes. Recolha o controlador antes de colocá-lo na parede."]
+			id: "3C00000200070000"
+			rewards: [{
+				id: "3E00000200070000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000200070001"
+				item: "tconstruct:smeltery_controller"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O coração da fundição"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000200070000"]
+			description: ["Faça piso e paredes de blocos refratários, com interior oco. Inclua na parede controlador, tanque de combustível e dreno. Conecte uma torneira ao dreno e abasteça o tanque com lava."]
+			id: "3C00000200080000"
+			rewards: [{
+				id: "3E00000200080000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000200080001"
+					item: "tconstruct:seared_fuel_tank"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000200080002"
+					item: "tconstruct:seared_drain"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Monte o multibloco"
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"3C00000200080000"
+				"3C00000200060000"
+			]
+			description: ["Na fundição, combine 90 mB de cobre e 100 mB de ametista fundida a 820 °C. Verta no molde. Reserve um lingote para o infusor metalúrgico."]
+			id: "3C00000200090000"
+			rewards: [{
+				id: "3E00000200090000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000200090001"
+				item: "tconstruct:amethyst_bronze_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Bronze de ametista"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000100020000"]
+			description: ["Alterne duas tábuas e dois gravetos em um quadrado de 2×2 para fazer os padrões das peças."]
+			id: "3C000002000A0000"
+			rewards: [{
+				id: "3E000002000A0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000002000A0001"
+				item: "tconstruct:pattern"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Desenho das peças"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C000002000A0000"]
+			description: ["Use o construtor para moldar as peças e a estação do Tinkers para montar e reparar a ferramenta. Padrões e materiais têm espaços separados."]
+			id: "3C000002000B0000"
+			rewards: [{
+				id: "3E000002000B0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D000002000B0001"
+					item: "tconstruct:part_builder"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D000002000B0002"
+					item: "tconstruct:tinker_station"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Uma bancada para cada etapa"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C000002000B0000"]
+			description: ["Combine cabeça de picareta, cabo e amarra na estação. Veja os atributos antes de montar. A tarefa aceita materiais diferentes."]
+			id: "3C000002000C0000"
+			rewards: [{
+				id: "3E000002000C0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000002000C0001"
+				item: {
+					Count: 1
+					id: "tconstruct:pickaxe"
+					tag: {
+						Damage: 0
+						tic_broken: 0b
+					}
+				}
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Ferramenta sob medida"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C000002000C0000"]
+			description: ["Combine três blocos iguais de liga aceita pelo JEI com quatro blocos refratários. A bigorna permite montar ferramentas maiores."]
+			id: "3C000002000D0000"
+			rewards: [{
+				id: "3E000002000D0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000002000D0001"
+				item: "tconstruct:tinkers_anvil"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Oficina pesada"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C000002000D0000"]
+			description: ["Volte com cobalto e detritos ancestrais. A liga requer 1.200 °C. Confira no JEI o combustível quente o bastante antes de encher o tanque."]
+			id: "3C000002000E0000"
+			rewards: [{
+				id: "3E000002000E0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000002000E0001"
+				item: "tconstruct:manyullyn_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Ligas do Nether"
+			x: 8.0d
+			y: -2.0d
+		}
+	]
+	title: "03 • Tinkers • Do barro às ligas"
+}

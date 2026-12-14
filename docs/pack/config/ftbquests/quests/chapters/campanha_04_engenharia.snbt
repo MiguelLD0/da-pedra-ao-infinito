@@ -1,0 +1,466 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_04_engenharia"
+	group: ""
+	icon: {
+		Count: 1
+		id: "immersiveengineering:hammer"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "3A00000400000000"
+	order_index: 4
+	quest_links: [
+		{
+			id: "3B00000400010000"
+			linked_quest: "3C00000200020000"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "3B00000400020000"
+			linked_quest: "3C00000300060000"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			id: "3B00000400030000"
+			linked_quest: "3C00000300050000"
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			id: "3B00000400040000"
+			linked_quest: "3C000003000B0000"
+			x: 10.0d
+			y: -4.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["3C00000200020000"]
+			description: ["Combine um livro e uma alavanca para o manual. Nas páginas das máquinas, avance a animação por camada e use o martelo na face indicada."]
+			id: "3C00000400010000"
+			rewards: [{
+				id: "3E00000400010000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000400010001"
+					item: "immersiveengineering:manual"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000400010002"
+					item: {
+						Count: 1
+						id: "immersiveengineering:hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Aprenda a formar estruturas"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000400010000"]
+			description: ["Produza nove lotes com argila, arenito, tijolos comuns e tijolos do Tinkers. Junte os 27 blocos no inventário antes de fazer o cubo maciço de 3×3×3."]
+			id: "3C00000400020000"
+			rewards: [{
+				id: "3E00000400020000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				count: 27L
+				id: "3D00000400020001"
+				item: "immersiveengineering:cokebrick"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Vinte e sete tijolos de coque"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000400020000"]
+			description: ["Clique no centro da face com o martelo e cozinhe carvão mineral. Retire o creosoto com um balde para que o forno não pare quando o tanque encher."]
+			id: "3C00000400030000"
+			rewards: [{
+				id: "3E00000400030000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000400030001"
+				item: "immersiveengineering:coal_coke"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Carvão e creosoto"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000400030000"]
+			description: ["Cerque um balde de creosoto com oito tábuas. Recolha a madeira horizontal antes de mudar o acabamento. A receita do Thermal também aceita as outras variantes tratadas."]
+			id: "3C00000400040000"
+			rewards: [{
+				id: "3E00000400040000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000400040001"
+				item: "immersiveengineering:treated_wood_horizontal"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Madeira para as máquinas"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3C00000300060000"
+				"3C00000400040000"
+			]
+			description: ["Junte liga de andesito, madeira tratada, componente de ferro, engrenagem de estanho, vidro e ferro. Faça várias estruturas para as máquinas e para o infusor."]
+			id: "3C00000400050000"
+			rewards: [{
+				id: "3E00000400050000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D00000400050001"
+				item: "thermal:machine_frame"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "A primeira estrutura Thermal"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00000400010000"]
+			description: ["Coloque ouro entre duas redstones na diagonal. A bobina RF é usada em dínamos, máquinas, no Ender IO e no Industrial Foregoing."]
+			id: "3C00000400060000"
+			rewards: [{
+				id: "3E00000400060000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000400060001"
+				item: "thermal:rf_coil"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma bobina de ouro"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000400060000"]
+			description: ["Monte o dínamo com engrenagem de ferro. Alimente-o com combustível sólido e vire a ponta de saída para a máquina ou o cabo."]
+			id: "3C00000400070000"
+			rewards: [{
+				id: "3E00000400070000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000400070001"
+				item: "thermal:dynamo_stirling"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O primeiro gerador"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000400070000"]
+			description: ["Use vidro, chumbo e redstone para os dutos do Thermal Dynamics. Transmita a energia da ponta do dínamo ao pulverizador."]
+			id: "3C00000400080000"
+			rewards: [{
+				id: "3E00000400080000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000400080001"
+				item: "thermal:energy_duct"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Distribuição de energia"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C00000400080000"]
+			description: ["Faça uma célula de energia para acumular a produção do dínamo. Configure entrada e saída em faces diferentes para abastecer a oficina."]
+			id: "3C00000400090000"
+			rewards: [{
+				id: "3E00000400090000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000400090001"
+				item: "thermal:energy_cell"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Um intervalo para a fornalha"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"3C00000400050000"
+				"3C00000400080000"
+			]
+			description: ["Ligue o pulverizador ao dínamo. Processe separadamente ferro e níquel. Confira as saídas secundárias e deixe espaço no inventário de saída."]
+			id: "3C000004000A0000"
+			rewards: [{
+				id: "3E000004000A0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000004000A0001"
+				item: "thermal:machine_pulverizer"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Do minério ao pó"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C000004000A0000"]
+			description: ["Misture duas partes de pó de ferro para uma de níquel e asse a mistura. Reserve Invar para as carcaças do Mekanism e as engrenagens da fundição."]
+			id: "3C000004000B0000"
+			rewards: [{
+				id: "3E000004000B0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000004000B0001"
+				item: "thermal:invar_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "A liga Invar"
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C000004000B0000"]
+			description: ["Use duas engrenagens de Invar, dois blocos de tijolos do Tinkers e a estrutura Thermal. Consulte as combinações de ligas no JEI."]
+			id: "3C000004000C0000"
+			rewards: [{
+				id: "3E000004000C0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000004000C0001"
+				item: "thermal:machine_smelter"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Fundição por indução"
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C000004000C0000"]
+			description: ["Instale a prensa de múltiplos ciclos do Thermal. Use moldes compatíveis para produzir engrenagens e placas para a próxima expansão."]
+			id: "3C000004000D0000"
+			rewards: [{
+				id: "3E000004000D0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000004000D0001"
+				item: "thermal:machine_press"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Produção em série"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3C00000300050000"
+				"3C00000400020000"
+			]
+			description: ["Junte tijolos do Nether, magma, tijolos comuns e chapas de cobre do Create. Reúna 27 blocos antes de montar outro cubo de 3×3×3 e ativá-lo com o martelo."]
+			id: "3C000004000E0000"
+			rewards: [{
+				id: "3E000004000E0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				count: 27L
+				id: "3D000004000E0001"
+				item: "immersiveengineering:blastbrick"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma viagem ao Nether"
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"3C000004000E0000"
+				"3C00000400030000"
+			]
+			description: ["No alto-forno use ferro com coque. Faça chapas de aço com o martelo ou a prensa. Combine quatro chapas com cobre para obter o componente de aço."]
+			id: "3C000004000F0000"
+			rewards: [{
+				id: "3E000004000F0000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000004000F0001"
+				item: "immersiveengineering:component_steel"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Aço de engenharia"
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3C000004000F0000"]
+			description: ["Monte os blocos pesados com componentes de aço, electrum e chapas metálicas. Consulte no manual as estruturas da prensa de metais e do triturador."]
+			id: "3C00000400100000"
+			rewards: [{
+				id: "3E00000400100000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000400100001"
+				item: "immersiveengineering:heavy_engineering"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O galpão industrial"
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"3C000003000B0000"
+				"3C000004000B0000"
+			]
+			description: ["Combine o tubo eletrônico do Create com Invar, vidro, redstone e engrenagem de ouro. Separe uma melhoria endurecida para a fundição elétrica do Ender IO."]
+			id: "3C00000400110000"
+			rewards: [{
+				id: "3E00000400110000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000400110001"
+				item: "thermal:upgrade_augment_1"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Um tubo na melhoria"
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C00000400090000"]
+			description: ["Combine trilhos comuns e Lumium. Reserve um corredor entre a sala de máquinas e o ponto de descarga da mina."]
+			id: "3C00000400120000"
+			rewards: [{
+				id: "3E00000400120000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00000400120001"
+				item: "thermal:lumium_rail"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma linha para a mina"
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3C00000400120000"]
+			description: ["Faça os dois vagões do Thermal Locomotion. Eles usam as estruturas das células de energia e de fluido. Reserve um local de carga e outro de descarga."]
+			id: "3C00000400130000"
+			rewards: [{
+				id: "3E00000400130000"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00000400130001"
+					item: "thermal:energy_minecart"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00000400130002"
+					item: "thermal:fluid_minecart"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Energia e fluido sobre trilhos"
+			x: 8.0d
+			y: 4.0d
+		}
+	]
+	title: "05 • Engenharia • Coque, aço e energia"
+}

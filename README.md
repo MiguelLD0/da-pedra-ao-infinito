@@ -6,10 +6,10 @@ Sobrevivência e indústria no Minecraft Java 1.20.1 com Forge 47.4.28. A campan
 
 ## Para jogar
 
-1. Abra a [página de instalação](https://miguelld0.github.io/da-pedra-ao-infinito/#baixar). Baixe [Mystical Garden Cloches 1.1.3](https://www.curseforge.com/minecraft/mc-mods/mystical-garden-cloches/files/7280558) e [Truly Dark 2.1.0.46](https://www.curseforge.com/minecraft/mc-mods/truly-dark/files/8044588). Os dois arquivos exigem download manual na versão inicial.
-2. Selecione os dois JARs juntos na página. O navegador verifica os arquivos e monta o ZIP no seu computador. Se preferir o [ZIP simples](https://miguelld0.github.io/da-pedra-ao-infinito/Da-Pedra-ao-Infinito-MultiMC.zip), adicione os dois JARs à instância depois da importação.
-3. No MultiMC, escolha **Nova instância → Importar (zip)** e selecione o ZIP sem extrair. Use Java 17. A instância permite até 6 GB de memória para o jogo.
-4. Abra a instância. O Packwiz baixa os arquivos restantes. Nas próximas vezes, abra a mesma instância para verificar as atualizações. Mantenha uma cópia de segurança dos mundos antes de atualizações grandes.
+1. Copie o link direto do ZIP para o MultiMC `https://miguelld0.github.io/da-pedra-ao-infinito/Da-Pedra-ao-Infinito-MultiMC.zip`.
+2. No MultiMC, escolha **Nova instância → Importar (zip)**, cole o link e confirme. Se preferir, [baixe o ZIP](https://miguelld0.github.io/da-pedra-ao-infinito/Da-Pedra-ao-Infinito-MultiMC.zip) e selecione o arquivo sem extrair. Use Java 17 e até 6 GB de memória.
+3. Abra a instância para baixar o restante do modpack. O ZIP já inclui [Mystical Garden Cloches 1.1.3](https://www.curseforge.com/minecraft/mc-mods/mystical-garden-cloches/files/7280558) e [Truly Dark 2.1.0.46](https://www.curseforge.com/minecraft/mc-mods/truly-dark/files/8044588). Os créditos e direitos dos mods pertencem aos respectivos autores.
+4. Use a mesma instância nas próximas vezes. Mantenha uma cópia de segurança dos mundos antes de atualizações grandes.
 
 O botão **Code → Download ZIP** do GitHub baixa o projeto de manutenção. Para importar o jogo, use a página acima.
 
@@ -22,7 +22,7 @@ A branch `main` publica a pasta `docs` no GitHub Pages. Preserve o endereço do 
 - `docs/pack/mods` contém os metadados de download e verificação das versões escolhidas.
 - `docs/pack/config` reúne sobrevivência, singularidades, a campanha do FTB Quests e o menu.
 - `docs/pack/kubejs` inclui receitas e avanços personalizados.
-- `docs/manuais.json` contém nomes e hashes dos dois arquivos que o jogador seleciona. Ao mudar algum deles, atualize também os links do site e teste novamente o gerador.
+- `docs/manuais.json` contém nomes e hashes dos dois JARs incluídos no ZIP. Se mudar as versões desses mods, atualize os metadados, os hashes e o ZIP. Verifique as permissões de distribuição de cada versão e teste também a atualização das instâncias existentes.
 
 A versão 1.0.0 contém 96 mods. O Packwiz identifica 17 como exclusivos do cliente nesta distribuição. Este projeto é destinado ao cliente MultiMC. Atualize o servidor separadamente quando trocar mods compartilhados, receitas ou missões.
 
@@ -47,4 +47,4 @@ Execute apenas a linha da operação desejada dentro de `docs/pack`. Substitua o
 ..\..\..\packwiz.exe remove "nome-do-mod"
 ```
 
-Para alterações comuns de conteúdo, basta publicar a nova versão. Refaça o ZIP se mudar o próprio instalador ou o comando de pré-início. Evite incluir saves, mapas, IPs privados, contas, opções pessoais, logs, backups ou JARs de terceiros no Git.
+Para alterações comuns de conteúdo, basta publicar a nova versão. Refaça o ZIP se mudar o próprio instalador ou o comando de pré-início. Evite incluir saves, mapas, IPs privados, contas, opções pessoais, logs, backups ou JARs adicionais no Git.

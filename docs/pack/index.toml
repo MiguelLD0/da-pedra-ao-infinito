@@ -770,11 +770,6 @@ hash = "817b4a47826bd99c69957fe07131d5704984f89fec96287cdc20c6fbe46100cf"
 metafile = true
 
 [[files]]
-file = "mods/seamless-sleep.pw.toml"
-hash = "05224d00e2ac35dadb33153ff65fda1965e17744623454b04619e4e84b239d2b"
-metafile = true
-
-[[files]]
 file = "mods/serene-seasons.pw.toml"
 hash = "23ef0c67ed600fb75d47161cdbe43b860837afe9d1f3012c44f3e7eb13bdd1e5"
 metafile = true

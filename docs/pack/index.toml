@@ -885,6 +885,11 @@ hash = "9e50602ce9181009b658c1c942a335e793768fe330c16aff6fec56e48ea80394"
 metafile = true
 
 [[files]]
+file = "mods/waterframes.pw.toml"
+hash = "ed1d7661a3dab31bd53da54e8cdc070dd4e17a115b80e699525b6f9521493588"
+metafile = true
+
+[[files]]
 file = "mods/watermedia-binaries.pw.toml"
 hash = "19d60abf72f00720fea47bf86b787e4f5a586fbd161793f1a9dd993d6243892f"
 metafile = true

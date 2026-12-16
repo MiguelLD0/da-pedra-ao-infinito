@@ -1,12 +1,12 @@
 name = "Da Pedra ao Infinito"
 author = "MiguelLD0"
-version = "1.0.5"
+version = "1.0.6"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "385dfb20080fcbd500d6d2db5a91867fe165f279589a46d355055357dba970f8"
+hash = "ae78396cdb5fa45bad0b05bb54a03338f0bbb606a08b53bdc259dab83eefce03"
 
 [versions]
 forge = "47.4.28"

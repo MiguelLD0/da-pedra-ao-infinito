@@ -1,13 +1,13 @@
 name = "WATERFrAMES: Multimedia Displays"
-filename = "waterframes-FORGE-mc1.20.1-v2.2.0-beta.5.jar"
+filename = "waterframes-FORGE-mc1.20.1-v2.1.22.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/eBzFuVTM/versions/41bOq1F5/waterframes-FORGE-mc1.20.1-v2.2.0-beta.5.jar"
+url = "https://cdn.modrinth.com/data/eBzFuVTM/versions/v8wcp1KM/waterframes-FORGE-mc1.20.1-v2.1.22.jar"
 hash-format = "sha512"
-hash = "694bbd564d823d72e582de48970ee7336f34687e3f2b7eec8936043d6a1e2d6ca4a974d25d657181f85cbe13241cc949a7fddb5a68681d01dc2849688e92afcc"
+hash = "1c73baa126c3cd8361b7ad4de2a2e7b61d0b48d7fe382934a2e5c6a3451a92fa385ce8b25f5f56f266b862a31b1ca41b8899f6ef436f7b8c20de1315b0b55673"
 
 [update]
 [update.modrinth]
 mod-id = "eBzFuVTM"
-version = "41bOq1F5"
+version = "v8wcp1KM"

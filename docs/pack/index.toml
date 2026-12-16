@@ -886,7 +886,7 @@ metafile = true
 
 [[files]]
 file = "mods/waterframes.pw.toml"
-hash = "ed1d7661a3dab31bd53da54e8cdc070dd4e17a115b80e699525b6f9521493588"
+hash = "80f9bddc71db68effc9f47af5eb83b28a0d871da3a134d9a9db4702ebfc8e6f1"
 metafile = true
 
 [[files]]

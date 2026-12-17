@@ -1,0 +1,13 @@
+name = "CineBloco"
+filename = "cinebloco-1.20.1-1.0.2-beta.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0ffaa701941ca501c2db7dafa9c4ca8ddcdfe612"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9201790
+project-id = 1746013

@@ -765,6 +765,11 @@ hash = "7f57247a7cb97ff77506dd20d23dfa1f4bd341924526c4c4889bc4148bdcffc4"
 metafile = true
 
 [[files]]
+file = "mods/reddens-stone-lanterns.pw.toml"
+hash = "5fc31222ee76cc4f742cf2808a89d794125cc558ba3f9b65c91ed34d9afc501f"
+metafile = true
+
+[[files]]
 file = "mods/refurbished-furniture.pw.toml"
 hash = "2bcee75d08b33dd6506b7cd3f67ea9d0d2c1bf14e26728fa8e12ef19c895b165"
 metafile = true

@@ -329,6 +329,18 @@ file = "config/ftbquests/quests/chapters/campanha_18_final.snbt"
 hash = "18268f43c6d3aa7b0ace172edb9eb432880f3c61634b74e9a629d395ed9b5cf4"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/campanha_19_extreme_reactors.snbt"
+hash = "e8fa58dc98088bb6310bd55d274cb299be5171173321167b347f97f6eac4276a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/campanha_20_flux_networks.snbt"
+hash = "60f7e62d28d9481cebeb5dcc09b95cede098e490a835b5639e354f48bd83499f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/campanha_21_chicken_chunks.snbt"
+hash = "8de8b52345737de9cceab0ed410170f3bc906647a0e7bced7147c56c3da75240"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/sobrevivencia_primitiva.snbt"
 hash = "22dcd22bdb91e2793baf4d748e965dbac637ceefd8278e3e6a8ff1920cbe5945"
 
@@ -465,6 +477,11 @@ hash = "a613f5d2df911fea606968bbdb56eebfd05ac02ada846cf0d2e56e72345d9338"
 metafile = true
 
 [[files]]
+file = "mods/chicken-chunks.pw.toml"
+hash = "b8c4cbfb4df67b7269d252b4228ed4bec174646e20a9143122363c06b99369f2"
+metafile = true
+
+[[files]]
 file = "mods/chisel-reborn.pw.toml"
 hash = "d9828be4f0cb11c4f2db6ac74d9b91e45a2d306db90f0449184fd131f05e51f1"
 metafile = true
@@ -570,6 +587,11 @@ hash = "e2a4bfda44ce6d2a62ee1289d63d64d973b122da4a77095f070b729fb19d78df"
 metafile = true
 
 [[files]]
+file = "mods/extreme-reactors.pw.toml"
+hash = "fc21ff9cee2da4efc88692075c1f2ff648822808112dee3ca043f5ea5e9cdcd7"
+metafile = true
+
+[[files]]
 file = "mods/factory-blocks.pw.toml"
 hash = "b66e6426e51f9ecfb555adb91e21fcf75a50a8585efbff0c2437af8835ef5af7"
 metafile = true
@@ -582,6 +604,11 @@ metafile = true
 [[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "902bac905b93271f02bd0951a22bac06a3da24f5c237fcaeb469e14a7679e508"
+metafile = true
+
+[[files]]
+file = "mods/flux-networks.pw.toml"
+hash = "de63df967225278681e18afe0e323110322ec02006746980fbe77dbd974b20b3"
 metafile = true
 
 [[files]]
@@ -917,6 +944,11 @@ metafile = true
 [[files]]
 file = "mods/yacl.pw.toml"
 hash = "f3b3d035b89519faccc4ddd8b0b4407ce96c0eb49068fe50a445d43a3baa8bea"
+metafile = true
+
+[[files]]
+file = "mods/zerocore.pw.toml"
+hash = "648294f08f565cae9bd37855662a3a02404684d9043eb333d097e992d9519b4b"
 metafile = true
 
 [[files]]

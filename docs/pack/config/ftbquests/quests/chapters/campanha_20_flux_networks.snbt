@@ -1,0 +1,263 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_20_flux_networks"
+	group: ""
+	icon: "fluxnetworks:flux_plug"
+	id: "3A00001400000000"
+	order_index: 20
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Encontre uma face superior de rocha-mãe (bedrock) fora da proteção do spawn. Coloque obsidiana acima dela, deixando exatamente um bloco de ar entre as duas."
+				"Desligue o ímã de coleta, jogue pó de redstone com Q no espaço e dê um clique esquerdo na obsidiana com a mão vazia. Ela desce e transforma a redstone em Flux Dust. Comece com poucas unidades."
+			]
+			id: "3C00001400010000"
+			rewards: [{
+				id: "3E00001400010000"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001400010001"
+				item: "fluxnetworks:flux_dust"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma prensa de obsidiana"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00001400010000"]
+			description: ["Ponha um Olho do Ender no centro da bancada, Flux Dust nos quatro cantos e obsidiana nos espaços restantes. Cada receita rende quatro Flux Cores. Faça três lotes para o primeiro par de conectores e o bloco de Flux."]
+			id: "3C00001400020000"
+			rewards: [{
+				id: "3E00001400020000"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001400020001"
+				item: "fluxnetworks:flux_core"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O núcleo da rede"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00001400020000"]
+			description: ["Combine cinco Flux Dust com quatro Flux Cores em xadrez. O Flux Block também serve de base no lugar da rocha-mãe. Faça os próximos lotes na oficina antes de gastar o bloco no Plug."]
+			id: "3C00001400030000"
+			rewards: [{
+				id: "3E00001400030000"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001400030001"
+				item: "fluxnetworks:flux_block"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma prensa na oficina"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3C00001400030000"]
+			description: ["Coloque quatro núcleos ao redor de um Flux Block. Instale o Flux Plug na face que entrega energia do seu gerador Thermal ou de um cubo do Mekanism. Abra o Plug, crie uma rede privada e dê um nome a ela."]
+			id: "3C00001400040000"
+			rewards: [{
+				id: "3E00001400040000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001400040001"
+				item: "fluxnetworks:flux_plug"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Plug • captar energia"
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3C00001400020000"]
+			description: ["Rodeie um bloco de redstone com quatro Flux Cores. O Flux Point entrega energia à máquina. Instale-o numa face configurada como entrada e selecione a mesma rede do Plug."]
+			id: "3C00001400050000"
+			rewards: [{
+				id: "3E00001400050000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001400050001"
+				item: "fluxnetworks:flux_point"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Point • alimentar máquinas"
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"3C00001400040000"
+				"3C00001400050000"
+			]
+			description: [
+				"Deixe o gerador funcionando e ligue uma máquina consumidora sem cabo entre eles. Confira se o Plug está recebendo FE e se o Point entrega energia. Se o fluxo ficar em zero, confira as faces, a rede escolhida e a demanda da máquina."
+				"Marque após ver a máquina trabalhar pela rede sem fio."
+			]
+			icon: "fluxnetworks:flux_point"
+			id: "3C00001400060000"
+			rewards: [{
+				id: "3E00001400060000"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "3D00001400060001"
+				type: "checkmark"
+			}]
+			title: "O primeiro salto"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00001400060000"]
+			description: ["Faça o Flux Configurator com duas obsidianas, dois pós de Flux e um Olho do Ender. Use a ferramenta ao expandir sua rede e confira em cada conector a prioridade e o limite de transferência."]
+			id: "3C00001400070000"
+			rewards: [{
+				id: "3E00001400070000"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001400070001"
+				item: "fluxnetworks:flux_configurator"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Ajustes de campo"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C00001400060000"]
+			description: ["Monte o Flux Controller e conecte-o à rede. Abra a aba de carregamento sem fio. Escolha os espaços de inventário que devem receber energia e teste com uma ferramenta descarregada que aceite FE."]
+			id: "3C00001400080000"
+			rewards: [{
+				id: "3E00001400080000"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001400080001"
+				item: "fluxnetworks:flux_controller"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Carregador sem fio"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C00001400080000"]
+			description: [
+				"Ative o carregamento de um espaço selecionado e confira se a carga da ferramenta aumenta longe da máquina. Uma broca do Thermal é uma boa candidata. Se não carregar, verifique o controlador, os espaços habilitados e a energia disponível."
+				"Marque quando o teste funcionar."
+			]
+			icon: "fluxnetworks:flux_controller"
+			id: "3C00001400090000"
+			rewards: [{
+				id: "3E00001400090000"
+				type: "xp"
+				xp: 35
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "3D00001400090001"
+				type: "checkmark"
+			}]
+			title: "Ferramentas para a viagem"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C00001400060000"]
+			description: ["Combine seis Flux Blocks com dois painéis de vidro. Selecione sua rede no Basic Flux Storage e deixe-o carregar com a sobra do gerador. Em seguida, desligue a fonte por alguns segundos e observe a reserva alimentar o Point."]
+			id: "3C000014000A0000"
+			rewards: [{
+				id: "3E000014000A0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000014000A0001"
+				item: "fluxnetworks:basic_flux_storage"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Reserva da oficina"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3C000014000A0000"]
+			description: ["Reúna seis armazenamentos básicos e dois painéis de vidro. Faça o Herculean Flux Storage e conecte-o à mesma rede. Antes de desmontar um armazenamento em uso, garanta que haja outro disponível para a fábrica."]
+			id: "3C000014000B0000"
+			rewards: [{
+				id: "3E000014000B0000"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000014000B0001"
+				item: "fluxnetworks:herculean_flux_storage"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Reserva hercúlea"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3C000014000B0000"]
+			description: ["Seis unidades hercúleas e dois painéis de vidro formam um Gargantuan Flux Storage. Instale-o na rede principal e confira no painel a capacidade total que a fábrica ganhou."]
+			id: "3C000014000C0000"
+			rewards: [{
+				id: "3E000014000C0000"
+				type: "xp"
+				xp: 85
+			}]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3D000014000C0001"
+				item: "fluxnetworks:gargantuan_flux_storage"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Energia em escala industrial"
+			x: 8.0d
+			y: 1.0d
+		}
+	]
+	title: "21 • Flux Networks • Energia sem fios"
+}

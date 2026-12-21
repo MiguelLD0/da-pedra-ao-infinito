@@ -1,0 +1,381 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_19_extreme_reactors"
+	group: ""
+	icon: "bigreactors:basic_reactorcontroller"
+	id: "3A00001300000000"
+	order_index: 19
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Asse carvão mineral ou vegetal na fornalha para obter uma barra de grafite do Extreme Reactors. Guarde bastante carvão para a carcaça."
+				"O guia ilustrado é feito com uma barra de urânio ou Yellorium logo acima de um livro. Se a sua região já foi explorada, aproveite o urânio do Mekanism ou do Immersive Engineering."
+			]
+			id: "3C00001300010000"
+			rewards: [{
+				id: "3E00001300010000"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001300010001"
+				item: "bigreactors:graphite_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Do carvão ao grafite"
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00001300010000"]
+			description: [
+				"Faça uma carcaça básica com quatro ferros nos cantos, quatro grafites nas laterais e areia no centro."
+				"Reserve uma área de 3 × 3 × 3 blocos. Você vai colocar 22 carcaças e 5 peças especiais. As receitas dessas peças usam outras 16 carcaças. Se fizer tudo do zero, produza 38 no total."
+				"Registre as peças no inventário antes de instalá-las."
+			]
+			id: "3C00001300020000"
+			rewards: [{
+				id: "3E00001300020000"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001300020001"
+				item: "bigreactors:basic_reactorcasing"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O cubo de 27 blocos"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00001300020000"]
+			description: ["Faça o Basic Reactor Controller. Separe duas barras de urânio ou Yellorium, um diamante, um comparador, redstone e quatro carcaças. O controlador vai no centro de uma face lateral."]
+			id: "3C00001300030000"
+			rewards: [{
+				id: "3E00001300030000"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001300030001"
+				item: "bigreactors:basic_reactorcontroller"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Painel de controle"
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C00001300020000"]
+			description: ["Faça uma Fuel Rod e uma Control Rod da linha Basic. A haste de combustível ocupa o centro do cubo. A de controle fica diretamente acima dela, no centro do teto."]
+			id: "3C00001300040000"
+			rewards: [{
+				id: "3E00001300040000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00001300040001"
+					item: "bigreactors:basic_reactorfuelrod"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00001300040002"
+					item: "bigreactors:basic_reactorcontrolrod"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Duas hastes, duas funções"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00001300020000"]
+			description: ["Prepare uma Solid Access Port para inserir barras e uma Active Forge Energy Power Tap para enviar energia. Confira a palavra Active no JEI. Use o centro de duas faces laterais diferentes."]
+			id: "3C00001300050000"
+			rewards: [{
+				id: "3E00001300050000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00001300050001"
+					item: "bigreactors:basic_reactorsolidaccessport"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D00001300050002"
+					item: "bigreactors:basic_reactorpowertapfe_active"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Entrada de combustível e saída de FE"
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3C00001300030000"
+				"3C00001300040000"
+				"3C00001300050000"
+			]
+			description: [
+				"Monte um piso de nove carcaças. Na camada do meio, coloque a Fuel Rod no centro, as três peças laterais e cinco carcaças. Feche o teto com a Control Rod no centro e oito carcaças ao redor."
+				"Abra a porta em modo Inlet e insira combustível. Ligue uma célula de energia ou um cabo na saída ativa. Ative o reator no controlador. Confira se a energia do destino aumenta."
+				"Marque esta etapa depois de verificar a geração de FE."
+			]
+			icon: "bigreactors:basic_reactorpowertapfe_active"
+			id: "3C00001300060000"
+			rewards: [{
+				id: "3E00001300060000"
+				type: "xp"
+				xp: 70
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "3D00001300060001"
+				type: "checkmark"
+			}]
+			title: "Primeiros FE do reator"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00001300060000"]
+			description: [
+				"Deixe o reator produzir energia até acumular resíduo suficiente para uma barra de Cyanite. Configure a porta sólida como saída (Outlet) e retire a barra. Se necessário, acione a ejeção no controlador. Volte a porta para Inlet para abastecer de novo."
+				"Guarde a cianita para fabricar peças de turbina."
+			]
+			id: "3C00001300070000"
+			rewards: [{
+				id: "3E00001300070000"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001300070001"
+				item: "bigreactors:cyanite_ingot"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O que sobra do combustível"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00001300070000"]
+			description: ["Faça a Reinforced Reactor Casing. Use aço e grafite com as carcaças básicas na receita do JEI. Planeje uma segunda estrutura para produzir vapor e mantenha a primeira alimentando a oficina."]
+			id: "3C00001300080000"
+			rewards: [{
+				id: "3E00001300080000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001300080001"
+				item: "bigreactors:reinforced_reactorcasing"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Uma estrutura reforçada"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C00001300080000"]
+			description: ["Prepare o Reinforced Reactor Controller. Construa a estrutura inteira com peças da linha Reinforced. Consulte o guia para conferir as hastes e a entrada de combustível antes de fechar o teto."]
+			id: "3C00001300090000"
+			rewards: [{
+				id: "3E00001300090000"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001300090001"
+				item: "bigreactors:reinforced_reactorcontroller"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "A segunda sala de controle"
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C00001300090000"]
+			description: ["Prepare duas portas de fluido passivas do reator reforçado. Configure uma para entrada de água e outra para saída de vapor. Use tubulações com extração na saída passiva. Reserve espaço para o caminho de volta da água."]
+			id: "3C000013000A0000"
+			rewards: [{
+				id: "3E000013000A0000"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "3D000013000A0001"
+				item: "bigreactors:reinforced_reactorfluidport_forge_passive"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Água entra, vapor sai"
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C00001300070000"]
+			description: ["Faça uma Basic Turbine Casing. A turbina é uma estrutura separada do reator. Escolha o comprimento pensando no espaço para as pás e para as bobinas. Use o guia ilustrado para conferir as camadas."]
+			id: "3C000013000B0000"
+			rewards: [{
+				id: "3E000013000B0000"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D000013000B0001"
+				item: "bigreactors:basic_turbinecasing"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Da cianita à turbina"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C000013000B0000"]
+			description: ["Prepare o controlador da turbina e o Rotor Bearing. O mancal define a direção do eixo. Deixe a face do controlador acessível para acompanhar a rotação."]
+			id: "3C000013000C0000"
+			rewards: [{
+				id: "3E000013000C0000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D000013000C0001"
+					item: "bigreactors:basic_turbinecontroller"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D000013000C0002"
+					item: "bigreactors:basic_turbinerotorbearing"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "O mancal e o painel"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C000013000C0000"]
+			description: ["Faça um trecho de eixo e uma pá. Prolongue o eixo desde o mancal até a face oposta. Instale as pás ao redor dele de forma simétrica e reserve espaço para um anel de bobinas. Consulte no guia os blocos aceitos."]
+			id: "3C000013000D0000"
+			rewards: [{
+				id: "3E000013000D0000"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D000013000D0001"
+					item: "bigreactors:basic_turbinerotorshaft"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D000013000D0002"
+					item: "bigreactors:basic_turbinerotorblade"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "O coração do rotor"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C000013000D0000"]
+			description: ["Faça duas portas passivas de fluido da turbina e uma saída ativa de energia. Conecte a entrada de vapor ao reator reforçado. Configure a outra porta para a saída de água e ligue o retorno à entrada do reator."]
+			id: "3C000013000E0000"
+			rewards: [{
+				id: "3E000013000E0000"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "3D000013000E0001"
+					item: "bigreactors:basic_turbinefluidport_forge_passive"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3D000013000E0002"
+					item: "bigreactors:basic_turbinepowertapfe_active"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "O retorno da água"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"3C000013000A0000"
+				"3C000013000E0000"
+			]
+			description: [
+				"Abasteça o circuito de água e conecte a saída de FE da turbina a um armazenamento com espaço. Ligue as estruturas, abra o fluxo de vapor e acione as bobinas no controlador da turbina."
+				"Confirme que o rotor gira, o armazenamento recebe energia e a água retorna. Marque a missão quando o conjunto funcionar."
+			]
+			icon: "bigreactors:basic_turbinerotorblade"
+			id: "3C000013000F0000"
+			rewards: [{
+				id: "3E000013000F0000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "3D000013000F0001"
+				type: "checkmark"
+			}]
+			title: "A usina a vapor"
+			x: 8.0d
+			y: -2.0d
+		}
+	]
+	title: "20 • Extreme Reactors • Do grafite à turbina"
+}

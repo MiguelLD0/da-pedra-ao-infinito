@@ -1,0 +1,171 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "campanha_21_chicken_chunks"
+	group: ""
+	icon: "chickenchunks:chunk_loader"
+	id: "3A00001500000000"
+	order_index: 21
+	quest_links: [
+		{
+			id: "3B00001500010000"
+			linked_quest: "3C00001300060000"
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			id: "3B00001500020000"
+			linked_quest: "3C00001400060000"
+			x: 4.0d
+			y: -1.0d
+		}
+	]
+	quests: [
+		{
+			description: [
+				"Pressione F3 + G para exibir os limites dos chunks. Cada coluna tem uma base de 16 × 16 blocos. Antes de instalar o carregador, procure uma área onde gerador, cabos e máquinas caibam juntos."
+				"Separe uma pérola do Ender e cinco barras de ouro para o carregador. Ele também usa uma mesa de encantamentos."
+			]
+			id: "3C00001500010000"
+			rewards: [{
+				id: "3E00001500010000"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					consume_items: false
+					id: "3D00001500010001"
+					item: "minecraft:ender_pearl"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 5L
+					id: "3D00001500010002"
+					item: "minecraft:gold_ingot"
+					match_nbt: false
+					type: "item"
+				}
+			]
+			title: "Dentro das bordas"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00001500010000"]
+			description: [
+				"Na primeira linha da bancada, coloque uma pérola no meio. Preencha a segunda linha com ouro. Na última, deixe uma mesa de encantamentos entre duas barras de ouro."
+				"Antes de colocar o bloco no chão, espere o livro registrar o item. Se quiser construir os Spot Loaders, você vai usar um Chunk Loader na receita."
+			]
+			id: "3C00001500020000"
+			rewards: [{
+				id: "3E00001500020000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001500020001"
+				item: "chickenchunks:chunk_loader"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "O primeiro Chunk Loader"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C00001500020000"]
+			description: [
+				"Instale o carregador na oficina e abra a interface. Comece com raio 1 e confira os limites com Show Lasers. Garanta que a fonte e a máquina estejam na área. Um sinal de redstone desliga o carregador."
+				"Deixe um lote na fornalha e afaste-se com todos os jogadores. Volte e confira o resultado antes de marcar. Evite manter áreas vazias carregadas."
+			]
+			icon: "chickenchunks:chunk_loader"
+			id: "3C00001500030000"
+			rewards: [{
+				id: "3E00001500030000"
+				type: "xp"
+				xp: 30
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "3D00001500030001"
+				type: "checkmark"
+			}]
+			title: "Carregue só o necessário"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3C00001500020000"]
+			description: ["Esta ramificação é opcional. Cerque um Chunk Loader com oito pérolas do Ender para obter dez Spot Loaders. Cada um mantém apenas o próprio chunk carregado. Faça outro Chunk Loader se quiser preservar o que já instalou."]
+			id: "3C00001500040000"
+			rewards: [{
+				id: "3E00001500040000"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [{
+				consume_items: false
+				id: "3D00001500040001"
+				item: "chickenchunks:spot_loader"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Dez postos pequenos"
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3C00001500040000"]
+			description: [
+				"Use F3 + G e instale um Spot Loader no mesmo chunk de uma máquina, da alimentação e do baú de saída. Confira a atividade com outro lote enquanto a equipe explora. Desligue o posto com redstone quando terminar."
+				"Marque depois de testar um único posto. Guarde os demais para quando precisar."
+			]
+			icon: "chickenchunks:spot_loader"
+			id: "3C00001500050000"
+			rewards: [{
+				id: "3E00001500050000"
+				type: "xp"
+				xp: 35
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "3D00001500050001"
+				type: "checkmark"
+			}]
+			title: "Um chunk por vez"
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"3C00001500030000"
+				"3C00001300060000"
+				"3C00001400060000"
+			]
+			description: [
+				"Una os três capítulos. Ligue o Flux Plug à saída ativa do reator e o Flux Point a uma máquina em outro chunk. Garanta que as duas extremidades fiquem carregadas, inclusive cabos e armazenamento."
+				"Teste com um lote pequeno e acompanhe a reserva de energia. Marque quando o lote terminar longe da base. Desative os carregadores que não estiver usando."
+			]
+			icon: "fluxnetworks:flux_plug"
+			id: "3C00001500060000"
+			rewards: [{
+				id: "3E00001500060000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "3D00001500060001"
+				type: "checkmark"
+			}]
+			title: "A fábrica não dorme"
+			x: 2.0d
+			y: -1.0d
+		}
+	]
+	title: "22 • Chicken Chunks • A fábrica à distância"
+}

@@ -1,0 +1,8 @@
+name = "Da Pedra ao Infinito - Chisel JEI"
+filename = "dpai_chisel_jei-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://github.com/MiguelLD0/da-pedra-ao-infinito/releases/download/multimc-1.0.12/dpai_chisel_jei-1.0.0.jar"
+hash-format = "sha256"
+hash = "8d8d31235bb87fb6316e51c35641133d44ad29ddfe3b36d82206a00245bcbad5"

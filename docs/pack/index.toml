@@ -466,7 +466,7 @@ metafile = true
 
 [[files]]
 file = "mods/chisel-reborn.pw.toml"
-hash = "0fae246a40a11ae6a7f92e15deffd971ee957f8855fc3fe01c24e64c260268f6"
+hash = "d9828be4f0cb11c4f2db6ac74d9b91e45a2d306db90f0449184fd131f05e51f1"
 metafile = true
 
 [[files]]
@@ -527,6 +527,11 @@ metafile = true
 [[files]]
 file = "mods/doused-flames.pw.toml"
 hash = "9be59e551e30b288b6af07f5508b4b01daec0d17fc217f4a8bbcccbc67978e3a"
+metafile = true
+
+[[files]]
+file = "mods/dpai-chisel-jei.pw.toml"
+hash = "88478fd46bba3b44e7340dea47946ea9e34a73bb8b616f0a345a6e258f98a042"
 metafile = true
 
 [[files]]

@@ -580,11 +580,6 @@ hash = "902bac905b93271f02bd0951a22bac06a3da24f5c237fcaeb469e14a7679e508"
 metafile = true
 
 [[files]]
-file = "mods/flashier-flashlights.pw.toml"
-hash = "97eed615bc3c32b2c6b8ba859c89bd0bfe4c331817a2daa97d5d2b8addf4e171"
-metafile = true
-
-[[files]]
 file = "mods/fragmentum.pw.toml"
 hash = "30fdfebd69586a1ccad63720bf885341977de93b75624088175e3006dcf0950b"
 metafile = true

@@ -477,6 +477,11 @@ hash = "a613f5d2df911fea606968bbdb56eebfd05ac02ada846cf0d2e56e72345d9338"
 metafile = true
 
 [[files]]
+file = "mods/chat-better.pw.toml"
+hash = "0d010d754f1d53e45a244be4f702327add4dc5686af94579977ca99437dce13a"
+metafile = true
+
+[[files]]
 file = "mods/chicken-chunks.pw.toml"
 hash = "b8c4cbfb4df67b7269d252b4228ed4bec174646e20a9143122363c06b99369f2"
 metafile = true

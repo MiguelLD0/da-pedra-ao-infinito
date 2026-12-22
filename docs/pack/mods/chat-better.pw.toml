@@ -1,0 +1,13 @@
+name = "Chat Better"
+filename = "chat-better-0.1-beta.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BCu7HqLK/versions/1Cz6YNdi/chat-better-0.1-beta.jar"
+hash-format = "sha512"
+hash = "5385ec4b7fd899860f98024308defba41e75630168aa5bff2ea0e59d2147e2958150d28cf13bed59f03ce5c76aa347d157b836fe8f61fb6370fefcbc862574dd"
+
+[update]
+[update.modrinth]
+mod-id = "BCu7HqLK"
+version = "1Cz6YNdi"

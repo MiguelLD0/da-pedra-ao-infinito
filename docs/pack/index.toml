@@ -462,6 +462,11 @@ hash = "4e81241ba2da06f425efc5e09fb6b38470125c1581c39e1310c5843a0b96ec76"
 metafile = true
 
 [[files]]
+file = "mods/athena-ctm.pw.toml"
+hash = "e11ddca37c00c8cdf8ee89c7b59df544f50966d2d6c5b016916f023afb98c02e"
+metafile = true
+
+[[files]]
 file = "mods/avaritia-universal.pw.toml"
 hash = "7b20d51c042167c31df75243ec948e1ad3c1bb4242a93c1f5cd2271e0715aa5d"
 metafile = true

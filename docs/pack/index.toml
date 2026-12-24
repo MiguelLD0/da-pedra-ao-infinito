@@ -241,12 +241,72 @@ file = "config/fancymenu/assets/dpai/vida.apng"
 hash = "06320a999ef389de0ac11b9d98802549be6aee270c3030da082330b5afa57a3a"
 
 [[files]]
+file = "config/fancymenu/assets/dpai_natal/ajustes.png"
+hash = "c1e93eb04c91c5b53fd38cc6b4fceb9e57c6bc1f5b5a2eeb9cdab889c29077e3"
+
+[[files]]
+file = "config/fancymenu/assets/dpai_natal/ajustes_foco.png"
+hash = "886916b080214f6789422cf9e89c86a5bcccef535b4699e4f5a4c12402d98e7e"
+
+[[files]]
+file = "config/fancymenu/assets/dpai_natal/cursor.png"
+hash = "c7ac00f02b86ae63df5c8fa9f4ea17446ba308accc44951aba0731c6bb9a7e73"
+
+[[files]]
+file = "config/fancymenu/assets/dpai_natal/equipe.png"
+hash = "323a6d820199e3741df75795eb7ab4b576e42ec445e3cc7c367a94ca852400e4"
+
+[[files]]
+file = "config/fancymenu/assets/dpai_natal/equipe_foco.png"
+hash = "b6bfabd7e3adb048a8b8492c9650e07658dc94513956a5dc82986e386379e81d"
+
+[[files]]
+file = "config/fancymenu/assets/dpai_natal/equipe_inativo.png"
+hash = "c2e07d9058ac42c323ff8c7008a061557e72d7f07a499da524f0f898e9267860"
+
+[[files]]
+file = "config/fancymenu/assets/dpai_natal/festa.apng"
+hash = "5b1548f61c22d40d87303e8b74d159c8c6890de50f80305fe867cce5e4806a0b"
+
+[[files]]
+file = "config/fancymenu/assets/dpai_natal/mods.png"
+hash = "0e06393539ec4004efe001576a26d5ae8dcbf2592f1418b251c93cedf283424a"
+
+[[files]]
+file = "config/fancymenu/assets/dpai_natal/mods_foco.png"
+hash = "579855fe643a11dfa1c811dd7937c9616c8df54a6266f455628201bc6546d38f"
+
+[[files]]
+file = "config/fancymenu/assets/dpai_natal/neve.apng"
+hash = "e1b288b7e9377dec50b0bf699f9b76cd3c07822084a9fe333abbec1626e1770a"
+
+[[files]]
+file = "config/fancymenu/assets/dpai_natal/sair.png"
+hash = "4845abdc36b75c77f298a973a6cb7250bc08eb6f62c9f5ac2f8ea8fa5c79684e"
+
+[[files]]
+file = "config/fancymenu/assets/dpai_natal/sair_foco.png"
+hash = "fefda210c85915d67e895c2d4f8ab29a95e6c0ea50dbe544f541bad72bac3a69"
+
+[[files]]
+file = "config/fancymenu/assets/dpai_natal/solo.png"
+hash = "1eda6db57aa257c6b2e77f613d3368ebe030268889e9b74f9c9ead70a69a13eb"
+
+[[files]]
+file = "config/fancymenu/assets/dpai_natal/solo_foco.png"
+hash = "a660e24c1d04ef10e88be5ea9be09ade45d7172d76be59f094aae52541a8d6d4"
+
+[[files]]
+file = "config/fancymenu/assets/dpai_natal/vale.png"
+hash = "7f3bff14433134349518972663fc5485fe1d41d32abcfe31c93644384fb8502f"
+
+[[files]]
 file = "config/fancymenu/customizablemenus.txt"
 hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
 
 [[files]]
 file = "config/fancymenu/customization/da_pedra_ao_infinito.txt"
-hash = "e5bf63b2532ad5e2979f3d6621cdd636a0da931d51749f289e595dc626df81e3"
+hash = "cd99564711e3393fd4d6a40420e94d23d37479ff8a27f0959ebf26c9ec5cf8e8"
 
 [[files]]
 file = "config/fancymenu/options.txt"

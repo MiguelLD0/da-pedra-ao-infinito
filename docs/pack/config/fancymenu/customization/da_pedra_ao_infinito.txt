@@ -14,7 +14,7 @@ layout-meta {
 
 menu_background {
     background_type = image
-    image_path = [source:local]config/fancymenu/assets/dpai/vale.png
+    image_path = [source:local]config/fancymenu/assets/dpai_natal/vale.png
     slide = false
     repeat_texture = false
     parallax = false
@@ -55,6 +55,33 @@ element {
 
 element {
     element_type = image
+    instance_identifier = cbc9fa9c-4d50-4282-8dd1-3b0d23f54bdf-1798140935658
+    source = [source:local]config/fancymenu/assets/dpai_natal/neve.apng
+    repeat_texture = false
+    nine_slice_texture = false
+    image_tint = #FFFFFF
+    restart_animated_on_menu_load = false
+    appearance_delay = no_delay
+    fade_in_v2 = no_fading
+    fade_out = no_fading
+    base_opacity = 1.0
+    auto_sizing = false
+    sticky_anchor = false
+    anchor_point = top-left
+    x = 0
+    y = 0
+    width = 480
+    height = 270
+    stretch_x = true
+    stretch_y = true
+    stay_on_screen = true
+    enable_parallax = false
+    element_loading_requirement_container_identifier = b85649bb-8fce-4acc-9b3b-48fb6cb63391-1798140935658
+    [loading_requirement_container_meta:b85649bb-8fce-4acc-9b3b-48fb6cb63391-1798140935658] = [groups:][instances:]
+}
+
+element {
+    element_type = image
     instance_identifier = d3259abb-1530-4778-bf17-465072000004-1797239811820
     source = [source:local]config/fancymenu/assets/dpai/titulo.png
     repeat_texture = false
@@ -81,9 +108,36 @@ element {
 }
 
 element {
+    element_type = image
+    instance_identifier = eef915ea-69ac-4fe4-9259-e5995d71fff2-1798140935658
+    source = [source:local]config/fancymenu/assets/dpai_natal/festa.apng
+    repeat_texture = false
+    nine_slice_texture = false
+    image_tint = #FFFFFF
+    restart_animated_on_menu_load = false
+    appearance_delay = no_delay
+    fade_in_v2 = no_fading
+    fade_out = no_fading
+    base_opacity = 1.0
+    auto_sizing = false
+    sticky_anchor = false
+    anchor_point = mid-centered
+    x = -126
+    y = -120
+    width = 252
+    height = 84
+    stretch_x = false
+    stretch_y = false
+    stay_on_screen = true
+    enable_parallax = false
+    element_loading_requirement_container_identifier = dd68bc50-878b-4b72-affd-b68808e470ef-1798140935658
+    [loading_requirement_container_meta:dd68bc50-878b-4b72-affd-b68808e470ef-1798140935658] = [groups:][instances:]
+}
+
+element {
     element_type = cursor
     instance_identifier = d3259abb-1530-4778-bf17-465072000006-1797239811820
-    source = [source:local]config/fancymenu/assets/dpai/cursor.png
+    source = [source:local]config/fancymenu/assets/dpai_natal/cursor.png
     hotspot_x = 1
     hotspot_y = 1
     editor_preview_mode = false
@@ -139,10 +193,10 @@ vanilla_button {
     instance_identifier = mc_titlescreen_singleplayer_button
     is_hidden = false
     label = Um jogador
-    hoverlabel = Não clica! Quem te revive?
-    backgroundnormal = [source:local]config/fancymenu/assets/dpai/solo.png
-    backgroundhovered = [source:local]config/fancymenu/assets/dpai/solo_foco.png
-    background_texture_inactive = [source:local]config/fancymenu/assets/dpai/solo.png
+    hoverlabel = Nem o Noel joga solo!
+    backgroundnormal = [source:local]config/fancymenu/assets/dpai_natal/solo.png
+    backgroundhovered = [source:local]config/fancymenu/assets/dpai_natal/solo_foco.png
+    background_texture_inactive = [source:local]config/fancymenu/assets/dpai_natal/solo.png
     nine_slice_custom_background = false
     restartbackgroundanimations = false
     automated_button_clicks = 0
@@ -175,10 +229,10 @@ vanilla_button {
     instance_identifier = mc_titlescreen_multiplayer_button
     is_hidden = false
     label = Multijogador
-    hoverlabel = É esse! O lag é coletivo!
-    backgroundnormal = [source:local]config/fancymenu/assets/dpai/equipe.png
-    backgroundhovered = [source:local]config/fancymenu/assets/dpai/equipe_foco.png
-    background_texture_inactive = [source:local]config/fancymenu/assets/dpai/equipe_inativo.png
+    hoverlabel = Bora salvar o Natal!
+    backgroundnormal = [source:local]config/fancymenu/assets/dpai_natal/equipe.png
+    backgroundhovered = [source:local]config/fancymenu/assets/dpai_natal/equipe_foco.png
+    background_texture_inactive = [source:local]config/fancymenu/assets/dpai_natal/equipe_inativo.png
     nine_slice_custom_background = false
     restartbackgroundanimations = false
     automated_button_clicks = 0
@@ -212,9 +266,9 @@ vanilla_button {
     is_hidden = false
     label = Mods
     hoverlabel = Mods
-    backgroundnormal = [source:local]config/fancymenu/assets/dpai/mods.png
-    backgroundhovered = [source:local]config/fancymenu/assets/dpai/mods_foco.png
-    background_texture_inactive = [source:local]config/fancymenu/assets/dpai/mods.png
+    backgroundnormal = [source:local]config/fancymenu/assets/dpai_natal/mods.png
+    backgroundhovered = [source:local]config/fancymenu/assets/dpai_natal/mods_foco.png
+    background_texture_inactive = [source:local]config/fancymenu/assets/dpai_natal/mods.png
     nine_slice_custom_background = false
     restartbackgroundanimations = false
     automated_button_clicks = 0
@@ -248,9 +302,9 @@ vanilla_button {
     is_hidden = false
     label = Opções
     hoverlabel = Opções
-    backgroundnormal = [source:local]config/fancymenu/assets/dpai/ajustes.png
-    backgroundhovered = [source:local]config/fancymenu/assets/dpai/ajustes_foco.png
-    background_texture_inactive = [source:local]config/fancymenu/assets/dpai/ajustes.png
+    backgroundnormal = [source:local]config/fancymenu/assets/dpai_natal/ajustes.png
+    backgroundhovered = [source:local]config/fancymenu/assets/dpai_natal/ajustes_foco.png
+    background_texture_inactive = [source:local]config/fancymenu/assets/dpai_natal/ajustes.png
     nine_slice_custom_background = false
     restartbackgroundanimations = false
     automated_button_clicks = 0
@@ -283,10 +337,10 @@ vanilla_button {
     instance_identifier = mc_titlescreen_quit_button
     is_hidden = false
     label = Sair do jogo
-    hoverlabel = Já vai? Desligou o reator?
-    backgroundnormal = [source:local]config/fancymenu/assets/dpai/sair.png
-    backgroundhovered = [source:local]config/fancymenu/assets/dpai/sair_foco.png
-    background_texture_inactive = [source:local]config/fancymenu/assets/dpai/sair.png
+    hoverlabel = E o peru no reator?
+    backgroundnormal = [source:local]config/fancymenu/assets/dpai_natal/sair.png
+    backgroundhovered = [source:local]config/fancymenu/assets/dpai_natal/sair_foco.png
+    background_texture_inactive = [source:local]config/fancymenu/assets/dpai_natal/sair.png
     nine_slice_custom_background = false
     restartbackgroundanimations = false
     automated_button_clicks = 0

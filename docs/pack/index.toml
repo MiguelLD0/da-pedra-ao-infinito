@@ -772,6 +772,11 @@ hash = "8fab7911c6499975adaf9193d2afc760b8e35159615e506d748df16a236b0592"
 metafile = true
 
 [[files]]
+file = "mods/meiji64.pw.toml"
+hash = "a4cd556a5f4427c39b8448cb09c224630e28d2751cd703296d8f2d342ebdca7f"
+metafile = true
+
+[[files]]
 file = "mods/mekanism-generators.pw.toml"
 hash = "ff3c572cc8a57df72f4a9ee7aa06388bec703a7f9bf08068a62fe3221efe3e80"
 metafile = true

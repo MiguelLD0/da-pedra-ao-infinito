@@ -3,9 +3,9 @@ filename = "MEIJI64-1.20.1-1.14.0.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "b70a9c7227475d59c339846810fff74ff211f174"
-mode = "metadata:curseforge"
+url = "https://github.com/MiguelLD0/da-pedra-ao-infinito/releases/download/multimc-1.0.22/MEIJI64-1.20.1-1.14.0.jar"
+hash-format = "sha256"
+hash = "60df6380b95dbf35294e9502909359e0703feb55583bf54cd7b5cc2598750457"
 
 [update]
 [update.curseforge]

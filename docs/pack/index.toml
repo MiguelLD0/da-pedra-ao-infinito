@@ -663,7 +663,7 @@ metafile = true
 
 [[files]]
 file = "mods/factory-blocks.pw.toml"
-hash = "b66e6426e51f9ecfb555adb91e21fcf75a50a8585efbff0c2437af8835ef5af7"
+hash = "c35d72fc81280eb5b96c79397834340939f2cc5cc22549fa6202646da17a486a"
 metafile = true
 
 [[files]]

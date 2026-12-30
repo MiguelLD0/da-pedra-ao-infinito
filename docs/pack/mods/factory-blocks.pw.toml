@@ -1,13 +1,13 @@
 name = "Factory Blocks"
-filename = "factory_blocks+forge-1.3.1.jar"
+filename = "factory_blocks-forge-1.4.3+mc1.20.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ht0eTMEs/versions/8a0dl3zg/factory_blocks%2Bforge-1.3.1.jar"
+url = "https://cdn.modrinth.com/data/ht0eTMEs/versions/J2PK3zu5/factory_blocks-forge-1.4.3%2Bmc1.20.1.jar"
 hash-format = "sha512"
-hash = "31ed5046c8e6d2d9c99160581b6c972272b259e513537f09bff563119460e6d618f5599d3ac25ae0ec7c11c94db0b560de5fb4b310e684f4d6b507f06a3f834b"
+hash = "3d12f1b97b72134caa017b074ef679de51286e64a42f0a2fecc2ce96ed3bc9a4b4a861dd30c27fb22a8b40c4f883fd7d3dcb4a5038ce6efabf1f25a7fb221fa2"
 
 [update]
 [update.modrinth]
 mod-id = "ht0eTMEs"
-version = "8a0dl3zg"
+version = "J2PK3zu5"

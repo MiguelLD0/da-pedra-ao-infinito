@@ -553,7 +553,7 @@ metafile = true
 
 [[files]]
 file = "mods/chisel-reborn.pw.toml"
-hash = "d9828be4f0cb11c4f2db6ac74d9b91e45a2d306db90f0449184fd131f05e51f1"
+hash = "14a2e874902922e2b8b9ca6732c06a9ed4aad7bfff081ac71501fdbfccb3aca4"
 metafile = true
 
 [[files]]
@@ -597,6 +597,11 @@ hash = "5714e3c18aa49a7384f4bf7b36f2fe141abbd3e1ed9919ad551946039a76b958"
 metafile = true
 
 [[files]]
+file = "mods/cryonicconfig.pw.toml"
+hash = "aa73d52054724e091b9de2b3499738906046c80e3cf689dcf2f25e004547e8e1"
+metafile = true
+
+[[files]]
 file = "mods/cucumber.pw.toml"
 hash = "20c32f8edb2bb36f9311d01857856948c249e7a22aca8868942c525678f3c3cc"
 metafile = true
@@ -614,11 +619,6 @@ metafile = true
 [[files]]
 file = "mods/doused-flames.pw.toml"
 hash = "9be59e551e30b288b6af07f5508b4b01daec0d17fc217f4a8bbcccbc67978e3a"
-metafile = true
-
-[[files]]
-file = "mods/dpai-chisel-jei.pw.toml"
-hash = "88478fd46bba3b44e7340dea47946ea9e34a73bb8b616f0a345a6e258f98a042"
 metafile = true
 
 [[files]]

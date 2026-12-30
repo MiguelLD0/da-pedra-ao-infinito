@@ -1,13 +1,13 @@
 name = "Chisel Reborn"
-filename = "chisel+forge+1.20.1-1.7.2.jar"
+filename = "chisel-forge-2.0.1+mc1.20.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/4KWv7wbN/versions/kvgPyPiI/chisel%2Bforge%2B1.20.1-1.7.2.jar"
+url = "https://cdn.modrinth.com/data/4KWv7wbN/versions/JdAYpIoj/chisel-forge-2.0.1%2Bmc1.20.1.jar"
 hash-format = "sha512"
-hash = "4e443be0bd489df52b53eb5428f2b9eb3c6603b09442f48cb87be8325f0f6d14449d0bbdfaa96a7b2cfa8edea1e259dc15aabeb39bc42d0cf04c3f57410e59fc"
+hash = "9d81bc17d400f12872a2106bec6d56bd248316e58a5232154d5b7ac2e77bd00f11a00635b360848ee40ab563fac692e7afb9946246a15da438df7d9b08ca143c"
 
 [update]
 [update.modrinth]
 mod-id = "4KWv7wbN"
-version = "kvgPyPiI"
+version = "JdAYpIoj"

@@ -1,0 +1,13 @@
+name = "Cryonic Config"
+filename = "cryonicconfig-forge-1.0.2+mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oEhQIkOs/versions/Go4DEQze/cryonicconfig-forge-1.0.2%2Bmc1.20.1.jar"
+hash-format = "sha512"
+hash = "d381e575bb1bcdafed10483602bcc1cbd91addd3a2b56bf4f7272790ab9b02c1898d24190a4fd208d51aa80b17c2511b402369f4592cc462353b52a71097ff44"
+
+[update]
+[update.modrinth]
+mod-id = "oEhQIkOs"
+version = "Go4DEQze"

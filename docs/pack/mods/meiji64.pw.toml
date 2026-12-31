@@ -1,13 +1,13 @@
 name = "MEIJI64"
-filename = "MEIJI64-1.20.1-1.14.0.jar"
+filename = "MEIJI64-1.20.1-1.14.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/MiguelLD0/da-pedra-ao-infinito/releases/download/multimc-1.0.22/MEIJI64-1.20.1-1.14.0.jar"
+url = "https://github.com/MiguelLD0/da-pedra-ao-infinito/releases/download/multimc-1.0.23/MEIJI64-1.20.1-1.14.1.jar"
 hash-format = "sha256"
-hash = "60df6380b95dbf35294e9502909359e0703feb55583bf54cd7b5cc2598750457"
+hash = "9098519d0b6b9b2db96fe9ae9172a61c105ca1b9720fda6d271d3dee502f45b0"
 
 [update]
 [update.curseforge]
-file-id = 10739822
+file-id = 10761680
 project-id = 1910357

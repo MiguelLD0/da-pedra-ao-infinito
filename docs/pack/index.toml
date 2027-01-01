@@ -773,7 +773,7 @@ metafile = true
 
 [[files]]
 file = "mods/meiji64.pw.toml"
-hash = "f5acb737aa8c56e2afad185f1c89b4dfe7c9a5b91f1361645c0f2205bfe3111b"
+hash = "e10b373143d42826b71519d270b4f60853843e73a9661f06920abd1bafe748ab"
 metafile = true
 
 [[files]]
